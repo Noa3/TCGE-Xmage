@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+      Magic-spezifische Regeln. Referenziert AUSSCHLIESSLICH TCGEngine.Core und die
+      .NET-Bibliothek — keine Godot-Referenz, damit die Rules Engine auch im Web-Client-Head,
+      im Matchmaking-Simulationstest und in Server-Bots identisch laeuft.
+    -->
+    <RootNamespace>TCGEngine.Games.Magic</RootNamespace>
+    <AssemblyName>TCGEngine.Games.Magic</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data/VerifiedCommanderIdentities.json" LogicalName="TCGEngine.Games.Magic.VerifiedCommanderIdentities.json" />
+    <EmbeddedResource Include="Data/VerifiedCommanderDeckCards.json" LogicalName="TCGEngine.Games.Magic.VerifiedCommanderDeckCards.json" />
+    <EmbeddedResource Include="Data/SetCodes.txt" LogicalName="TCGEngine.Games.Magic.SetCodes.txt" />
+    <EmbeddedResource Include="Data/planechase-cards.json" LogicalName="TCGEngine.Games.Magic.PlanechaseCards.json" />
+    <EmbeddedResource Include="Data/vanguard-cards.json" LogicalName="TCGEngine.Games.Magic.VanguardCards.json" />
+    <EmbeddedResource Include="Data/DigitalOnlySets.txt" LogicalName="TCGEngine.Games.Magic.DigitalOnlySets.txt" />
+    <EmbeddedResource Include="Data/FormatLegality.txt" LogicalName="TCGEngine.Games.Magic.FormatLegality.txt" />
+    <EmbeddedResource Include="Data/archenemy-schemes.json" LogicalName="TCGEngine.Games.Magic.ArchenemySchemes.json" />
+    <EmbeddedResource Include="Data/limited-sets.json" LogicalName="TCGEngine.Games.Magic.LimitedSets.json" />
+    <EmbeddedResource Include="Data/commander-draft-sets.json" LogicalName="TCGEngine.Games.Magic.CommanderDraftSets.json" />
+    <EmbeddedResource Include="Data/ColorIdentity.txt" LogicalName="TCGEngine.Games.Magic.ColorIdentity.txt" />
+    <EmbeddedResource Include="Data/Finishes.txt" LogicalName="TCGEngine.Games.Magic.Finishes.txt" />
+    <EmbeddedResource Include="Data/PrintingTextCorrections.txt" LogicalName="TCGEngine.Games.Magic.PrintingTextCorrections.txt" />
+    <EmbeddedResource Include="Data/PrintingFieldCorrections.txt" LogicalName="TCGEngine.Games.Magic.PrintingFieldCorrections.txt" />
+    <EmbeddedResource Include="Data/CardManifests/**/*.manifest.json" LogicalName="TCGEngine.Games.Magic.CardManifests.%(RecursiveDir)%(Filename)%(Extension)" />
+    <ProjectReference Include="..\TCGEngine.Core\TCGEngine.Core.csproj" />
+    <EmbeddedResource Include="../../Utils/mtg-cards-data.txt" LogicalName="TCGEngine.Games.Magic.CardCatalogue.txt" Condition="'$(MagicCataloguePath)' == '' And Exists('../../Utils/mtg-cards-data.txt')" />
+    <EmbeddedResource Include="$(MagicCataloguePath)" LogicalName="TCGEngine.Games.Magic.CardCatalogue.txt" Condition="'$(MagicCataloguePath)' != ''" />
+  </ItemGroup>
+
+  <Target Name="ValidateMagicCataloguePath" BeforeTargets="PrepareForBuild" Condition="'$(MagicCataloguePath)' != ''">
+    <Error Condition="!Exists('$(MagicCataloguePath)')" Text="MagicCataloguePath does not exist: $(MagicCataloguePath)" />
+  </Target>
+
+</Project>

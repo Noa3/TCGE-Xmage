@@ -1,0 +1,124 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/UI/Frame/xmage/check-on.svg" id="check-on"]
+[ext_resource type="Texture2D" path="res://Assets/UI/Frame/xmage/check-off.svg" id="check-off"]
+[ext_resource type="Texture2D" path="res://Assets/UI/Frame/xmage/switch-on.svg" id="switch-on"]
+[ext_resource type="Texture2D" path="res://Assets/UI/Frame/xmage/switch-off.svg" id="switch-off"]
+
+[sub_resource type="StyleBoxFlat" id="popup"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.1294, 0.1216, 0.1922, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4235, 0.4000, 0.5647, 1.0)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.45)
+shadow_size = 8
+
+[sub_resource type="StyleBoxFlat" id="popup_hover"]
+content_margin_left = 4.0
+content_margin_top = 2.0
+content_margin_right = 4.0
+content_margin_bottom = 2.0
+bg_color = Color(0.1765, 0.1647, 0.2588, 1.0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.5608, 0.9412, 0.7843, 1.0)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="tooltip"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0784, 0.0745, 0.1216, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4235, 0.4000, 0.5647, 1.0)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="track"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.0549, 0.0510, 0.0863, 0.35)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="grab"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.4235, 0.4000, 0.5647, 0.75)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="grab_hot"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.5608, 0.9412, 0.7843, 1.0)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[resource]
+CheckBox/icons/checked = ExtResource("check-on")
+CheckBox/icons/checked_disabled = ExtResource("check-on")
+CheckBox/icons/unchecked = ExtResource("check-off")
+CheckBox/icons/unchecked_disabled = ExtResource("check-off")
+CheckButton/icons/checked = ExtResource("switch-on")
+CheckButton/icons/checked_disabled = ExtResource("switch-on")
+CheckButton/icons/unchecked = ExtResource("switch-off")
+CheckButton/icons/unchecked_disabled = ExtResource("switch-off")
+CheckBox/constants/h_separation = 8
+HScrollBar/styles/grabber = SubResource("grab")
+HScrollBar/styles/grabber_highlight = SubResource("grab_hot")
+HScrollBar/styles/grabber_pressed = SubResource("grab_hot")
+HScrollBar/styles/scroll = SubResource("track")
+HScrollBar/styles/scroll_focus = SubResource("track")
+PopupMenu/colors/font_accelerator_color = Color(0.7098, 0.6824, 0.8392, 1.0)
+PopupMenu/colors/font_color = Color(0.9529, 0.9451, 0.9843, 1.0)
+PopupMenu/colors/font_disabled_color = Color(0.2196, 0.2078, 0.2902, 1.0)
+PopupMenu/colors/font_hover_color = Color(1.0000, 1.0000, 1.0000, 1.0)
+PopupMenu/colors/font_separator_color = Color(0.5608, 0.9412, 0.7843, 1.0)
+PopupMenu/constants/item_end_padding = 10
+PopupMenu/constants/item_start_padding = 10
+PopupMenu/constants/v_separation = 10
+PopupMenu/font_sizes/font_size = 16
+PopupMenu/styles/hover = SubResource("popup_hover")
+PopupMenu/styles/panel = SubResource("popup")
+TooltipLabel/colors/font_color = Color(0.9529, 0.9451, 0.9843, 1.0)
+TooltipLabel/font_sizes/font_size = 15
+TooltipPanel/styles/panel = SubResource("tooltip")
+VScrollBar/styles/grabber = SubResource("grab")
+VScrollBar/styles/grabber_highlight = SubResource("grab_hot")
+VScrollBar/styles/grabber_pressed = SubResource("grab_hot")
+VScrollBar/styles/scroll = SubResource("track")
+VScrollBar/styles/scroll_focus = SubResource("track")

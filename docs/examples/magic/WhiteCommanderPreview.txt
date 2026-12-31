@@ -1,0 +1,76 @@
+NAME: Isamaru Armory
+FORMAT: commander
+COMMANDER: Isamaru, Hound of Konda
+
+# Casual singleton Commander example using bounded implemented card families.
+# The commander is included below: 100 cards total, 39 lands, no sideboard.
+# Load as an unsaved local draft; saving and room upload remain explicit actions.
+# Equipment enters unattached. Cast it, then pay Equip during your own main phase.
+# Swift Response needs a tapped creature; Swords to Plowshares gives its controller life.
+# Marble Diamond enters tapped; Command Tower and Arcane Signet use commander identity.
+37 Plains
+1 Command Tower
+1 Reliquary Tower
+1 Isamaru, Hound of Konda
+
+1 Elite Vanguard
+1 Savannah Lions
+1 Expedition Envoy
+1 Devoted Hero
+1 Healer's Hawk
+1 Lantern Kami
+1 Aven Skirmisher
+1 Kitesail Scout
+1 Armored Warhorse
+1 Blade of the Sixth Pride
+1 Oreskos Swiftclaw
+1 Cliffhaven Sell-Sword
+1 Dromoka Warrior
+1 Leonin Skyhunter
+1 Mistral Charger
+1 Courier Hawk
+1 Ajani's Sunstriker
+1 Bishop's Soldier
+1 Mesa Unicorn
+1 Alpine Watchdog
+1 Aerial Responder
+1 Chapel Geist
+1 Geist of the Moors
+1 Diving Griffin
+1 Eagle of the Watch
+1 Griffin Sentinel
+1 Healer's Flock
+1 Ghirapur Osprey
+1 Bastion Enforcer
+1 Keen-Eyed Archers
+1 Abbey Griffin
+1 Alabaster Kirin
+1 Armored Griffin
+1 Assault Griffin
+1 Aven Sentry
+1 Makindi Griffin
+1 Serra Angel
+1 Dawnstrike Paladin
+1 Ghostly Sentinel
+1 Enforcer Griffin
+
+1 Swords to Plowshares
+1 Disenchant
+1 Pacifism
+1 Holy Strength
+1 Revitalize
+1 Reviving Dose
+1 Swift Response
+1 Sol Ring
+1 Marble Diamond
+1 Arcane Signet
+1 Spellbook
+1 Accorder's Shield
+1 Strider Harness
+1 Fleetfeather Sandals
+1 Cobbled Wings
+1 Spidersilk Net
+1 Kitesail
+1 Leonin Scimitar
+1 Vulshok Morningstar
+1 Bonesplitter

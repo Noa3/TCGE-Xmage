@@ -1,0 +1,25 @@
+# Catalogue names that the engine's catalogue (Utils/mtg-cards-data.txt, XMage) spells differently from Scryfall.
+# Every entry was checked by hand against Scryfall's printing: same set, the collector number given (or the one noted),
+# the same mana cost, type line and rules text. The format-legality and colour-identity generators write each catalogue
+# name with the values of the Scryfall card or face it names, so a deck that uses the catalogue's spelling is judged
+# like the card. Only entries whose Scryfall card the tables carry are written; the others stay unknown (fail closed).
+# Corrections go here, never into the generated tables.
+# Columns (tab-separated): catalogue name, Scryfall card or face name, printing evidence.
+Amoeboid Changling	Amoeboid Changeling	Premium Deck Series: Slivers 3 = Scryfall h09 3
+Bloodforged War Axe	Bloodforged Battle-Axe	Commander 2017 50 = Scryfall c17 50 (preview name)
+Box of Freerange Goblins	Box of Free-Range Goblins	Unstable 77 = Scryfall ust 77
+Dark Imposter	Dark Impostor	Commander 2017 109 = Scryfall c17 109
+Dej  Vu	Déjà Vu	Portal Second Age 35 = Scryfall p02 36 (accented letters lost; same cost, type and text)
+Devil's Playground	Devils' Playground	Shadows over Innistrad 151 = Scryfall soi 151
+Fungal Escapade	Fungus Frolic	Bloomburrow Commander 28 = Scryfall blc 28, Adventure of Brightcap Badger (preview name)
+Jun n Efreet	Junún Efreet	Masters Edition IV 88 = Scryfall me4 88 (accented letter lost)
+Kongming, 'Sleeping Dragon'	Kongming, "Sleeping Dragon"	Masters Edition III 16 = Scryfall me3 16
+Pang Tong, 'Young Phoenix'	Pang Tong, "Young Phoenix"	Portal Three Kingdoms 14 = Scryfall ptk 14
+Prepared	Prepare	Amonkhet 220a = Scryfall akh 220, left half of Prepare // Fight
+Ratonhnhaketon	Ratonhnhaké꞉ton	Assassin's Creed 62 = Scryfall acr 62
+Sensei's Diving Top	Sensei's Divining Top	From the Vault: Exiled 10 = Scryfall v09 10
+Soundwave, Superior Champion	Soundwave, Superior Captain	Transformers 14 = Scryfall bot 14, back face of Soundwave, Sonic Spy (preview name)
+Sword of Dungeons and Dragons	Sword of Dungeons & Dragons	Unstable 1 = Scryfall ust 163
+Tempt with Sweets	Tempt with Treats	Wilds of Eldraine 93 = Scryfall woe 93, Adventure of Gumdrop Poisoner (preview name)
+The Ultimate Nightmare of Wizards of the Coast Customer Service	The Ultimate Nightmare of Wizards of the Coast® Customer Service	Unglued 53 = Scryfall ugl 53
+With Great Power...	With Great Power . . .	Marvel's Spider-Man 24 = Scryfall spm 24

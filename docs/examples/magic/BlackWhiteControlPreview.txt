@@ -1,0 +1,18 @@
+NAME: TCGEngine Black White Control Preview
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual two-player preview, not a Standard or Commander tournament deck.
+# Import and save locally; upload only when choosing this deck for a room.
+# Culling Sun also destroys your cheap creatures. Serra Angel and Siege Mastodon survive its mana-value limit.
+14 Plains
+10 Swamp
+4 Savannah Lions
+4 Silvercoat Lion
+4 Walking Corpse
+4 Scathe Zombies
+4 Siege Mastodon
+4 Serra Angel
+4 Night's Whisper
+4 Revitalize
+4 Culling Sun

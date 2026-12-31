@@ -1,0 +1,17 @@
+NAME: Guildgate Mana Preview
+FORMAT: constructed
+4 Azorius Guildgate
+4 Boros Guildgate
+4 Dimir Guildgate
+4 Golgari Guildgate
+4 Gruul Guildgate
+4 Izzet Guildgate
+4 Orzhov Guildgate
+4 Rakdos Guildgate
+4 Selesnya Guildgate
+4 Simic Guildgate
+4 Eager Cadet
+4 Fugitive Wizard
+4 Muck Rats
+4 Dwarven Trader
+4 Willow Elf

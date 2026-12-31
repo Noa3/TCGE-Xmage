@@ -1,0 +1,15 @@
+NAME: Combat Prowess Preview
+FORMAT: constructed
+
+9 Island
+9 Mountain
+6 Plains
+4 Monastery Swiftspear
+4 Stormchaser Mage
+4 Dragon Bell Monk
+4 Dragon-Style Twins
+4 Jeskai Brushmaster
+4 Opt
+4 Consider
+4 Shock
+4 Lightning Bolt

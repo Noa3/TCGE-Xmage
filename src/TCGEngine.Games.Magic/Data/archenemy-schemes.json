@@ -1,0 +1,926 @@
+{
+ "dataVersion": "archenemy-ac899594b1be6e2a",
+ "sourceFetchDate": "2026-12-08",
+ "source": "Scryfall search: t:scheme, unique=cards, sets dci, dsc, oarc, oe01",
+ "count": 102,
+ "cards": [
+  {
+   "name": "A Display of My Dark Power",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, until your next turn, whenever a player taps a land for mana, that player adds one mana of any type that land produced.",
+   "set": "OARC",
+   "collectorNumber": "8★",
+   "scryfallId": "c5287e77-890d-41bd-acc6-7a8f1866426d"
+  },
+  {
+   "name": "A Premonition of Your Demise",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, reveal the top two cards of your library and put them into your hand. When you reveal one or more nonland cards this way, this scheme deals damage equal to their total mana value to any target.",
+   "set": "DSC",
+   "collectorNumber": "353",
+   "scryfallId": "ced0976e-b855-4491-ae16-7280be818ab9"
+  },
+  {
+   "name": "A Reckoning Approaches",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, look at the top six cards of your library. You may put a creature card from among them onto the battlefield. Put the rest on the bottom of your library in any order.",
+   "set": "OE01",
+   "collectorNumber": "16★",
+   "scryfallId": "3c05afe6-c92f-440d-b09a-cc23b15da495"
+  },
+  {
+   "name": "All Shall Smolder in My Wake",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, destroy up to one target artifact, up to one target enchantment, and up to one target nonbasic land.",
+   "set": "OARC",
+   "collectorNumber": "2★",
+   "scryfallId": "c07620a1-dc3f-49a7-b2e9-aaff19faa85a"
+  },
+  {
+   "name": "All in Good Time",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, take an extra turn after this one. Schemes can't be set in motion that turn.",
+   "set": "OARC",
+   "collectorNumber": "1★",
+   "scryfallId": "17b941e9-5dcc-473e-a461-709d74e32a3c"
+  },
+  {
+   "name": "Approach My Molten Realm",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, until your next turn, if a source would deal damage, it deals double that damage instead.",
+   "set": "OARC",
+   "collectorNumber": "3★",
+   "scryfallId": "6fdcf1f6-6cb5-467e-90ed-66d7c51ff485"
+  },
+  {
+   "name": "Because I Have Willed It",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nSpells you cast cost {1} less to cast.\nAt the beginning of your opponents' end step, if they cast four or more spells this turn, abandon this scheme.",
+   "set": "OE01",
+   "collectorNumber": "1★",
+   "scryfallId": "ab9016e5-f64f-4574-bf30-da0456b1ddec"
+  },
+  {
+   "name": "Behold My Grandeur",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, add {U}{B}{R}.\nWhen you set this scheme in motion, if you control six or more lands, you may search your library for a card with mana value 6 or greater, reveal it, put it into your hand, then shuffle.",
+   "set": "OE01",
+   "collectorNumber": "2★",
+   "scryfallId": "79610a3e-7e54-4dad-85b4-96a8773e6c99"
+  },
+  {
+   "name": "Behold the Power of Destruction",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, destroy all nonland permanents target opponent controls.",
+   "set": "DSC",
+   "collectorNumber": "328",
+   "scryfallId": "c539d952-5c3d-4351-b682-db966348f862"
+  },
+  {
+   "name": "Bow to My Command",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nAs you set this scheme in motion, choose an opponent.\nCreatures the chosen player controls can't attack you or planeswalkers you control.\nAt the beginning of your opponents' end step, they may tap any number of untapped creatures they control with total power 8 or greater. If they do, abandon this scheme.",
+   "set": "OE01",
+   "collectorNumber": "3★",
+   "scryfallId": "9154812b-1716-4862-a176-9a11111ed12f"
+  },
+  {
+   "name": "Chaos Is My Plaything",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, for each opponent, exile target permanent that player controls. Then each player reveals cards from the top of their library until they reveal a permanent card, puts it onto the battlefield, and puts the rest on the bottom of their library in a random order.",
+   "set": "DSC",
+   "collectorNumber": "329",
+   "scryfallId": "9aca80a4-8973-412c-8f9e-7f66cf51bef5"
+  },
+  {
+   "name": "Choose Your Champion",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, target opponent chooses a player. Until your next turn, only you and the chosen player can cast spells and attack with creatures.",
+   "set": "DSC",
+   "collectorNumber": "330",
+   "scryfallId": "4432d03e-fbeb-4b76-b76d-3394520d02ea"
+  },
+  {
+   "name": "Choose Your Demise",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, look at the top four cards of your library and separate them into a face-down pile and a face-up pile. An opponent chooses one of those piles. Put the cards in that pile into your hand and the rest on the bottom of your library in any order.",
+   "set": "DSC",
+   "collectorNumber": "331",
+   "scryfallId": "b905efac-6373-4dbf-8d74-0c8509e52b57"
+  },
+  {
+   "name": "Dance, Pathetic Marionette",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent reveals cards from the top of their library until they reveal a creature card. Choose one of the revealed creature cards and put it onto the battlefield under your control. Put all other cards revealed this way into their owners' graveyards.",
+   "set": "OARC",
+   "collectorNumber": "6★",
+   "scryfallId": "d65edf9e-a859-4314-9e04-0c1d15f1dd39"
+  },
+  {
+   "name": "Dark Wings Bring Your Downfall",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nWhenever you attack, create a 5/5 black Demon creature token with flying that's tapped and attacking.\nAt the beginning of each end step, if two or more creatures died under your control this turn, abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "332",
+   "scryfallId": "60d9e943-5475-41de-95fa-65555257268b"
+  },
+  {
+   "name": "Delight in the Hunt",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a 3/3 black Horror creature token and prevent all damage that would be dealt to creatures you control this turn.",
+   "set": "OE01",
+   "collectorNumber": "5★",
+   "scryfallId": "9d27c789-b5b2-419e-a899-cf48e89b4701"
+  },
+  {
+   "name": "Drench the Soil in Their Blood",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, after this main phase, there is an additional combat phase followed by an additional main phase. Creatures you control gain vigilance until end of turn.",
+   "set": "DCI",
+   "collectorNumber": "57",
+   "scryfallId": "14e5d253-e075-4df4-98af-4ae43c000634"
+  },
+  {
+   "name": "Embrace My Diabolical Vision",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each player shuffles their hand and graveyard into their library. You draw seven cards, then each other player draws four cards.",
+   "set": "OARC",
+   "collectorNumber": "9★",
+   "scryfallId": "48d8a236-4a89-43ed-8e2b-464770a474b0"
+  },
+  {
+   "name": "Every Dream a Nightmare",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent discards a card. You draw a card for each land card discarded this way.",
+   "set": "OE01",
+   "collectorNumber": "6★",
+   "scryfallId": "0cf5227a-36ca-4c4c-8e61-e37bf92d41fd"
+  },
+  {
+   "name": "Every Hope Shall Vanish",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent reveals their hand. Choose a nonland card from each of those hands. Those players discard those cards.",
+   "set": "OARC",
+   "collectorNumber": "10★",
+   "scryfallId": "7b149aac-b827-4f0b-a8de-0051777bd90e"
+  },
+  {
+   "name": "Every Last Vestige Shall Rot",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, you may pay {X}. If you do, put each nonland permanent target player controls with mana value X or less on the bottom of its owner's library.",
+   "set": "OARC",
+   "collectorNumber": "11★",
+   "scryfallId": "c6f67230-8208-4a77-af66-661de044e188"
+  },
+  {
+   "name": "Evil Comes to Fruition",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create seven 0/1 green Plant creature tokens. If you control ten or more lands, create seven 3/3 green Elemental creature tokens instead.",
+   "set": "OARC",
+   "collectorNumber": "12★",
+   "scryfallId": "c8bd9f72-466c-4c31-9d32-429b9985a9fb"
+  },
+  {
+   "name": "Fear My Authority",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nCreatures you control get +2/+2 and have fear. (They can't be blocked except by artifact creatures and/or black creatures.)\nAt the beginning of your upkeep, abandon this scheme unless you discard a card or pay 3 life.",
+   "set": "DSC",
+   "collectorNumber": "333",
+   "scryfallId": "d946f827-22d4-4681-b6dd-4e05b0101aa9"
+  },
+  {
+   "name": "Feed the Machine",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, target opponent chooses self or others. If that player chooses self, the player sacrifices two creatures of their choice. If the player chooses others, each of your other opponents sacrifices a creature of their choice.",
+   "set": "OARC",
+   "collectorNumber": "14★",
+   "scryfallId": "fefabce3-1384-442c-a6f8-d1e205023c11"
+  },
+  {
+   "name": "For Each of You, a Gift",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, for each opponent, create a 3/3 black Horror creature token that attacks that player each combat if able.",
+   "set": "OE01",
+   "collectorNumber": "7★",
+   "scryfallId": "62e12aa1-873b-4983-8675-760b3100e254"
+  },
+  {
+   "name": "I Am Duskmourn",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nAt the beginning of your end step, you may cast a spell from your hand without paying its mana cost. If you do, abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "334",
+   "scryfallId": "fe69d226-ded2-43b3-aa37-b311f97199c5"
+  },
+  {
+   "name": "I Am Never Alone",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a token that's a copy of your commander, except it's not legendary.",
+   "set": "DSC",
+   "collectorNumber": "335",
+   "scryfallId": "beb6fa82-0b01-457f-9d74-288241d63424"
+  },
+  {
+   "name": "I Am Untouchable",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nYou and permanents you control have hexproof.\nWhen combat damage is dealt to you, create a 4/4 colorless Scarecrow artifact creature token with vigilance, then abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "336",
+   "scryfallId": "30c176fd-af4d-41f3-bc55-6961bba7bc38"
+  },
+  {
+   "name": "I Bask in Your Silent Awe",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nEach opponent can't cast more than one spell each turn.\nAt the beginning of your upkeep, if no opponent cast a spell since your last turn ended, abandon this scheme.",
+   "set": "OARC",
+   "collectorNumber": "15★",
+   "scryfallId": "ca36efdd-c60c-412c-9fd5-5e6b97d2f9cd"
+  },
+  {
+   "name": "I Call for Slaughter",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create three 1/1 red Devil creature tokens with \"When this token dies, it deals 1 damage to any target.\" They gain haste until end of turn. If a source you control would deal damage this turn, it deals that much damage plus 1 instead.",
+   "set": "DSC",
+   "collectorNumber": "337",
+   "scryfallId": "16964704-2beb-4c65-a59e-17f31d273a5b"
+  },
+  {
+   "name": "I Call on the Ancient Magics",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each other player searches their library for a card, reveals it, and puts it into their hand. Then you search your library for two cards and put them into your hand. Each player shuffles.",
+   "set": "OARC",
+   "collectorNumber": "16★",
+   "scryfallId": "d5e0c5aa-af7f-4a6c-a04d-8c890c0c5d75"
+  },
+  {
+   "name": "I Delight in Your Convulsions",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent loses 3 life. You gain life equal to the life lost this way.",
+   "set": "OARC",
+   "collectorNumber": "17★",
+   "scryfallId": "058e4bfc-9f3a-46bc-a9ba-3b9895fd7850"
+  },
+  {
+   "name": "I Know All, I See All",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nUntap all permanents you control during each opponent's untap step.\nAt the beginning of each end step, if three or more cards were put into your graveyard this turn from anywhere, abandon this scheme.",
+   "set": "OARC",
+   "collectorNumber": "18★",
+   "scryfallId": "1f17ac75-8e49-42a3-8a31-2e2d5f65316e"
+  },
+  {
+   "name": "I Will Savor Your Agony",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose three. You may choose the same mode more than once.\n• Destroy target creature.\n• Target player draws a card.\n• Target player gains 5 life.",
+   "set": "DSC",
+   "collectorNumber": "338",
+   "scryfallId": "eac686d2-9d30-4c9f-9b29-63b9bf91c647"
+  },
+  {
+   "name": "Ignite the Cloneforge!",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a token that's a copy of target permanent an opponent controls.",
+   "set": "OARC",
+   "collectorNumber": "19★",
+   "scryfallId": "8132c357-a770-4bbc-a074-772af3732110"
+  },
+  {
+   "name": "Imprison This Insolent Wretch",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nWhen you set this scheme in motion, choose an opponent.\nPermanents the chosen player controls don't untap during their untap step.\nWhen the chosen player is attacked or becomes the target of a spell or ability, abandon this scheme.",
+   "set": "DCI",
+   "collectorNumber": "58",
+   "scryfallId": "fee17785-2a29-4998-a34e-b738de955d53"
+  },
+  {
+   "name": "Into the Earthen Maw",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, exile up to one target creature with flying, up to one target creature without flying, and all cards from up to one target opponent's graveyard.",
+   "set": "OARC",
+   "collectorNumber": "20★",
+   "scryfallId": "382e7dfd-1e9a-4638-9543-10f704fbd2ae"
+  },
+  {
+   "name": "Introductions Are in Order",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose one —\n• Search your library for a creature card, reveal it, put it into your hand, then shuffle.\n• You may put a creature card from your hand onto the battlefield.",
+   "set": "OARC",
+   "collectorNumber": "21★",
+   "scryfallId": "a7fef31b-1dcb-4b87-b0da-e942571efe2b"
+  },
+  {
+   "name": "Kneel Before My Legions",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose one —\n• Create a 4/4 colorless Scarecrow artifact creature token with vigilance.\n• Creatures you control get +3/+3 and gain vigilance and trample until end of turn.",
+   "set": "DSC",
+   "collectorNumber": "339",
+   "scryfallId": "3060197a-ec7f-40fe-b361-1f49c173a22f"
+  },
+  {
+   "name": "Know Evil",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, until your next turn, up to one target opponent can't attack with creatures, up to one target opponent can't cast creature spells, and up to one target opponent can't cast noncreature spells. You can't choose any player as a target more than once.",
+   "set": "OE01",
+   "collectorNumber": "8★",
+   "scryfallId": "ef43192f-4e83-4ffc-a932-4ecf211b4a4a"
+  },
+  {
+   "name": "Know Naught but Fire",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, it deals damage to each opponent equal to the number of cards in that player's hand.",
+   "set": "OARC",
+   "collectorNumber": "23★",
+   "scryfallId": "e5d3a1cd-d6cd-48ed-b6b3-35cf8e193832"
+  },
+  {
+   "name": "Look Skyward and Despair",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a 5/5 red Dragon creature token with flying.",
+   "set": "OARC",
+   "collectorNumber": "24★",
+   "scryfallId": "136f72e2-0b39-4241-bd89-1dc41af79efe"
+  },
+  {
+   "name": "Make Yourself Useful",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, destroy target creature an opponent controls. If a creature is destroyed this way, you gain life equal to its toughness.",
+   "set": "OE01",
+   "collectorNumber": "9★",
+   "scryfallId": "f008b858-033f-43c2-a8ca-87b5ba41658f"
+  },
+  {
+   "name": "May Civilization Collapse",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, target opponent chooses self or others. If that player chooses self, that player sacrifices two lands of their choice. If the player chooses others, each of your other opponents sacrifices a land of their choice.",
+   "set": "OARC",
+   "collectorNumber": "25★",
+   "scryfallId": "170ee3d9-f7a2-4b45-bab1-4054c0ed8f9b"
+  },
+  {
+   "name": "Mine Is the Only Truth",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nWhenever a player casts a spell, you draw a card.\nAt the beginning of your upkeep, if you drew a card last turn, abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "340",
+   "scryfallId": "70a37eed-0d6c-4164-8c1c-c67bc7d34b5f"
+  },
+  {
+   "name": "Mortal Flesh Is Weak",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent's life total becomes the lowest life total among your opponents.",
+   "set": "OARC",
+   "collectorNumber": "26★",
+   "scryfallId": "b7354c62-f79c-43d5-9c6e-270f35a77ee4"
+  },
+  {
+   "name": "My Champion Stands Supreme",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nYour commander has ward {2}.\nWhenever your commander attacks, put two +1/+1 counters on it.\nWhen your commander leaves the battlefield, abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "341",
+   "scryfallId": "034530f2-0a63-4b9e-a043-948507b45faa"
+  },
+  {
+   "name": "My Crushing Masterstroke",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, gain control of all nonland permanents your opponents control until end of turn. Untap those permanents. They gain haste until end of turn. Each of them attacks its owner this turn if able.",
+   "set": "DSC",
+   "collectorNumber": "342",
+   "scryfallId": "3623d4e2-fe39-4a41-b04e-e972431df5d4"
+  },
+  {
+   "name": "My Followers Ascend",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, put five +1/+1 counters on a creature you control and it gains flying and vigilance until end of turn. If you control no creatures, instead create a 4/4 colorless Scarecrow artifact creature token with vigilance.",
+   "set": "DSC",
+   "collectorNumber": "343",
+   "scryfallId": "5cdd3912-cba1-406f-9d50-5e656456ef11"
+  },
+  {
+   "name": "My Forces Are Innumerable",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nAt the beginning of your end step, create a 3/3 black Horror creature token.\nAt the beginning of your opponents' end step, they may sacrifice two creatures of their choice. If they do, abandon this scheme.",
+   "set": "OE01",
+   "collectorNumber": "11★",
+   "scryfallId": "ffedba3e-8e4b-430c-8428-170d393918cf"
+  },
+  {
+   "name": "My Genius Knows No Bounds",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, you may pay {X}. If you do, you gain X life and draw X cards.",
+   "set": "OARC",
+   "collectorNumber": "28★",
+   "scryfallId": "d6c88092-6a6a-4177-9dc5-18627b85a084"
+  },
+  {
+   "name": "My Laughter Echoes",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nWhenever you set a non-ongoing scheme in motion, you may abandon this scheme. If you do, set that scheme in motion again.",
+   "set": "DSC",
+   "collectorNumber": "344",
+   "scryfallId": "2b51cbac-c506-461b-9e9d-ec2616677825"
+  },
+  {
+   "name": "My Tendrils Run Deep",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nYou may play an additional land on each of your turns.\nAt the beginning of your end step, if you control six or more lands, draw two cards, then abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "345",
+   "scryfallId": "1829a79c-9384-4597-9003-b90568d82e13"
+  },
+  {
+   "name": "My Undead Horde Awakens",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nAt the beginning of your end step, you may put target creature card from an opponent's graveyard onto the battlefield under your control.\nWhen a creature put onto the battlefield with this scheme dies, abandon this scheme.",
+   "set": "OARC",
+   "collectorNumber": "29★",
+   "scryfallId": "1812bb11-0643-4559-81d0-74731b2a25fb"
+  },
+  {
+   "name": "My Wealth Will Bury You",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a number of Treasure tokens equal to the number of artifacts and enchantments your opponents control. If they control fewer than four artifacts and enchantments, create four Treasure tokens instead. (Treasure tokens are artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+   "set": "DSC",
+   "collectorNumber": "346",
+   "scryfallId": "a72d9f7d-9a07-4875-94c1-c4193ca46b75"
+  },
+  {
+   "name": "My Will Is Irresistible",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose up to three nonland permanents you don't control. Target opponent chooses one of those permanents. You gain control of the rest.",
+   "set": "DSC",
+   "collectorNumber": "347",
+   "scryfallId": "ee4f0194-3ad0-49ab-8114-61961f4dd0e2"
+  },
+  {
+   "name": "My Wings Enfold All",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose one —\n• Draw two cards.\n• Until end of turn, whenever you cast an instant or sorcery spell, copy it. You may choose new targets for the copy.",
+   "set": "DSC",
+   "collectorNumber": "348",
+   "scryfallId": "64c9bdfc-b6d7-4c97-8837-3d3e5b89a51b"
+  },
+  {
+   "name": "My Wish Is Your Command",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent reveals their hand. You may choose a noncreature, nonland card revealed this way and cast it without paying its mana cost.",
+   "set": "OARC",
+   "collectorNumber": "30★",
+   "scryfallId": "1bf33ac0-772e-45f9-ae69-9f6d5938bcfa"
+  },
+  {
+   "name": "Nature Demands an Offering",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, target opponent chooses a creature you don't control and puts it on top of its owner's library, then repeats this process for an artifact, an enchantment, and a land. Then the owner of each permanent chosen this way shuffles.",
+   "set": "OARC",
+   "collectorNumber": "31★",
+   "scryfallId": "88bb31fb-e7df-47e2-88dc-18a29ea8ee98"
+  },
+  {
+   "name": "Nature Shields Its Own",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nWhenever a creature attacks and isn't blocked, if you're the defending player, create a 0/1 green Plant creature token that's blocking that creature.\nWhen four or more creatures attack you, abandon this scheme at end of combat.",
+   "set": "OARC",
+   "collectorNumber": "32★",
+   "scryfallId": "8e6c64f4-529b-4ee2-a2d9-ee0b2041f4f0"
+  },
+  {
+   "name": "No One Will Hear Your Cries",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent chooses a creature they control, then sacrifices the rest.",
+   "set": "OE01",
+   "collectorNumber": "13★",
+   "scryfallId": "e36b3b7c-636f-407c-befa-43d445d1fd5f"
+  },
+  {
+   "name": "No Secret Is Hidden from Me",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, exile cards from the top of your library until you exile a nonland card. You may cast that card without paying its mana cost. Then if you control six or more lands, repeat this process once.",
+   "set": "DSC",
+   "collectorNumber": "349",
+   "scryfallId": "9a1f7e63-42b5-4b3a-9403-50766900a473"
+  },
+  {
+   "name": "Nothing Can Stop Me Now",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nIf a source an opponent controls would deal damage to you, prevent 1 of that damage.\nAt the beginning of each end step, if you've been dealt 5 or more damage this turn, abandon this scheme.",
+   "set": "OARC",
+   "collectorNumber": "33★",
+   "scryfallId": "6140a08a-be62-460a-a85a-5caa3d88bf29"
+  },
+  {
+   "name": "Only Blood Ends Your Nightmares",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent sacrifices a creature of their choice. Then each opponent who didn't sacrifice a creature discards two cards.",
+   "set": "OARC",
+   "collectorNumber": "34★",
+   "scryfallId": "48942e5b-33ab-452e-96d2-8834af1bb697"
+  },
+  {
+   "name": "Only I Know What Awaits",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, for each card type among permanents your opponents control, you may put a permanent card of that type from your hand onto the battlefield.",
+   "set": "DSC",
+   "collectorNumber": "350",
+   "scryfallId": "624565f0-41c1-4df5-a95e-d3e4a1a29618"
+  },
+  {
+   "name": "Pay Tribute to Me",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent sacrifices a creature of their choice. If you control six or more lands, each opponent sacrifices another creature of their choice.",
+   "set": "OE01",
+   "collectorNumber": "14★",
+   "scryfallId": "9fa84eeb-f8bc-4a72-93b2-1e12652f6885"
+  },
+  {
+   "name": "Perhaps You've Met My Cohort",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, search your library for a planeswalker card, put it onto the battlefield, then shuffle your library.",
+   "set": "DCI",
+   "collectorNumber": "55",
+   "scryfallId": "9fdda372-05b0-47ca-ac74-713037bcac17"
+  },
+  {
+   "name": "Plots That Span Centuries",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, the next time you would set a scheme in motion, set three schemes in motion instead.",
+   "set": "DSC",
+   "collectorNumber": "351",
+   "scryfallId": "20e45c7d-1ea4-4f4a-bb35-83dcf781256e"
+  },
+  {
+   "name": "Power Without Equal",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, draw three cards. You have no maximum hand size until your next turn. If you control six or more lands, you may cast up to three spells from your hand without paying their mana costs.",
+   "set": "DSC",
+   "collectorNumber": "352",
+   "scryfallId": "c3617d6c-f5a4-4f36-98a5-880985c7cca2"
+  },
+  {
+   "name": "Reality Is Mine to Control",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nWhenever you cast a spell, you may abandon this scheme. If you do, copy that spell, and you may choose new targets for the copy. (A copy of a permanent spell becomes a token.)",
+   "set": "DSC",
+   "collectorNumber": "354",
+   "scryfallId": "f7a4e365-922c-4499-a865-a37c73f96962"
+  },
+  {
+   "name": "Realms Befitting My Majesty",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+   "set": "OARC",
+   "collectorNumber": "36★",
+   "scryfallId": "873ea66b-030f-4a3f-ab74-b2e7d135f1bd"
+  },
+  {
+   "name": "Roots of All Evil",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create five 1/1 green Saproling creature tokens.",
+   "set": "OARC",
+   "collectorNumber": "37★",
+   "scryfallId": "c00f6b2c-8340-4b22-9553-252bb2905c6e"
+  },
+  {
+   "name": "Rot Like the Scum You Are",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a 2/2 green Ooze creature token, then put a number of +1/+1 counters on it equal to the number of lands your opponents control.",
+   "set": "DSC",
+   "collectorNumber": "355",
+   "scryfallId": "a3352d8f-8c1f-4f97-9e06-b462bc69331b"
+  },
+  {
+   "name": "Rotted Ones, Lay Siege",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, for each opponent, create a 2/2 black Zombie creature token that attacks that player each combat if able.",
+   "set": "OARC",
+   "collectorNumber": "38★",
+   "scryfallId": "5fedc387-8479-4bff-9378-93789f3ce8a0"
+  },
+  {
+   "name": "Running Is Useless",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose any number of creatures with different mana values. Destroy those creatures.",
+   "set": "DSC",
+   "collectorNumber": "356",
+   "scryfallId": "20b0d2ea-2777-4e7a-b883-c8a525744420"
+  },
+  {
+   "name": "Surrender Your Thoughts",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, target opponent chooses self or others. If that player chooses self, that player discards four cards. If the player chooses others, each of your other opponents discards two cards.",
+   "set": "OARC",
+   "collectorNumber": "39★",
+   "scryfallId": "5ee25726-12a9-4fe1-ae9f-60d3ad644439"
+  },
+  {
+   "name": "The Dead Shall Serve",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, for each opponent, put up to one target creature card from that player's graveyard onto the battlefield under your control. Each of those creatures attacks its owner each combat if able.",
+   "set": "OARC",
+   "collectorNumber": "7★",
+   "scryfallId": "ddd87e69-e660-4ce7-8953-344e2602a999"
+  },
+  {
+   "name": "The Fate of the Flammable",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, target opponent chooses self or others. If that player chooses self, this scheme deals 6 damage to that player. If the player chooses others, this scheme deals 3 damage to each of your other opponents.",
+   "set": "OARC",
+   "collectorNumber": "13★",
+   "scryfallId": "443e311e-e78f-44ab-bb6d-f1f6227deed9"
+  },
+  {
+   "name": "The Iron Guardian Stirs",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, create a 4/6 colorless Golem artifact creature token.",
+   "set": "OARC",
+   "collectorNumber": "22★",
+   "scryfallId": "62902518-c284-4842-995c-9b4eba2427ec"
+  },
+  {
+   "name": "The Mighty Will Fall",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose an opponent with the highest life total among your opponents. That player loses 7 life.",
+   "set": "OE01",
+   "collectorNumber": "10★",
+   "scryfallId": "67098362-47be-4c5d-8189-6bf4e6807f06"
+  },
+  {
+   "name": "The Pieces Are Coming Together",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, draw two cards. Artifact spells you cast this turn cost {2} less to cast.",
+   "set": "OARC",
+   "collectorNumber": "35★",
+   "scryfallId": "64d3c5aa-1fc9-4ec4-b876-21c24e36c5a7"
+  },
+  {
+   "name": "The Very Soil Shall Shake",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nCreatures you control get +2/+2 and have trample.\nWhen a creature you control dies, abandon this scheme.",
+   "set": "OARC",
+   "collectorNumber": "41★",
+   "scryfallId": "a92f4ac3-c179-4adb-9836-de95dac0f6b6"
+  },
+  {
+   "name": "There Is No Refuge",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, it deals 3 damage to up to one target creature. Create a 3/3 black Horror creature token.",
+   "set": "OE01",
+   "collectorNumber": "17★",
+   "scryfallId": "215b1959-8807-4160-b8ef-d363970bf068"
+  },
+  {
+   "name": "This World Belongs to Me",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, draw two cards. You may play an additional land this turn.",
+   "set": "OE01",
+   "collectorNumber": "18★",
+   "scryfallId": "d074f128-db41-4f6f-8a4e-1c5bb010695e"
+  },
+  {
+   "name": "Time Bends to My Will",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, take an extra turn after this one. Skip the untap step of that turn.",
+   "set": "DSC",
+   "collectorNumber": "357",
+   "scryfallId": "c57f6885-227a-4023-b1cf-7bfdf8a8f12a"
+  },
+  {
+   "name": "Tooth, Claw, and Tail",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, destroy up to three target nonland permanents.",
+   "set": "OARC",
+   "collectorNumber": "40★",
+   "scryfallId": "5b42e4a9-4944-4511-a7e3-ac15e03463a9"
+  },
+  {
+   "name": "What's Yours Is Now Mine",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, gain control of target creature an opponent controls and untap it.",
+   "set": "OE01",
+   "collectorNumber": "19★",
+   "scryfallId": "bd7e0cdb-9239-4b29-935d-df0ded1bb217"
+  },
+  {
+   "name": "When Will You Learn?",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent exiles the top card of their library. You may cast any number of spells from among cards exiled this way without paying their mana costs.",
+   "set": "DSC",
+   "collectorNumber": "358",
+   "scryfallId": "7035e079-df40-4cbc-ad89-837a1c99320c"
+  },
+  {
+   "name": "Which of You Burns Brightest?",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, you may pay {X}. If you do, this scheme deals X damage to target opponent or planeswalker and each creature that player or that planeswalker's controller controls.",
+   "set": "OARC",
+   "collectorNumber": "42★",
+   "scryfallId": "98b5350a-5279-4290-b969-654a79b43baf"
+  },
+  {
+   "name": "You Are Unworthy of Mercy",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent sacrifices a nonland permanent of their choice. If you control six or more lands, each opponent sacrifices three nonland permanents of their choice instead.",
+   "set": "DSC",
+   "collectorNumber": "359",
+   "scryfallId": "d17f5640-5477-49fd-bedd-4a3d9f768e4f"
+  },
+  {
+   "name": "You Cannot Hide from Me",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up until it's abandoned.)\nAt the beginning of combat on your turn, up to one target creature gets +2/+2 and gains vigilance until end of turn. It can't be blocked this turn.\nAt the beginning of each opponent's end step, if that player has less than half their starting life total, abandon this scheme.",
+   "set": "DSC",
+   "collectorNumber": "360",
+   "scryfallId": "2273beae-1ae9-438a-84cb-00f206ad971e"
+  },
+  {
+   "name": "You Exist Only to Amuse",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose one. If you control six or more lands, choose both instead.\n• Create three 1/1 red Devil creature tokens with \"When this token dies, it deals 1 damage to any target.\"\n• Until your next turn, creatures your opponents control have base power and toughness 1/1 and lose all abilities.",
+   "set": "DSC",
+   "collectorNumber": "361",
+   "scryfallId": "0fea7f06-f607-42a2-bb2f-50af43a0ff3a"
+  },
+  {
+   "name": "You Live Only Because I Will It",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, you may redistribute any number of life totals. (Each affected player or team gets one of those life totals back.)",
+   "set": "DSC",
+   "collectorNumber": "362",
+   "scryfallId": "3feca7ae-e3ab-42a7-812a-b7729af00318"
+  },
+  {
+   "name": "You Will Know True Suffering",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, it deals damage equal to your commander's mana value to each noncommander creature your opponents control.",
+   "set": "DSC",
+   "collectorNumber": "363",
+   "scryfallId": "6fcc93c4-5aa8-42d8-8895-23a5bc4adf7c"
+  },
+  {
+   "name": "Your Fate Is Thrice Sealed",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, reveal the top three cards of your library. Put all land cards revealed this way onto the battlefield and the rest into your hand.",
+   "set": "OARC",
+   "collectorNumber": "43★",
+   "scryfallId": "aea1a231-03d2-4f75-8a43-c5e38ea0dae7"
+  },
+  {
+   "name": "Your Inescapable Doom",
+   "kind": "ongoing-scheme",
+   "typeLine": "Ongoing Scheme",
+   "oracleText": "(An ongoing scheme remains face up.)\nAt the beginning of your end step, put a doom counter on this scheme, then this scheme deals damage equal to the number of doom counters on it to the opponent with the highest life total among your opponents. If two or more players are tied for highest life total, you choose one.",
+   "set": "DCI",
+   "collectorNumber": "56",
+   "scryfallId": "9badcc58-0281-499c-9e1f-5d894761ca61"
+  },
+  {
+   "name": "Your Mistake Is My Triumph",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each player mills three cards. Then you put a permanent card from among the milled cards onto the battlefield under your control.",
+   "set": "DSC",
+   "collectorNumber": "364",
+   "scryfallId": "8b7b3cd0-aff1-4830-bc86-9f6f74c7fa15"
+  },
+  {
+   "name": "Your Nightmares Are Delicious",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, each opponent who has more than five cards in hand discards cards equal to the difference. Then if fewer than three cards were discarded this way, you draw three cards.",
+   "set": "DSC",
+   "collectorNumber": "365",
+   "scryfallId": "d7f9b608-9f76-4af7-8b03-f6f3aa463ac5"
+  },
+  {
+   "name": "Your Own Face Mocks You",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, choose up to two target creatures your opponents control. For each one, create a token that's a copy of it. If you created fewer than two tokens this way, create a number of 4/4 colorless Scarecrow artifact creature tokens with vigilance equal to the difference.",
+   "set": "DSC",
+   "collectorNumber": "366",
+   "scryfallId": "f0f3acdc-6bd5-41c4-bd61-91a564e10c55"
+  },
+  {
+   "name": "Your Plans Mean Nothing",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, any number of target players each discard their hands. Each opponent draws cards equal to the number of cards that player discarded minus one. Then if you discarded a card this way, draw seven cards.",
+   "set": "DSC",
+   "collectorNumber": "367",
+   "scryfallId": "da74c6be-978f-4c0d-962f-a55d5e9d2742"
+  },
+  {
+   "name": "Your Puny Minds Cannot Fathom",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, draw four cards. You have no maximum hand size until your next turn.",
+   "set": "OARC",
+   "collectorNumber": "44★",
+   "scryfallId": "59c34f7e-bc72-47d1-a61a-ec9b94af47b7"
+  },
+  {
+   "name": "Your Will Is Not Your Own",
+   "kind": "scheme",
+   "typeLine": "Scheme",
+   "oracleText": "When you set this scheme in motion, gain control of target creature an opponent controls until end of turn. Untap that creature. It gets +3/+3 and gains trample and haste until end of turn.",
+   "set": "OARC",
+   "collectorNumber": "45★",
+   "scryfallId": "2af68abe-606d-467f-b38f-7604c05a3139"
+  }
+ ]
+}

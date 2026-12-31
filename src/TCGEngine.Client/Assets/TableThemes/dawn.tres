@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="TableTheme" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Presentation/TableTheme.cs" id="1"]
+[ext_resource type="PackedScene" path="res://Assets/TableLights/dawn.glb" id="2"]
+[ext_resource type="Texture2D" path="res://Assets/MtgEdition/table-inlay.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+Caption = "match.theme.dawn"
+Accent = Color(1.0, 0.749, 0.5412, 1)
+Lantern = ExtResource("2")
+Inlay = ExtResource("3")
+Felt = Color(0.0784, 0.1765, 0.1804, 1)
+Metal = Color(0.7843, 0.5098, 0.3412, 1)
+Key = Color(0.8784, 0.9294, 1.0, 1)
+Fill = Color(0.5216, 0.6745, 0.7451, 1)
+Rail = Color(0.1647, 0.2196, 0.2235, 1)
+LampEnergy = 3.6
+Saturation = 0.94
+Sparkle = 0.18
+Motes = 12
+SoundBank = ""

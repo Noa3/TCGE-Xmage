@@ -1,0 +1,44 @@
+{
+  "name": "Terror",
+  "forPrintings": [
+    "terror|battle-royale-box-set",
+    "terror|beatdown-box-set",
+    "terror|classic-sixth-edition",
+    "terror|fifth-edition",
+    "terror|fourth-edition",
+    "terror|friday-night-magic",
+    "terror|limited-edition-alpha",
+    "terror|limited-edition-beta",
+    "terror|magic-player-rewards",
+    "terror|masters-edition-iv",
+    "terror|mirrodin",
+    "terror|revised-edition",
+    "terror|starter-2000",
+    "terror|tenth-edition",
+    "terror|unlimited-edition"
+  ],
+  "source": { "producer": "manual", "certified": "telemetry" },
+  "abilities": [
+    {
+      "kind": "spell",
+      "covers": "Destroy target nonartifact, nonblack creature. It can't be regenerated.",
+      "targets": [
+        {
+          "zone": "battlefield",
+          "controller": "any",
+          "count": 1,
+          "filter": {
+            "all": [
+              { "is-a": ["creature"] },
+              { "not": { "is-a": ["artifact"] } },
+              { "not": { "is-color": ["black"] } }
+            ]
+          }
+        }
+      ],
+      "effects": [
+        { "kind": "destroy-target", "args": { "no-regenerate": true } }
+      ]
+    }
+  ]
+}

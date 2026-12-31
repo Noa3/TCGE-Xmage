@@ -1,0 +1,12 @@
+{
+  "name": "Doom Blade",
+  "source": { "producer": "manual", "certified": "telemetry" },
+  "abilities": [ {
+    "kind": "spell",
+    "covers": "Destroy target nonblack creature.",
+    "targets": [ { "filter": { "all": [
+      { "is-a": ["creature"] }, { "not": { "is-color": ["black"] } }
+    ] } } ],
+    "effects": [ { "kind": "destroy-target" } ]
+  } ]
+}

@@ -1,0 +1,12 @@
+NAME: Flying Entry Loot Preview
+FORMAT: constructed
+
+# Casual preview. A featured flyer draws one card as it enters, then you choose a discard.
+32 Island
+4 Owl Familiar
+4 Screeching Drake
+4 Sky-Eel School
+4 Quicksilver Fisher
+4 Merfolk of the Pearl Trident
+4 Coral Merfolk
+4 Opt

@@ -1,0 +1,14 @@
+NAME: TCGEngine Entry Mana Preview
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual preview. The creatures' mana triggers can be responded to before adding mana.
+4 Akki Rockspeaker (Champions of Kamigawa) 154
+4 Priest of Gix (Foundations Jumpstart) 121
+4 Priest of Urabrask (New Phyrexia) 90
+4 Lightning Bolt
+4 Shock
+4 Raging Goblin
+4 Gray Ogre
+10 Swamp
+22 Mountain

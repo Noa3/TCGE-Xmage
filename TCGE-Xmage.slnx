@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TCGEngine.Core/TCGEngine.Core.csproj" />
+    <Project Path="src/TCGEngine.Games.Magic/TCGEngine.Games.Magic.csproj" />
+    <Project Path="src/TCGEngine.XMage/TCGEngine.XMage.csproj" />
+    <Project Path="src/TCGEngine.XMage.Bridge/TCGEngine.XMage.Bridge.csproj" />
+    <Project Path="src/TCGEngine.Bots/TCGEngine.Bots.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TCGEngine.Tests/TCGEngine.Tests.csproj" />
+  </Folder>
+</Solution>

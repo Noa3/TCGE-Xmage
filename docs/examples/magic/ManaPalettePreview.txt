@@ -1,0 +1,23 @@
+NAME: Mana Palette Preview
+FORMAT: constructed
+2 Arcane Sanctum
+2 Crumbling Necropolis
+2 Jungle Shrine
+2 Savage Lands
+2 Seaside Citadel
+2 Frontier Bivouac
+2 Mystic Monastery
+2 Nomad Outpost
+2 Opulent Palace
+2 Sandsteppe Citadel
+3 Plains
+3 Island
+3 Swamp
+3 Mountain
+4 Forest
+4 Manalith
+4 Eager Cadet
+4 Fugitive Wizard
+4 Muck Rats
+4 Dwarven Trader
+4 Willow Elf

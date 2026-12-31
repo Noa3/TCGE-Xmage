@@ -1,0 +1,79 @@
+NAME: Syr Konrad Grim Harvest
+FORMAT: commander
+COMMANDER: Syr Konrad, the Grim
+
+# Creatures that want to die; Syr Konrad deals 1 damage to each opponent for every one of them.
+# 100 cards including the commander: 37 lands, 35 creatures. Every card is played by its printed rules.
+30 Swamp
+1 Reliquary Tower
+1 Barren Moor
+1 Polluted Mire
+1 Bojuka Bog
+1 Myriad Landscape
+1 Witch's Cottage
+1 Leechridden Swamp
+
+1 Syr Konrad, the Grim
+1 Gray Merchant of Asphodel
+1 Zulaport Cutthroat
+1 Blood Artist
+1 Falkenrath Noble
+1 Viscera Seer
+1 Carrion Feeder
+1 Bloodghast
+1 Reassembling Skeleton
+1 Ophiomancer
+1 Grave Titan
+1 Massacre Wurm
+1 Sheoldred, Whispering One
+1 Gravedigger
+1 Stitcher's Supplier
+1 Stinkweed Imp
+1 Plaguecrafter
+1 Fleshbag Marauder
+1 Merciless Executioner
+1 Grim Haruspex
+1 Midnight Reaper
+1 Harvester of Souls
+1 Pawn of Ulamog
+1 Pitiless Plunderer
+1 Butcher of Malakir
+1 Ravenous Chupacabra
+1 Shriekmaw
+1 Noxious Gearhulk
+1 Vito, Thorn of the Dusk Rose
+1 Ayara, First of Locthwain
+1 Kokusho, the Evening Star
+1 Yahenni, Undying Partisan
+1 Gonti, Lord of Luxury
+1 Sidisi, Undead Vizier
+1 Solemn Simulacrum
+
+1 Bitterblossom
+1 Phyrexian Arena
+1 Skullclamp
+1 Victimize
+1 Reanimate
+1 Animate Dead
+1 Living Death
+1 Dictate of Erebos
+1 Grave Pact
+1 Murder
+1 Hero's Downfall
+1 Go for the Throat
+1 Damnation
+1 Toxic Deluge
+1 Read the Bones
+1 Night's Whisper
+1 Sign in Blood
+1 Liliana's Mastery
+1 Charcoal Diamond
+1 Jet Medallion
+1 Mind Stone
+1 Oversold Cemetery
+1 Exsanguinate
+1 Village Rites
+1 Deadly Dispute
+1 Sol Ring
+1 Arcane Signet
+1 Commander's Sphere

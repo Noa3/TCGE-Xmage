@@ -1,0 +1,258 @@
+# Printings of which the imported catalogue has a gameplay column wrong: name|set|number|cost|type|power|toughness|text.
+# "=" keeps the catalogue's own column. A planeswalker's loyalty stands in the power column and its text in the toughness column,
+# as the catalogue itself writes them. Every value was compared with the card's official data (Oracle cost, type line, power and
+# toughness, 26 December 2026); creature types that only official updates changed are not listed here. Killer Whale and the Nightmare
+# of Magic 2015 are corrected by their own programs.
+Aeon Chronicler|Commander 2016|82|=|=|*|*|=
+Aerie Bowmasters|Dragons of Tarkir|170|{2}{G}{G}|Creature - Hound Archer|3|4|Reach <i>(This creature can block creatures with flying.)</i>$Megamorph {5}{G} <i>(You may cast this card face down as a 2/2 creature for {3}. Turn it face up at any time for its megamorph cost and put a +1/+1 counter on it.)</i>
+Alexi, Zephyr Mage|Prophecy|28|{3}{U}{U}|=|=|=|=
+Apocalypse Demon|Hour of Devastation|58|=|=|*|*|=
+Arlinn, Voice of the Pack|Jumpstart 2022|85|=|=|=|Each creature you control that's a Wolf or Werewolf enters the battlefield with an additional +1/+1 counter on it.$-2: Create a 2/2 green Wolf creature token.|=
+Auramancer|Planechase Anthology|2|=|Creature - Human Wizard|=|=|=
+Avatar of Woe|Conspiracy: Take the Crown|128|{6}{B}{B}|=|=|=|=
+Awakened Amalgam|Rivals of Ixalan|175|=|=|*|*|=
+Balshan Griffin|Odyssey|67|{3}{U}{U}|=|=|=|=
+Bazaar of Wonders|Mirage|55|{3}{U}{U}|=|=|=|=
+Bounding Krasis|Magic Origins|212|{1}{G}{U}|=|=|=|=
+Browbeat|Premium Deck Series: Fire & Lightning|21|=|Sorcery|=|=|=
+Buxton, Decorated Host|Alchemy: Bloomburrow|21|{3}{G}{G}{W}|=|=|=|=
+Charged Conjuration|Alchemy: Bloomburrow|14|{2}{R}|=|=|=|=
+Cinder Glade|Media Inserts|168|=|Land - Mountain Forest|=|=|=
+Consuming Aberration|Commander 2016|189|=|=|*|*|=
+Contingency Plan|Eldritch Moon|52|=|Sorcery|=|=|=
+Crow of Dark Tidings|Shadows over Innistrad|105|=|=|=|1|=
+Cryptolith Rite|Shadows over Innistrad|200|{1}{G}|=|=|=|=
+Dark Nourishment|Ixalan|97|{4}{B}|=|=|=|=
+Dazzling Flameweaver|Alchemy: Bloomburrow|23|{1}{B}{R}|=|3|3|=
+Deadbeat Attendant|Unfinity|69|=|=|1|1|=
+Desolation Twin|Battle for Zendikar|6|{10}|=|=|=|=
+Desolation Twin|Prerelease Events|253|{10}|=|=|=|=
+Diabolic Tutor|Conspiracy: Take the Crown|132|{2}{B}{B}|=|=|=|=
+Dispersing Orb|Onslaught|80|{3}{U}{U}|=|=|=|=
+Dragonstorm|From the Vault: Dragons|5|{8}{R}|Sorcery|=||Search your library for a Dragon permanent card and put it onto the battlefield. Then shuffle your library.$Storm <i>(When you cast this spell, copy it for each spell cast before it this turn.)</i>
+Dream Halls|Stronghold|28|{3}{U}{U}|=|=|=|=
+Dryad Arbor|From the Vault: Realms|5|=|=|1|1|=
+Duplicant|Masterpiece Series|35|=|Artifact Creature - Shapeshifter|=|=|=
+Duplicity|Tempest|60|{3}{U}{U}|=|=|=|=
+Eddie Brock|Marvel's Spider-Man|224|=|=|3|3|=
+Eddie Brock|Marvel's Spider-Man|233|=|=|3|3|=
+Eddie Brock|Marvel's Spider-Man|55|=|=|3|3|=
+Empress Galina|Invasion|54|{3}{U}{U}|=|=|=|=
+Enduring Scalelord|Commander 2016|196|{4}{G}{W}|=|=|=|=
+Energy Vortex|Mirage|64|{3}{U}{U}|=|=|=|=
+Enigma Drake|Amonkhet|198|=|=|*|=|=
+Entering|Dragon's Maze|124b|{4}{B}{R}|=|=|=|=
+Entrancing Melody|Ixalan|55|=|Sorcery|=|=|=
+Faith & Grief|Final Fantasy|283|{3}{W}{W}|=|=|=|=
+Faith & Grief|Final Fantasy|310|{3}{W}{W}|=|=|=|=
+Fated Intervention|Clash Pack|2|=|Instant|=|=|=
+Fervent Denial|Odyssey|86|{3}{U}{U}|=|=|=|=
+Flametongue Kavu|Friday Night Magic|58|{3}{R}|Creature - Kavu|=|=|=
+Forbidden Alchemy|Friday Night Magic|146|{2}{U}|=|=|=|=
+Forest|Judge Promo|93|=|Basic Land - Forest|=|=|=
+Forest|Rivals of Ixalan|196|=|Basic Land - Forest|=|=|=
+Foundry Champion|Prerelease Events|62|{4}{R}{W}|=|=|4|When Foundry Champion enters the battlefield, it deals damage to any target equal to the number of creatures you control.${R}: Foundry Champion gets +1/+0 until end of turn.${W}: Foundry Champion gets +0/+1 until end of turn.
+Fountainport Charmer|Alchemy: Bloomburrow|17|{1}{G}|=|2|=|=
+Frenzied Saddlebrute|Commander Legends|180|=|=|5|4|=
+Freyalise, Llanowar's Fury|Commander 2014|43|=|=|3|+2: Create a 1/1 green Elf Druid creature token with "{T}: Add {G}."$-2: Destroy target artifact or enchantment.$-6: Draw a card for each green creature you control.$Freyalise, Llanowar's Fury can be your commander.|
+Freyalise, Llanowar's Fury|Commander Anthology|111|=|=|3|+2: Create a 1/1 green Elf Druid creature token with "{T}: Add {G}."$-2: Destroy target artifact or enchantment.$-6: Draw a card for each green creature you control.$Freyalise, Llanowar's Fury can be your commander.|
+Geist of Saint Traft|Duel Decks: Blessed vs. Cursed|1|{1}{W}{U}|=|=|=|=
+Geist of Saint Traft|World Magic Cup Qualifiers|2|{1}{W}{U}|=|=|=|=
+Ghalta, Primal Hunger|Rivals of Ixalan|130|{10}{G}{G}|=|=|=|=
+Ghostly Prison|Planechase Anthology|7|=|Enchantment|=|=|=
+Gild|Born of the Gods|73|=|Sorcery|||Exile target creature. Put a colorless artifact token named Gold onto the battlefield. It has "Sacrifice this artifact: Add one mana of any color."
+Gilded Sentinel|Ixalan|239|=|=|3|3|=
+Glimmer of Genius|Kaladesh|49|=|Instant|=|=|=
+Glory|Prerelease Events|17|{3}{W}{W}|=|=|=|=
+Gnome-Made Engine|Unstable|148|=|Host Artifact Creature - Construct|=|=|=
+Goblin Warchief|Dominaria|130|=|Creature - Goblin Warrior|=|=|=
+Grip of Desolation|Battle for Zendikar|94|=|Instant|=|=|=
+Grove of the Burnwillows|From the Vault: Realms|8||Land|=||{tap}: Add {C}.${tap}: Add {R} or {G}. Each opponent gains 1 life.
+Gruesome Fate|Rivals of Ixalan|75|{2}{B}|=|=|=|=
+Hakim, Loreweaver|Mirage|68|{3}{U}{U}|=|=|=|=
+Heightened Awareness|Prophecy|37|{3}{U}{U}|=|=|=|=
+Hunter's Bow|Assassin's Creed|41|=|Artifact - Equipment|=|=|=
+Hydromorph Gull|Torment|40|{3}{U}{U}|=|=|=|=
+Hyena Umbra|Planechase Anthology|8|=|Enchantment - Aura|=|=|=
+Hymn to the Ages|Alchemy: Ixalan|6|{1}{U}|=|=|=|=
+Ice Cave|Apocalypse|24|{3}{U}{U}|=|=|=|=
+Ishgard, the Holy See|Final Fantasy|283||=|=|=|=
+Ishgard, the Holy See|Final Fantasy|310||=|=|=|=
+Island|Dominaria|256||=|=|=|=
+Island|Judge Promo|90|=|Basic Land - Island|=|=|=
+Island|Rivals of Ixalan|193|=|Basic Land - Island|=|=|=
+Jidoor, Aristocratic Capital|Final Fantasy|284||=|=|=|=
+Jidoor, Aristocratic Capital|Final Fantasy|311||=|=|=|=
+Kalonian Twingrove|Magic 2015|182|=|=|*|*|=
+Lasting Fayth|Final Fantasy|293|{4}{G}{G}|=|=|=|=
+Lasting Fayth|Final Fantasy|314|{4}{G}{G}|=|=|=|=
+Lavastep Raider|Battle for Zendikar|147|=|=|=|2|=
+Liliana, Death's Majesty|Amonkhet|97|=|=|5|+1: Create a 2/2 black Zombie creature token. Mill two cards.$-3: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.$-7: Destroy all non-Zombie creatures.|
+Liliana, Death's Majesty|Media Inserts|179|=|=|5|+1: Create a 2/2 black Zombie creature token. Mill two cards.$-3: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.$-7: Destroy all non-Zombie creatures.|
+Lindblum, Industrial Regency|Final Fantasy|285||=|=|=|=
+Lindblum, Industrial Regency|Final Fantasy|312||=|=|=|=
+Living Wish|Judge Promo|37|=|Sorcery|=|=|=
+Lord of Extinction|Masterpiece Series Amonkhet|52|=|=|*|*|=
+Lurking Predators|Commander 2016|156|{4}{G}{G}|Enchantment|=||Whenever an opponent casts a spell, reveal the top card of your library. If it's a creature card, put it onto the battlefield. Otherwise, you may put that card on the bottom of your library.
+Lyla, Holographic Assistant|Marvel's Spider-Man Eternal|7|=|Legendary Artifact Creature - Illusion Advisor|=|=|=
+Mage Siege|Final Fantasy|285|{2}{R}|=|=|=|=
+Mage Siege|Final Fantasy|312|{2}{R}|=|=|=|=
+Majestic Myriarch|Hour of Devastation|122|=|=|*|*|=
+Marisi's Twinclaws|WPN Gateway|26|=|Creature - Cat Warrior|=|=|=
+Marshland Hordemaster|Alchemy: Bloomburrow|27|{B}{R}|=|=|2|=
+Master of Etherium|Commander 2016|92|=|=|*|*|=
+Mawcor|Seventh Edition|87|{3}{U}{U}|=|=|=|=
+Mawcor|Tempest|75|{3}{U}{U}|=|=|=|=
+Metalwork Colossus|Kaladesh|222|{11}|=|=|=|=
+Midgar, City of Mako|Final Fantasy|286||=|=|=|=
+Midgar, City of Mako|Final Fantasy|313||=|=|=|=
+Misdirection|Mercadian Masques|87|{3}{U}{U}|=|=|=|=
+Mist of Stagnation|Judgment|48|{3}{U}{U}|=|=|=|=
+Mistform Shrieker|Onslaught|96|{3}{U}{U}|=|=|=|=
+Morphling|Urza's Saga|85|{3}{U}{U}|=|=|=|=
+Mountain|Judge Promo|92|=|Basic Land - Mountain|=|=|=
+Mountain|Rivals of Ixalan|195|=|Basic Land - Mountain|=|=|=
+Mycoid Shepherd|WPN Gateway|28|=|Creature - Fungus|=|=|=
+Myth Realized|Dragons of Tarkir|26|{W}|Enchantment|||Whenever you cast a noncreature spell, put a lore counter on Myth Realized.${2}{W}: Put a lore counter on Myth Realized.${W}: Until end of turn, Myth Realized becomes a Monk Avatar creature in addition to its other types and gains "This creature's power and toughness are each equal to the number of lore counters on it."
+Myth Realized|Prerelease Events|183|{W}|Enchantment|||Whenever you cast a noncreature spell, put a lore counter on Myth Realized.${2}{W}: Put a lore counter on Myth Realized.${W}: Until end of turn, Myth Realized becomes a Monk Avatar creature in addition to its other types and gains "This creature's power and toughness are each equal to the number of lore counters on it."
+Naya Sojourners|WPN Gateway|29|=|Creature - Elf Shaman|=|=|=
+Nebuchadnezzar|Chronicles|115|{3}{U}{B}|=|=|=|=
+Nebuchadnezzar|Legends|285|{3}{U}{B}|=|=|=|=
+Nebuchadnezzar|Masters Edition III|162|{3}{U}{B}|=|=|=|=
+Nicol Bolas, Planeswalker|Archenemy: Nicol Bolas|85|{4}{U}{B}{B}{R}|Legendary Planeswalker - Bolas|=|=|+3: Destroy target noncreature permanent.$-2: Gain control of target creature.$-9: Nicol Bolas, Planeswalker deals 7 damage to target player. That player discards seven cards, then sacrifices seven permanents.
+Nimble Pilferer|Arena Beginner Set|55|{1}{B}|Creature - Human Rogue|=|=|=
+Outland Boar|Aether Revolt|132|=|=|4|4|=
+Overture|Final Fantasy|284|{4}{U}{U}|=|=|=|=
+Overture|Final Fantasy|311|{4}{U}{U}|=|=|=|=
+Plains|Judge Promo|89|=|Basic Land - Plains|=|=|=
+Plains|Rivals of Ixalan|192|=|Basic Land - Plains|=|=|=
+Press for Answers|Shadows over Innistrad|80|{1}{U}|Sorcery|=||Tap target creature. It doesn't untap during its controller's next untap step.$Investigate.
+Primal Plasma|Planechase Anthology|23|=|=|*|*|=
+Princess Lucrezia|Legends|289|{3}{U}{U}{B}|=|=|=|=
+Princess Lucrezia|Masters Edition III|166|{3}{U}{U}{B}|=|=|=|=
+Psychic Allergy|The Dark|33|{3}{U}{U}|=|=|=|=
+Psychic Battle|Invasion|68|{3}{U}{U}|=|=|=|=
+Psychosis Crawler|Commander 2016|267|{5}|=|*|*|=
+Psychosis Crawler|Conspiracy: Take the Crown|215|=|=|*|*|=
+Quirion Explorer|Commander 2016|160|=|Creature - Elf Druid Scout|=|=|=
+Raging Kavu|Prerelease Events|12|{1}{R}{G}|=|=|=|=
+Ramirez DePietro|Legends|291|{3}{U}{B}{B}|=|=|=|=
+Ramirez DePietro|Masters Edition III|168|{3}{U}{B}{B}|=|=|=|=
+Reactor Raid|Final Fantasy|286|{2}{B}|=|=|=|=
+Reactor Raid|Final Fantasy|313|{2}{B}|=|=|=|=
+Recantation|Urza's Saga|91|{3}{U}{U}|=|=|=|=
+Revenant|Magic Origins|117|=|=|*|*|=
+Ribald Shanty|Alchemy: Ixalan|17|{R}|=|=|=|=
+Riptide Chronologist|Onslaught|107|{3}{U}{U}|=|=|=|=
+Riptide Shapeshifter|Onslaught|109|{3}{U}{U}|=|=|=|=
+River's Favor|Arena Beginner Set|32|{U}|=|=|=|=
+Rubblehulk|Commander 2016|219|=|=|*|*|=
+Sabertooth Wyvern|Tempest Remastered|153|{4}{R}|Creature - Drake|3|2|Flying, first strike
+Sage of Ancient Lore|Shadows over Innistrad|225a|=|=|*|*|=
+Sanguine Soothsayer|Alchemy: Bloomburrow|11|=|=|=|2|=
+Sanitation Automaton|Murders at Karlov Manor|256|{2}|=|=|=|=
+Saprazzan Bailiff|Mercadian Masques|97|{3}{U}{U}|=|=|=|=
+Scalelord Reckoner|Commander 2017|6|{3}{W}{W}|=|=|=|=
+Scourge of Fleets|Duel Decks: Elspeth vs. Kiora|41|{5}{U}{U}|Creature - Kraken|6|6|When Scourge of Fleets enters the battlefield, return each creature your opponents control with toughness X or less to its owner's hand, where X is the number of Islands you control.
+Sealock Monster|Duel Decks: Elspeth vs. Kiora|42|{3}{U}{U}|Creature - Octopus|5|5|Sealock Monster can't attack unless defending player controls an Island.${5}{U}{U}: Monstrosity 3. <i>(If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)</i>$When Sealock Monster becomes monstrous, target land becomes an Island in addition to its other types.
+Searing Spear|Archenemy: Nicol Bolas|56|{1}{R}|Instant|||Searing Spear deals 3 damage to any target.
+Select for Inspection|Kaladesh|63|{U}|=|=|=|=
+Seraph of the Masses|Magic 2015|32|=|=|*|*|=
+Shadow of the Grave|Amonkhet|107|{1}{B}|=|=|=|=
+Shaman of Forgotten Ways|Dragons of Tarkir|204|{2}{G}|=|2|3|=
+Shamanic Revelation|Media Inserts|105|{3}{G}{G}|=|=|=|=
+Shellfish Scholar|Alchemy: Bloomburrow|7|{1}{U}|=|2|=|=
+Silver Wyvern|Stronghold|43|{3}{U}{U}|=|=|=|=
+Skeleton Ship|Ice Age|379|{3}{U}{B}|=|=|=|=
+Skeleton Ship|Masters Edition II|197|{3}{U}{B}|=|=|=|=
+Sparring Construct|Dominaria|232|=|=|1|1|=
+Spellheart Chimera|Commander 2016|222|=|=|*|=|=
+Spellheart Chimera|Duel Decks: Mind vs. Might|25|=|=|*|=|=
+Spelljack|Judgment|51|{3}{U}{U}{U}|=|=|=|=
+Spiketail Drake|Prophecy|48|{3}{U}{U}|=|=|=|=
+Spinal Embrace|Invasion|276|{3}{U}{U}{B}|=|=|=|=
+Sunder|Urza's Saga|101|{3}{U}{U}|=|=|=|=
+Supreme Inquisitor|Onslaught|117|{3}{U}{U}|=|=|=|=
+Swamp|Judge Promo|91|=|Basic Land - Swamp|=|=|=
+Swamp|Rivals of Ixalan|194|=|Basic Land - Swamp|=|=|=
+Sword of Body and Mind|Masterpiece Series|50|=|Artifact - Equipment|=|=|=
+Sword of War and Peace|Masterpiece Series|51|=|Artifact - Equipment|=|=|=
+Sword of the Animist|Commander 2017|227|=|Legendary Artifact - Equipment|=|=|=
+Syndicate Trafficker|Kaladesh|101|=|Creature - Aetherborn Rogue|=|=|=
+Talion's Throneguard|Alchemy: Wilds of Eldraine|5|=|=|4|2|=
+Tapestry of the Ages|Dragons of Tarkir|246|{4}|Artifact|||{2}, {T}: Draw a card. Activate this ability only if you've cast a noncreature spell this turn.
+Tempest Trapper|Alchemy: Bloomburrow|8|{2}{U}|=|=|4|=
+Temporal Distortion|Invasion|79|{3}{U}{U}|=|=|=|=
+The Grey Havens|The Lord of the Rings: Tales of Middle-earth|255||=|=|=|=
+The Master, Gallifrey's End|Doctor Who|144|=|=|=|3|=
+Threads of Disloyalty|Masterpiece Series Amonkhet|37|{1}{U}{U}|Enchantment - Aura|=||Enchant creature with converted mana cost 2 or less$You control enchanted creature.
+Tovolar, Dire Overlord|Innistrad: Midnight Hunt|246|=|=|3|3|=
+Treachery|Urza's Destiny|50|{3}{U}{U}|=|=|=|=
+Ulamog, the Ceaseless Hunger|Battle for Zendikar|15|{10}|=|=|=|=
+Ulamog, the Ceaseless Hunger|Prerelease Events|299|{10}|=|=|=|=
+Ulvenwald Hydra|Shadows over Innistrad|235|=|=|*|*|=
+Ur-Drago|Legends|246|{3}{U}{U}{B}{B}|=|=|=|=
+Veteran Warleader|Battle for Zendikar|221|=|=|*|*|=
+Veteran Warleader|Duel Decks: Zendikar vs. Eldrazi|27|=|=|*|*|=
+Veteran Warleader|Prerelease Events|301|=|=|*|*|=
+Vile Aggregate|Battle for Zendikar|137|=|=|*|=|=
+Voracious Vacuum|Unstable|164|=|Host Artifact Creature - Construct|=|=|=
+Wall of Swords|Magic 2014|41|=|=|3|5|=
+Waterspout Elemental|Planeshift|38|{3}{U}{U}|=|=|=|=
+Wayfaring Temple|Modern Masters 2017|202|=|=|*|*|=
+Werewolf of Ancient Hunger|Shadows over Innistrad|225b|=|=|*|*|=
+Westvale Cult Leader|Shadows over Innistrad|21b|=|=|*|*|=
+Wilderness Elemental|Commander 2016|230|=|=|*|=|=
+Windgrace Acolyte|Dominaria|112|=|=|=|2|=
+Wing Splicer|Modern Masters 2017|57|{3}{U}|=|=|=|=
+Wormfang Behemoth|Judgment|55|{3}{U}{U}|=|=|=|=
+Zanarkand, Ancient Metropolis|Final Fantasy|293||=|=|=|=
+Zanarkand, Ancient Metropolis|Final Fantasy|314||=|=|=|=
+Zendikar Incarnate|Magic Origins|219|=|=|*|=|=
+# Wording audit of 27 December 2026: official text of printings that have no sibling that reads whole, or mistyped words fixed in place.
+Akroma's Will|Commander Legends|3|{3}{W}|Instant|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Creatures you control gain flying, vigilance, and double strike until end of turn.$• Creatures you control gain lifelink, indestructible, and protection from each color until end of turn.
+Akroma's Will|Commander Legends|615|{3}{W}|Instant|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Creatures you control gain flying, vigilance, and double strike until end of turn.$• Creatures you control gain lifelink, indestructible, and protection from each color until end of turn.
+Akroma's Will|Modern Horizons 3 Commander|165|{3}{W}|Instant|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Creatures you control gain flying, vigilance, and double strike until end of turn.$• Creatures you control gain lifelink, indestructible, and protection from each color until end of turn.
+Akroma's Will|The Lost Caverns of Ixalan Commander|125|{3}{W}|Instant|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Creatures you control gain flying, vigilance, and double strike until end of turn.$• Creatures you control gain lifelink, indestructible, and protection from each color until end of turn.
+Ally Encampment|Battle for Zendikar|228||Land|||{T}: Add {C}.${T}: Add one mana of any color. Spend this mana only to cast an Ally spell.${1}, {T}, Sacrifice this land: Return target Ally you control to its owner's hand.
+Ally Encampment|Prerelease Events|241||Land|||{T}: Add {C}.${T}: Add one mana of any color. Spend this mana only to cast an Ally spell.${1}, {T}, Sacrifice this land: Return target Ally you control to its owner's hand.
+Arc Trail|Duel Decks: Speed vs. Cunning|23|{1}{R}|Sorcery|||Arc Trail deals 2 damage to any target and 1 damage to any other target.
+Arc Trail|Planechase 2012|39|{1}{R}|Sorcery|||Arc Trail deals 2 damage to any target and 1 damage to any other target.
+Arc Trail|Planechase Anthology|39|{1}{R}|Sorcery|||Arc Trail deals 2 damage to any target and 1 damage to any other target.
+Arc Trail|Scars of Mirrodin|81|{1}{R}|Sorcery|||Arc Trail deals 2 damage to any target and 1 damage to any other target.
+Boar Umbra|Planechase Anthology|58|{2}{G}|Enchantment - Aura|||Enchant creature$Enchanted creature gets +3/+3.$Totem armor
+Dinosaur Stampede|Ixalan|140|{2}{R}|Instant|||Attacking creatures get +2/+0 until end of turn. Dinosaurs you control gain trample until end of turn.
+Elegant Edgecrafters|Kaladesh|154|{4}{G}{G}|Creature - Elf Artificer|3|4|Elegant Edgecrafters can't be blocked by creatures with power 2 or less.$Fabricate 2 <i>(When this creature enters the battlefield, put two +1/+1 counters on it or create two 1/1 colorless Servo artifact creature tokens.)</i>
+Grave Upheaval|Commander 2016|31|{4}{B}{R}|Sorcery|||Put target creature card from a graveyard onto the battlefield under your control. It gains haste.$Basic landcycling {2} <i>({2}, Discard this card: Search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.)</i>
+Grip of the Roil|Oath of the Gatewatch|56|{2}{U}|Instant|||Surge {1}{U} <i>(You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)</i>$Tap target creature. It doesn't untap during its controller's next untap step.$Draw a card.
+Havoc Sower|Oath of the Gatewatch|71|{3}{B}|Creature - Eldrazi Drone|3|3|Devoid <i>(This card has no colorless.)</i>${1}{C}: Havoc Sower gets +2/+1 until end of turn.
+Higure, the Still Wind|Planechase Anthology|18|{3}{U}{U}|Legendary Creature - Human Ninja|3|4|Ninjutsu {2}{U}{U}$Whenever Higure, the Still Wind deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library.${2}: Target Ninja creature can't be blocked this turn.
+Jeska's Will|Commander Legends: Battle for Baldur's Gate|799|{2}{R}|Sorcery|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Add {R} for each card in target opponent's hand.$• Exile the top three cards of your library. You may play them this turn.
+Jeska's Will|Commander Legends|187|{2}{R}|Sorcery|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Add {R} for each card in target opponent's hand.$• Exile the top three cards of your library. You may play them this turn.
+Jeska's Will|Commander Legends|668|{2}{R}|Sorcery|||Choose one. If you control a commander as you cast this spell, you may choose both instead.$• Add {R} for each card in target opponent's hand.$• Exile the top three cards of your library. You may play them this turn.
+Kirri, Talented Sprout|Outlaws of Thunder Junction Commander|7|{1}{R}{G}{W}|Legendary Creature - Plant Druid|0|3|Other Plants and Treefolk you control get +2/+0.$At the beginning of each of your postcombat main phases, return target Plant, Treefolk, or land card from your graveyard to your hand.
+Kudzu|Limited Edition Alpha|113|{1}{G}{G}|Enchantment - Aura|||Enchant land$When enchanted land becomes tapped, destroy it. That land's controller may attach this Aura to a land of their choice.
+Kudzu|Limited Edition Beta|113|{1}{G}{G}|Enchantment - Aura|||Enchant land$When enchanted land becomes tapped, destroy it. That land's controller may attach this Aura to a land of their choice.
+Kudzu|Masters Edition IV|159|{1}{G}{G}|Enchantment - Aura|||Enchant land$When enchanted land becomes tapped, destroy it. That land's controller may attach this Aura to a land of their choice.
+Kudzu|Revised Edition|112|{1}{G}{G}|Enchantment - Aura|||Enchant land$When enchanted land becomes tapped, destroy it. That land's controller may attach this Aura to a land of their choice.
+Kudzu|Unlimited Edition|113|{1}{G}{G}|Enchantment - Aura|||Enchant land$When enchanted land becomes tapped, destroy it. That land's controller may attach this Aura to a land of their choice.
+Lorescale Coatl|Duel Decks: Elspeth vs. Kiora|53|{1}{U}{G}|Creature - Snake|2|2|Whenever you draw a card, put a +1/+1 counter on this creature.
+Marang River Skeleton|Dragons of Tarkir|108|{1}{B}|Creature - Skeleton|1|1|{B}: Regenerate this creature.$Megamorph {3}{B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its megamorph cost and put a +1/+1 counter on it.)
+Minister of Pain|Dragons of Tarkir|111|{2}{B}|Creature - Human Shaman|2|3|Exploit <i>(When this creature enters the battlefield, you may sacrifice a creature.)</i>$When Minister of Pain exploits a creature, creatures your opponents control get -1/-1 until end of turn.
+Pitiless Horde|Dragons of Tarkir|112|{2}{B}|Creature - Orc Berserker|5|3|At the beginning of your upkeep, lose 2 life.$Dash {2}{B}{B} <i>(You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)</i>
+Pitiless Horde|Prerelease Events|186|{2}{B}|Creature - Orc Berserker|5|3|At the beginning of your upkeep, lose 2 life.$Dash {2}{B}{B} <i>(You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)</i>
+Prism Array|Battle for Zendikar|81|{4}{U}|Enchantment|||<i>Converge</i> � Prism Array enters the battlefield with a crystal counter on it for each color of mana spent to cast it.$Remove a crystal counter from Prism Array: Tap target creature.${W}{U}{B}{R}{G}: Scry 3. 
+Prism Array|Prerelease Events|285|{4}{U}|Enchantment|||<i>Converge</i> � Prism Array enters the battlefield with a crystal counter on it for each color of mana spent to cast it.$Remove a crystal counter from Prism Array: Tap target creature.${W}{U}{B}{R}{G}: Scry 3. 
+Resplendent Griffin|Rivals of Ixalan|170|{1}{W}{U}|Creature - Griffin|2|2|Flying$Ascend <i>(If you control ten or more permanents, you get the city's blessing for the rest of the game.)</i>$Whenever Resplendent Griffin attacks, if you have the city's blessing, put a +1/+1 counter on it.
+Serum Visions|Conspiracy: Take the Crown|120|{U}|Sorcery|||Draw a card. Scry 2. <i>(Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest of top in any order.)</i>
+Shieldhide Dragon|Dragons of Tarkir|37|{5}{W}|Creature - Dragon|3|3|Flying, lifelink$Megamorph {5}{W}{W} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its megamorph cost and put a +1/+1 counter on it.)$When this creature is turned face up, put a +1/+1 counter on each other Dragon creature you control.
+Sidisi's Faithful|Dragons of Tarkir|74|{U}|Creature - Naga Wizard|0|4|Exploit <i>(When this creature enters the battlefield, you may sacrifice a creature.)</i>$When Sidisi's Faithful exploits a creature, return target creature to its owner's hand.
+Spidersilk Net|Dragons of Tarkir|244|{0}|Artifact - Equipment|||Equipped creature gets +0/+2 and has reach. <i>(It can block creatures with flying.)</i>$Equip {2} <i>({2}: Attach to target creature you control. Equip only as a sorcery.)</i>
+Swift Warden|Rivals of Ixalan|146|{1}{G}{G}|Creature - Merfolk Warrior|3|3|Flash$When this creature enters, target Merfolk you control gains hexproof until end of turn. (It can't be the target of spells or abilities your opponents control.)
+Torment of Hailfire|Hour of Devastation|77|{X}{B}{B}|Sorcery|||Repeat the following process X times. Each opponent loses 3 life unless that player sacrifices a nonland permanent of their choice or discards a card.
+Transguild Courier|Dissension|168|{4}|Artifact Creature - Golem|3|3|Transguild Courier is all colors.
+Vines of the Recluse|Archenemy: Nicol Bolas|78|{G}|Instant|||Target creature gets +1/+2 and gains reach until end of turn. Untap it. (A creature with reach can block creatures with flying.)
+Vines of the Recluse|Duel Decks: Nissa vs. Ob Nixilis|23|{G}|Instant|||Target creature gets +1/+2 and gains reach until end of turn. Untap it. (A creature with reach can block creatures with flying.)
+Vines of the Recluse|Oath of the Gatewatch|146|{G}|Instant|||Target creature gets +1/+2 and gains reach until end of turn. Untap it. (A creature with reach can block creatures with flying.)
+Vulturous Aven|Dragons of Tarkir|126|{3}{B}|Creature - Bird Shaman|2|3|Flying$Exploit <i>(When this creature enters the battlefield, you may sacrifice a creature.)</i>$When Vulturous Aven exploits a creature, you draw two cards and you lose 2 life.
+Zephyr Gull|Arena Beginner Set|44|{U}|Creature - Bird|1|1|Flying

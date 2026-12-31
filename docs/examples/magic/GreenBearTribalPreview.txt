@@ -1,0 +1,16 @@
+NAME: TCGEngine Green Bear Tribal Preview
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual shared-creature-type preview, not a tournament or Commander deck.
+# Import and save locally; upload only when explicitly choosing a room deck.
+24 Forest
+4 Grizzly Bears
+4 Runeclaw Bear
+4 Bear Cub
+4 Balduvian Bears
+4 Forest Bear
+4 Alpine Grizzly
+4 Coat of Arms
+4 Giant Growth
+4 Naturalize

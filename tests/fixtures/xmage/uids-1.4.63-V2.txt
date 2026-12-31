@@ -1,0 +1,43 @@
+[Ljava.lang.Object; 90ce589f1073296c
+[Ljava.lang.String; add256e7e91d7b47
+java.lang.Boolean cd207280d59cfaee value:Z
+java.lang.Enum 0000000000000000
+java.lang.Integer 12e2a0a4f7818738 value:I
+java.lang.Number 86ac951d0b94e08b
+java.util.ArrayList 7881d21d99c7619d size:I
+java.util.Collections$EmptySet 15f5721db403cb28
+java.util.HashMap 0507dac1c31660d1 loadFactor:F threshold:I
+java.util.HashSet ba44859596b8b734
+java.util.UUID bc9903f7986d852f leastSigBits:J mostSigBits:J
+mage.MageObjectImpl cdd0db8936c086cd copy:Z imageNumber:I startingDefense:I startingLoyalty:I usesVariousArt:Z abilities:Lmage/abilities/Abilities; cardNumber:Ljava/lang/String; cardType:Ljava/util/List; color:Lmage/ObjectColor; copyFrom:Lmage/MageObject; expansionSetCode:Ljava/lang/String; frameColor:Lmage/ObjectColor; frameStyle:Lmage/cards/FrameStyle; imageFileName:Ljava/lang/String; manaCost:Lmage/abilities/costs/mana/ManaCosts; name:Ljava/lang/String; objectId:Ljava/util/UUID; power:Lmage/MageInt; subtype:Lmage/util/SubTypes; supertype:Ljava/util/List; text:Ljava/lang/String; toughness:Lmage/MageInt;
+mage.cards.CardImpl 0000000000000001 extraDeckCard:Z flipCard:Z morphCard:Z nightCard:Z attachments:Ljava/util/List; flipCardName:Ljava/lang/String; meldsToCard:Lmage/cards/MeldCard; meldsToClazz:Ljava/lang/Class; meldsWithClazz:Ljava/lang/Class; ownerId:Ljava/util/UUID; rarity:Lmage/constants/Rarity; secondSideCard:Lmage/cards/Card; spellAbility:Lmage/abilities/SpellAbility;
+mage.cards.decks.Deck 6985463c8c0ab94f cards:Ljava/util/Set; cardsLayout:Lmage/cards/decks/DeckCardLayout; name:Ljava/lang/String; sideboard:Ljava/util/Set; sideboardLayout:Lmage/cards/decks/DeckCardLayout;
+mage.cards.decks.DeckCardInfo efdb51fa76aaa5ac amount:I cardName:Ljava/lang/String; cardNumber:Ljava/lang/String; setCode:Ljava/lang/String;
+mage.cards.decks.DeckCardLists aa8ea37a265d91bb author:Ljava/lang/String; cardLayout:Lmage/cards/decks/DeckCardLayout; cards:Ljava/util/List; name:Ljava/lang/String; sideboard:Ljava/util/List; sideboardLayout:Lmage/cards/decks/DeckCardLayout;
+mage.cards.mock.MockCard e44aa23762c631fe isDoubleFacedCard:Z manaValue:I startingDefense:I startingLoyalty:I manaCostLeftStr:Ljava/util/List; manaCostRightStr:Ljava/util/List; manaCostStr:Ljava/util/List; spellOptionName:Ljava/lang/String;
+mage.constants.ManaType 0000000000000000
+mage.constants.MatchBufferTime 0000000000000000
+mage.constants.MatchTimeLimit 0000000000000000
+mage.constants.MultiplayerAttackOption 0000000000000000
+mage.constants.PlayerAction 0000000000000000
+mage.constants.RangeOfInfluence 0000000000000000
+mage.constants.SkillLevel 0000000000000000
+mage.game.draft.DraftOptions 74b606f6a63fbceb timing:Lmage/game/draft/DraftOptions$TimingOption;
+mage.game.draft.DraftOptions$TimingOption 0000000000000000
+mage.game.match.MatchOptions a52b0ce5e5f1cc4a customStartHandSize:I customStartHandSizeEnabled:Z customStartLife:I customStartLifeEnabled:Z edhPowerLevel:I freeMulligans:I limited:Z minimumRating:I multiPlayer:Z planeChase:Z quitRatio:I rated:Z rollbackTurnsAllowed:Z spectatorsAllowed:Z winsNeeded:I attackOption:Lmage/constants/MultiplayerAttackOption; bannedUsers:Ljava/util/Set; deckType:Ljava/lang/String; gameType:Ljava/lang/String; globalEmblemCards:Ljava/util/Collection; matchBufferTime:Lmage/constants/MatchBufferTime; matchTimeLimit:Lmage/constants/MatchTimeLimit; mulliganType:Lmage/game/mulligan/MulliganType; name:Ljava/lang/String; password:Ljava/lang/String; perPlayerEmblemCards:Ljava/util/Collection; playerTypes:Ljava/util/List; range:Lmage/constants/RangeOfInfluence; skillLevel:Lmage/constants/SkillLevel;
+mage.game.mulligan.MulliganType 0000000000000000
+mage.game.tournament.LimitedOptions 21d2d168aff0ffcf constructionTime:I isJumpstart:Z isRandom:Z isReshuffled:Z isRichMan:Z numberBoosters:I cubeFromDeck:Lmage/cards/decks/Deck; draftCube:Lmage/game/draft/DraftCube; draftCubeName:Ljava/lang/String; jumpstartPacks:Ljava/lang/String; sets:Ljava/util/List;
+mage.game.tournament.TournamentOptions d7d69a702f319570 minimumRating:I numberRounds:I planeChase:Z quitRatio:I watchingAllowed:Z limitedOptions:Lmage/game/tournament/LimitedOptions; matchOptions:Lmage/game/match/MatchOptions; name:Ljava/lang/String; password:Ljava/lang/String; playerTypes:Ljava/util/List; tournamentType:Ljava/lang/String;
+mage.players.PlayerType 0000000000000000
+mage.players.net.SkipPrioritySteps 4c349ab0f97bfafd beforeCombat:Z draw:Z endOfCombat:Z endOfTurn:Z main1:Z main2:Z upkeep:Z
+mage.players.net.UserData 5018ebbcbf54a116 allowRequestShowHandCards:Z askMoveToGraveOrder:Z autoOrderTrigger:Z autoTargetLevel:I avatarId:I confirmEmptyManaPool:Z constructedRating:I generalRating:I groupId:I limitedRating:I manaPoolAutomatic:Z manaPoolAutomaticRestricted:Z matchQuitRatio:I passPriorityActivation:Z passPriorityCast:Z tourneyQuitRatio:I useFirstManaAbility:Z useSameSettingsForReplacementEffects:Z flagName:Ljava/lang/String; matchHistory:Ljava/lang/String; requestedHandPlayersList:Ljava/util/Map; tourneyHistory:Ljava/lang/String; userIdStr:Ljava/lang/String; userSkipPrioritySteps:Lmage/players/net/UserSkipPrioritySteps;
+mage.players.net.UserSkipPrioritySteps bae510f8d968af8d stopOnAllEndPhases:Z stopOnAllMainPhases:Z stopOnDeclareAttackers:Z stopOnDeclareBlockersWithAnyPermanents:Z stopOnDeclareBlockersWithZeroPermanents:Z stopOnStackNewObjects:Z opponentTurn:Lmage/players/net/SkipPrioritySteps; yourTurn:Lmage/players/net/SkipPrioritySteps;
+mage.utils.MageVersion ae80b8064eee7c19 major:I minor:I release:I buildTime:Ljava/lang/String; releaseInfo:Ljava/lang/String;
+org.jboss.remoting.ClientHolder 8600bf194d3d389c leasePeriod:J config:Ljava/util/Map; sessionId:Ljava/lang/String;
+org.jboss.remoting.Home 72bd33e8b854d433 port:I host:Ljava/lang/String;
+org.jboss.remoting.InvocationRequest a2be531645d79c37 arg:Ljava/lang/Object; locator:Lorg/jboss/remoting/InvokerLocator; requestPayload:Ljava/util/Map; returnPayload:Ljava/util/Map; sessionId:Ljava/lang/String; subsystem:Ljava/lang/String;
+org.jboss.remoting.InvocationResponse 12619533746de295 isException:Z payload:Ljava/util/Map; result:Ljava/lang/Object; sessionId:Ljava/lang/String;
+org.jboss.remoting.InvokerLocator baebef030b02bba7 port:I connectHomes:Ljava/util/ArrayList; homeInUse:Lorg/jboss/remoting/Home; homes:Ljava/util/ArrayList; host:Ljava/lang/String; originalURL:Ljava/lang/String; parameters:Ljava/util/Map; path:Ljava/lang/String; protocol:Ljava/lang/String; query:Ljava/lang/String; uri:Ljava/lang/String;
+org.jboss.remoting.invocation.InternalInvocation 247e6a9d8a5c88e0
+org.jboss.remoting.invocation.NameBasedInvocation a5b1e8e135d3a1c9 sig:[Ljava/lang/String;
+org.jboss.remoting.invocation.RemoteInvocation b4c7c3284a38b7c4 methodName:Ljava/lang/String; params:[Ljava/lang/Object;

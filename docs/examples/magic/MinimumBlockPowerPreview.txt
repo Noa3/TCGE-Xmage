@@ -1,0 +1,6 @@
+NAME: Minimum Block Power Preview
+FORMAT: constructed
+
+4 brassclaw-orcs|fifth-edition
+4 ironclaw-orcs|fifth-edition
+52 Mountain

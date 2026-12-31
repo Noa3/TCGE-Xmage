@@ -1,0 +1,16 @@
+NAME: TCGEngine Entry Token Preview
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual showcase, not a tournament deck. Requires the full XMage catalogue.
+# Creature spells resolve first; their token creation is a separate trigger on the stack.
+4 Irregular Cohort (Modern Horizons) 15
+4 Forecasting Fortune Teller (Avatar: The Last Airbender) 51
+4 Flamekin Gildweaver (Lorwyn Eclipsed) 140
+4 Jewel Thief (Streets of New Capenna) 151
+4 Hornet Queen (Duskmourn: House of Horror Commander) 184
+4 Howling Giant (Core Set 2020) 177
+9 Plains
+8 Island
+8 Mountain
+11 Forest

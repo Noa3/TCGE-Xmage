@@ -1,0 +1,17 @@
+NAME: White Lifegain
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual two-player preview, not a Standard or Commander tournament deck.
+# Import locally in the Magic deck editor; upload only when selecting it for a room.
+# Swift Response needs a tapped creature; Swords to Plowshares gives its controller life.
+24 Plains
+4 Elite Vanguard
+4 Savannah Lions
+4 Glory Seeker
+4 Silvercoat Lion
+4 Armored Warhorse
+4 Revitalize
+4 Reviving Dose
+4 Swift Response
+4 Swords to Plowshares

@@ -1,0 +1,28 @@
+NAME: Blue Counter
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual two-player preview, not a Standard or Commander tournament deck.
+# Import locally; explicitly select/upload for a room only when you want to play it.
+# Counter spells need a current spell on the stack; Exclude needs a creature spell.
+# Repulse targets a battlefield creature, returns it to its owner, then draws a card.
+# Serum Visions draws one first, then lets you arrange the next two cards without drawing again.
+# Vision Skeins draws two for every living player, including opponents and allies.
+# Opt lets you keep the top card or put it on the bottom before drawing one.
+# Preordain lets you place the top two cards in any allowed top/bottom order, then draw one.
+# Consider lets you keep the top card or put it into your graveyard, then draw one.
+# Explicitly confirm the private library choice; looking at a card does not submit it.
+# Wind Drake and Storm Crow have flying; ground creatures cannot block them without reach.
+24 Island
+4 Merfolk of the Pearl Trident
+4 Storm Crow
+4 Coral Merfolk
+4 Wind Drake
+2 Vision Skeins
+2 Serum Visions
+4 Counterspell
+2 Opt
+2 Preordain
+2 Consider
+4 Exclude
+2 Repulse

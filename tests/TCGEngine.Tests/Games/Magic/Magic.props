@@ -1,0 +1,15 @@
+<Project>
+
+  <!-- The Magic module and the fixtures its tests read: example decks, card batches and the references they were checked against. -->
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../../../src/TCGEngine.Games.Magic/TCGEngine.Games.Magic.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Fixtures/IntimidateCards.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/FearCards.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- What only the tests of the full repository read: the client's account client, the console match, and the
+       example decks and reference batches of the repository's notes. No edition carries them, so editions drop this group. -->
+
+</Project>

@@ -1,0 +1,9 @@
+NAME: Generic Team Boost Preview
+FORMAT: constructed
+
+4 Ambush Paratrooper
+4 Dual-Sun Adepts
+4 Water Tribe Captain
+4 Savannah Lions
+4 Elite Vanguard
+40 Plains

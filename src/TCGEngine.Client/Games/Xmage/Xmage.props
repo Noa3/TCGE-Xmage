@@ -1,0 +1,17 @@
+<Project>
+
+  <!--
+    The client for XMage servers: the XMage bridge, run inside this process (every platform can then reach
+    an XMage server without a second program; Android could not start one). The client still talks to it
+    only over its WebSocket; see Games/Xmage/Net/EmbeddedXmageBridge.cs. Imported when TcgeGames lists xmage.
+  -->
+  <ItemGroup>
+    <Compile Include="Games/Xmage/**/*.cs" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../../TCGEngine.XMage.Bridge/TCGEngine.XMage.Bridge.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(GodotTargetPlatform)' == 'android'">
+    <ProjectReference Update="$(MSBuildThisFileDirectory)../../../TCGEngine.XMage.Bridge/TCGEngine.XMage.Bridge.csproj" UndefineProperties="%(UndefineProperties);RuntimeIdentifier;SelfContained" />
+  </ItemGroup>
+
+</Project>

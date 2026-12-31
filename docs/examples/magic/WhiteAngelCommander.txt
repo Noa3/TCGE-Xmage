@@ -1,0 +1,77 @@
+NAME: Lyra Angelic Dawn
+FORMAT: commander
+COMMANDER: Lyra Dawnbringer
+
+# Angels in the air with removal behind them; Lyra gives the other Angels +1/+1 and lifelink.
+# 100 cards including the commander: 37 lands, 34 creatures. Every card is played by its printed rules.
+32 Plains
+1 Reliquary Tower
+1 Myriad Landscape
+1 Secluded Steppe
+1 Drifting Meadow
+1 Radiant Fountain
+
+1 Lyra Dawnbringer
+1 Akroma, Angel of Wrath
+1 Baneslayer Angel
+1 Archangel of Thune
+1 Angel of Sanctions
+1 Angel of Finality
+1 Serra Angel
+1 Restoration Angel
+1 Angel of Invention
+1 Linvala, the Preserver
+1 Bruna, the Fading Light
+1 Emeria Angel
+1 Battlegrace Angel
+1 Angel of the Dire Hour
+1 Exalted Angel
+1 Serra's Guardian
+1 Angel of Mercy
+1 Angel of Vitality
+1 Seraph of the Sword
+1 Seraph of Dawn
+1 Angelic Page
+1 Serra Ascendant
+1 Youthful Valkyrie
+1 Starnheim Aspirant
+1 Knight of the White Orchid
+1 Mentor of the Meek
+1 Wall of Omens
+1 Sun Titan
+1 Soul Warden
+1 Deathless Angel
+1 Platinum Angel
+1 Inspiring Overseer
+1 Solemn Simulacrum
+1 Burnished Hart
+
+1 Angelic Accord
+1 Decree of Justice
+1 Serra the Benevolent
+1 Swords to Plowshares
+1 Path to Exile
+1 Wrath of God
+1 Day of Judgment
+1 Austere Command
+1 Generous Gift
+1 Disenchant
+1 Return to Dust
+1 Oblivion Ring
+1 Banishing Light
+1 Cast Out
+1 Land Tax
+1 Pearl Medallion
+1 Marble Diamond
+1 Herald's Horn
+1 Wayfarer's Bauble
+1 True Conviction
+1 Glorious Anthem
+1 Radiant Destiny
+1 Swiftfoot Boots
+1 Lightning Greaves
+1 Sol Ring
+1 Arcane Signet
+1 Mind Stone
+1 Commander's Sphere
+1 Journey to Nowhere

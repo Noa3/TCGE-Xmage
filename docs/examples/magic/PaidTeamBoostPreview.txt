@@ -1,0 +1,11 @@
+NAME: Paid Team Boost Preview
+FORMAT: constructed
+
+4 Cliffside Lookout
+4 Sea Gate Banneret
+4 Charismatic Vanguard
+4 Timid Shieldbearer
+4 Savannah Lions
+4 Elite Vanguard
+4 Knight Errant
+32 Plains

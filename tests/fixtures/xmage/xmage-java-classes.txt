@@ -1,0 +1,288 @@
+class org.jboss.remoting.InvocationRequest a2be531645d79c37 2 -
+field arg Ljava/lang/Object;
+field locator Lorg/jboss/remoting/InvokerLocator;
+field requestPayload Ljava/util/Map;
+field returnPayload Ljava/util/Map;
+field sessionId Ljava/lang/String;
+field subsystem Ljava/lang/String;
+class org.jboss.remoting.InvocationResponse 12619533746de295 2 -
+field isException Z
+field payload Ljava/util/Map;
+field result Ljava/lang/Object;
+field sessionId Ljava/lang/String;
+class org.jboss.remoting.invocation.RemoteInvocation b4c7c3284a38b7c4 2 -
+field methodName Ljava/lang/String;
+field params [Ljava/lang/Object;
+class org.jboss.remoting.invocation.InternalInvocation 247e6a9d8a5c88e0 2 org.jboss.remoting.invocation.RemoteInvocation
+class org.jboss.remoting.invocation.NameBasedInvocation a5b1e8e135d3a1c9 2 org.jboss.remoting.invocation.RemoteInvocation
+field sig [Ljava/lang/String;
+class org.jboss.remoting.InvokerLocator baebef030b02bba7 2 -
+field port I
+field connectHomes Ljava/util/ArrayList;
+field homeInUse Lorg/jboss/remoting/Home;
+field homes Ljava/util/ArrayList;
+field host Ljava/lang/String;
+field originalURL Ljava/lang/String;
+field parameters Ljava/util/Map;
+field path Ljava/lang/String;
+field protocol Ljava/lang/String;
+field query Ljava/lang/String;
+field uri Ljava/lang/String;
+class org.jboss.remoting.Home 72bd33e8b854d433 2 -
+field port I
+field host Ljava/lang/String;
+class org.jboss.remoting.ClientHolder 8600bf194d3d389c 2 -
+field leasePeriod J
+field config Ljava/util/Map;
+field sessionId Ljava/lang/String;
+class java.util.HashMap 0507dac1c31660d1 3 -
+field loadFactor F
+field threshold I
+class java.util.ArrayList 7881d21d99c7619d 3 -
+field size I
+class [Ljava.lang.String; add256e7e91d7b47 2 -
+class [Ljava.lang.Object; 90ce589f1073296c 2 -
+class java.util.UUID bc9903f7986d852f 2 -
+field leastSigBits J
+field mostSigBits J
+class mage.utils.MageVersion ae80b8064eee7c19 2 -
+field major I
+field minor I
+field release I
+field buildTime Ljava/lang/String;
+field releaseInfo Ljava/lang/String;
+class mage.players.net.UserData 5018ebbcbf54a116 2 -
+field allowRequestShowHandCards Z
+field askMoveToGraveOrder Z
+field autoOrderTrigger Z
+field autoTargetLevel I
+field avatarId I
+field confirmEmptyManaPool Z
+field constructedRating I
+field generalRating I
+field groupId I
+field limitedRating I
+field manaPoolAutomatic Z
+field manaPoolAutomaticRestricted Z
+field matchQuitRatio I
+field passPriorityActivation Z
+field passPriorityCast Z
+field tourneyQuitRatio I
+field useFirstManaAbility Z
+field useSameSettingsForReplacementEffects Z
+field flagName Ljava/lang/String;
+field matchHistory Ljava/lang/String;
+field requestedHandPlayersList Ljava/util/Map;
+field tourneyHistory Ljava/lang/String;
+field userIdStr Ljava/lang/String;
+field userSkipPrioritySteps Lmage/players/net/UserSkipPrioritySteps;
+class mage.players.net.UserSkipPrioritySteps bae510f8d968af8d 2 -
+field stopOnAllEndPhases Z
+field stopOnAllMainPhases Z
+field stopOnDeclareAttackers Z
+field stopOnDeclareBlockersWithAnyPermanents Z
+field stopOnDeclareBlockersWithZeroPermanents Z
+field stopOnStackNewObjects Z
+field opponentTurn Lmage/players/net/SkipPrioritySteps;
+field yourTurn Lmage/players/net/SkipPrioritySteps;
+class mage.players.net.SkipPrioritySteps 4c349ab0f97bfafd 2 -
+field beforeCombat Z
+field draw Z
+field endOfCombat Z
+field endOfTurn Z
+field main1 Z
+field main2 Z
+field upkeep Z
+class java.lang.Enum 0000000000000000 18 -
+class mage.constants.PlayerAction 0000000000000000 18 java.lang.Enum
+sends PASS_PRIORITY_UNTIL_NEXT_TURN
+sends PASS_PRIORITY_UNTIL_TURN_END_STEP
+sends PASS_PRIORITY_UNTIL_NEXT_MAIN_PHASE
+sends PASS_PRIORITY_UNTIL_MY_NEXT_TURN
+sends PASS_PRIORITY_UNTIL_STACK_RESOLVED
+sends PASS_PRIORITY_UNTIL_END_STEP_BEFORE_MY_NEXT_TURN
+sends PASS_PRIORITY_CANCEL_ALL_ACTIONS
+sends HOLD_PRIORITY
+sends UNHOLD_PRIORITY
+sends UNDO
+sends ROLLBACK_TURNS
+sends ADD_PERMISSION_TO_ROLLBACK_TURN
+sends DENY_PERMISSION_TO_ROLLBACK_TURN
+sends CONCEDE
+sends VIEW_LIMITED_DECK
+sends VIEW_SIDEBOARD
+sends PASS_PRIORITY_UNTIL_NEXT_TURN_SKIP_STACK
+sends REQUEST_PERMISSION_TO_SEE_HAND_CARDS
+sends ADD_PERMISSION_TO_SEE_HAND_CARDS
+sends REVOKE_PERMISSIONS_TO_SEE_HAND_CARDS
+sends PERMISSION_REQUESTS_ALLOWED_ON
+sends PERMISSION_REQUESTS_ALLOWED_OFF
+sends MANA_AUTO_PAYMENT_ON
+sends MANA_AUTO_PAYMENT_OFF
+sends MANA_AUTO_PAYMENT_RESTRICTED_ON
+sends MANA_AUTO_PAYMENT_RESTRICTED_OFF
+sends USE_FIRST_MANA_ABILITY_ON
+sends USE_FIRST_MANA_ABILITY_OFF
+sends RESET_AUTO_SELECT_REPLACEMENT_EFFECTS
+sends TRIGGER_AUTO_ORDER_RESET_ALL
+sends REQUEST_AUTO_ANSWER_RESET_ALL
+sends TRIGGER_AUTO_ORDER_ABILITY_FIRST
+sends TRIGGER_AUTO_ORDER_ABILITY_LAST
+sends REQUEST_AUTO_ANSWER_TEXT_YES
+sends REQUEST_AUTO_ANSWER_TEXT_NO
+sends REQUEST_AUTO_ANSWER_ID_YES
+sends REQUEST_AUTO_ANSWER_ID_NO
+sends TRIGGER_AUTO_ORDER_NAME_FIRST
+sends TRIGGER_AUTO_ORDER_NAME_LAST
+class mage.constants.ManaType 0000000000000000 18 java.lang.Enum
+sends WHITE
+sends BLUE
+sends BLACK
+sends RED
+sends GREEN
+sends COLORLESS
+class mage.game.draft.DraftOptions$TimingOption 0000000000000000 18 java.lang.Enum
+sends BEGINNER
+sends REGULAR
+sends PROFESSIONAL
+class mage.game.tournament.TournamentOptions d7d69a702f319570 2 -
+field minimumRating I
+field numberRounds I
+field planeChase Z
+field quitRatio I
+field watchingAllowed Z
+field limitedOptions Lmage/game/tournament/LimitedOptions;
+field matchOptions Lmage/game/match/MatchOptions;
+field name Ljava/lang/String;
+field password Ljava/lang/String;
+field playerTypes Ljava/util/List;
+field tournamentType Ljava/lang/String;
+class mage.game.tournament.LimitedOptions 21d2d168aff0ffcf 2 -
+field constructionTime I
+field isJumpstart Z
+field isRandom Z
+field isReshuffled Z
+field isRichMan Z
+field numberBoosters I
+field cubeFromDeck Lmage/cards/decks/Deck;
+field draftCube Lmage/game/draft/DraftCube;
+field draftCubeName Ljava/lang/String;
+field jumpstartPacks Ljava/lang/String;
+field sets Ljava/util/List;
+class mage.game.draft.DraftOptions 74b606f6a63fbceb 2 mage.game.tournament.LimitedOptions
+field timing Lmage/game/draft/DraftOptions$TimingOption;
+class mage.players.PlayerType 0000000000000000 18 java.lang.Enum
+sends HUMAN
+sends COMPUTER_MAD
+sends COMPUTER_MONTE_CARLO
+sends COMPUTER_DRAFT_BOT
+class mage.constants.MultiplayerAttackOption 0000000000000000 18 java.lang.Enum
+sends MULTIPLE
+sends LEFT
+sends RIGHT
+class mage.constants.RangeOfInfluence 0000000000000000 18 java.lang.Enum
+sends ALL
+sends ONE
+sends TWO
+class mage.constants.MatchBufferTime 0000000000000000 18 java.lang.Enum
+sends NONE
+sends SEC__01
+sends SEC__02
+sends SEC__03
+sends SEC__05
+sends SEC__10
+sends SEC__15
+sends SEC__20
+sends SEC__25
+sends SEC__30
+class mage.constants.MatchTimeLimit 0000000000000000 18 java.lang.Enum
+sends NONE
+sends MIN___5
+sends MIN__10
+sends MIN__15
+sends MIN__20
+sends MIN__25
+sends MIN__30
+sends MIN__35
+sends MIN__40
+sends MIN__45
+sends MIN__50
+sends MIN__55
+sends MIN__60
+sends MIN__90
+sends MIN_120
+class mage.constants.SkillLevel 0000000000000000 18 java.lang.Enum
+sends BEGINNER
+sends CASUAL
+sends SERIOUS
+class mage.game.mulligan.MulliganType 0000000000000000 18 java.lang.Enum
+sends GAME_DEFAULT
+sends VANCOUVER
+sends PARIS
+sends LONDON
+sends SMOOTHED_LONDON
+sends CANADIAN_HIGHLANDER
+class java.lang.Boolean cd207280d59cfaee 2 -
+field value Z
+class java.lang.Number 86ac951d0b94e08b 2 -
+class java.lang.Integer 12e2a0a4f7818738 2 java.lang.Number
+field value I
+class java.util.Collections$EmptySet 15f5721db403cb28 2 -
+class mage.game.match.MatchOptions a52b0ce5e5f1cc4a 2 -
+field customStartHandSize I
+field customStartHandSizeEnabled Z
+field customStartLife I
+field customStartLifeEnabled Z
+field edhPowerLevel I
+field freeMulligans I
+field limited Z
+field minimumRating I
+field multiPlayer Z
+field planeChase Z
+field quitRatio I
+field rated Z
+field rollbackTurnsAllowed Z
+field spectatorsAllowed Z
+field winsNeeded I
+field attackOption Lmage/constants/MultiplayerAttackOption;
+field bannedUsers Ljava/util/Set;
+field deckType Ljava/lang/String;
+field gameType Ljava/lang/String;
+field globalEmblemCards Ljava/util/Collection;
+field matchBufferTime Lmage/constants/MatchBufferTime;
+field matchTimeLimit Lmage/constants/MatchTimeLimit;
+field mulliganType Lmage/game/mulligan/MulliganType;
+field name Ljava/lang/String;
+field password Ljava/lang/String;
+field perPlayerEmblemCards Ljava/util/Collection;
+field playerTypes Ljava/util/List;
+field range Lmage/constants/RangeOfInfluence;
+field skillLevel Lmage/constants/SkillLevel;
+class mage.cards.decks.DeckCardLists aa8ea37a265d91bb 2 -
+field author Ljava/lang/String;
+field cardLayout Lmage/cards/decks/DeckCardLayout;
+field cards Ljava/util/List;
+field name Ljava/lang/String;
+field sideboard Ljava/util/List;
+field sideboardLayout Lmage/cards/decks/DeckCardLayout;
+class mage.cards.decks.DeckCardInfo efdb51fa76aaa5ac 2 -
+field amount I
+field cardName Ljava/lang/String;
+field cardNumber Ljava/lang/String;
+field setCode Ljava/lang/String;
+class mage.cards.decks.Deck 6985463c8c0ab94f 2 -
+partial
+field cards Ljava/util/Set;
+field name Ljava/lang/String;
+field sideboard Ljava/util/Set;
+class mage.MageObjectImpl cdd0db8936c086cd 2 -
+partial
+field cardNumber Ljava/lang/String;
+field expansionSetCode Ljava/lang/String;
+field name Ljava/lang/String;
+field objectId Ljava/util/UUID;
+class mage.cards.CardImpl 0000000000000001 2 mage.MageObjectImpl
+partial
+class mage.cards.mock.MockCard e44aa23762c631fe 2 mage.cards.CardImpl
+partial
+class java.util.HashSet ba44859596b8b734 3 -

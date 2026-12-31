@@ -1,0 +1,31 @@
+<Project>
+
+  <!--
+    Magic in the client: the rules module (deck workshop, quick match, lessons, the match screen's Magic
+    parts) and the example decks the workshop offers. Imported by TCGEngine.Client.csproj when TcgeGames
+    lists magic.
+  -->
+  <ItemGroup>
+    <Compile Include="Games/Magic/**/*.cs" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../../TCGEngine.Games.Magic/TCGEngine.Games.Magic.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Magic's cost symbol index and emblem catalogue (Presentation/ManaSymbolAssets.Magic.cs, PlayerMonuments). -->
+    <EmbeddedResource Include="Assets/UI/Mana/symbols.json" LogicalName="TCGEngine.Client.ManaSymbols.json" />
+    <EmbeddedResource Include="Assets/Emblems/catalogue.json" LogicalName="TCGEngine.Client.EmblemCatalogue.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/WhiteLifegainPreview.txt" LogicalName="TCGEngine.Client.DeckExamples.WhiteLifegainPreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/BlackDrawPreview.txt" LogicalName="TCGEngine.Client.DeckExamples.BlackDrawPreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/BlueCounterPreview.txt" LogicalName="TCGEngine.Client.DeckExamples.BlueCounterPreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/GreenNaturePreview.txt" LogicalName="TCGEngine.Client.DeckExamples.GreenNaturePreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/RedHastePreview.txt" LogicalName="TCGEngine.Client.DeckExamples.RedHastePreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/ManaConstructsPreview.txt" LogicalName="TCGEngine.Client.DeckExamples.ManaConstructsPreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/WhiteCommanderPreview.txt" LogicalName="TCGEngine.Client.DeckExamples.WhiteCommanderPreview.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/RedGreenDragonCommander.txt" LogicalName="TCGEngine.Client.DeckExamples.RedGreenDragonCommander.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/GreenElfCommander.txt" LogicalName="TCGEngine.Client.DeckExamples.GreenElfCommander.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/WhiteAngelCommander.txt" LogicalName="TCGEngine.Client.DeckExamples.WhiteAngelCommander.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/BlueThopterCommander.txt" LogicalName="TCGEngine.Client.DeckExamples.BlueThopterCommander.txt" WithCulture="false" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../../../../docs/examples/magic/BlackHarvestCommander.txt" LogicalName="TCGEngine.Client.DeckExamples.BlackHarvestCommander.txt" WithCulture="false" />
+  </ItemGroup>
+
+</Project>

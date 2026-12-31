@@ -1,0 +1,9 @@
+<Project>
+
+  <!-- This tree is the TCGE Xmage edition of TCGE. Directory.Build.props reads the edition from here. -->
+  <PropertyGroup>
+    <TcgeEdition>xmage</TcgeEdition>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>

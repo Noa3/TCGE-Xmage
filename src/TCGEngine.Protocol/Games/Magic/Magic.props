@@ -1,0 +1,8 @@
+<Project>
+
+  <!-- Magic's messages and fields: limited events, table variants, the leader card and its bracket. The project imports this file when TcgeGames lists the game. -->
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)**/*.cs" Exclude="$(MSBuildThisFileDirectory)**/bin/**;$(MSBuildThisFileDirectory)**/obj/**" />
+  </ItemGroup>
+
+</Project>

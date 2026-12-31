@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!--
+    The bridge: a TCGEngine server toward the Godot client, an XMage client toward a mage server.
+
+    WHY THIS PROJECT EXISTS. execplan/xmage-bridge.md fixes the architecture: the client stays
+    presentation-only and never trusts itself, so the thing that holds the authoritative state has to be
+    a server as far as the client is concerned. It is not this repository's server, though - the rules
+    live on the XMage machine - so the state holder is a translator: it answers the client's protocol
+    from an XMage session and turns XMage's answers back into that protocol.
+
+    WHY IT IS SEPARATE FROM TCGEngine.Server. That project hosts the own-rules engine: LobbyRegistry,
+    MatchRoom, the card pool, the replay store, the account store. None of it applies here - a bridge
+    room has no rules of its own and must not pretend to have any, which is exactly why an unmapped
+    request is refused with an ErrorMessage instead of answered from a made-up state. Referencing it
+    would drag all of that into the bridge and make "the bridge never evaluates rules" unenforceable.
+
+    WHY IT REFERENCES TCGEngine.Protocol AND NOT ITS OWN MESSAGES. The bridge must not invent a dialect
+    of its own protocol: it reuses the message records and WireProtocol.Options verbatim, so a client
+    cannot tell a bridge from a server by the JSON on the wire, and a protocol change lands in both with
+    one edit.
+
+    Reference for the XMage side: https://github.com/eddinn/xmage-rust (MIT), whose call shapes for
+    roomJoinTable, deckSubmit, roomCreateTable and the chat session lookups are cited at each site.
+  -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>TCGEngine.XMage.Bridge</RootNamespace>
+    <AssemblyName>tcgengine-xmage-bridge</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The wire contract, reused rather than restated. -->
+    <ProjectReference Include="../TCGEngine.Protocol/TCGEngine.Protocol.csproj" />
+    <ProjectReference Include="../TCGEngine.Core/TCGEngine.Core.csproj" />
+    <!-- The XMage protocol layer: codec, Bisocket transport, lobby readers, session. -->
+    <ProjectReference Include="../TCGEngine.XMage/TCGEngine.XMage.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- XMage's printings: names, rarities, sets with packs, basic lands (XmageCardIndex, tools/xmage/card-index.sh). -->
+    <EmbeddedResource Include="xmage-cards.tsv.gz" LogicalName="xmage-cards.tsv.gz" />
+  </ItemGroup>
+
+</Project>

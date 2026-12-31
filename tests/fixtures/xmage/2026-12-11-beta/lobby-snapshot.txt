@@ -1,0 +1,120 @@
+Live lobby tables (22)
+Seats | Status | Table | Game mode | Deck format
+1/4 | WAITING | Bracke 3 | Commander Free For All | Commander
+3/4 | WAITING | Reality Fracture draft | Booster Draft Elimination | Limited 3xFRA 
+1/2 | WAITING | Reality Fracture Sealed | Sealed Elimination | Limited 6xFRA 
+7/8 | WAITING | Chaos Draft | Booster Draft Elimination (Random) | Limited Chaos Draft using sets: THB;DSK;M21;DMU;10E;SCG;ORI;SOI;ARB;TMT;KLR;PLC;DFT;VOW;RNA;FUT;VMA;UMA;CN2;HOU;APC;SNC;MH2;LRW;
+1/2 | WAITING | Monbo | Two Player Duel | Constructed - Modern
+1/2 | WAITING | Game | Two Player Duel | Constructed - Freeform Unlimited
+1/4 | STARTING | Bracket 3 | Commander Free For All | Commander
+2/2 | DUELING | Game | Two Player Duel | Constructed - Modern
+2/2 | DUELING | Game | Commander Two Player Duel | Commander
+4/4 | DUELING | B3 no inf no mld no cunt | Commander Free For All | Commander
+2/2 | DUELING | Monbo | Two Player Duel | Constructed - Modern
+2/2 | DUELING | Game | Commander Two Player Duel | Commander
+4/4 | DUELING | B3 | Commander Free For All | Commander
+2/2 | DUELING | Game | Two Player Duel | Constructed - Legacy
+2/2 | DUELING | Br--4-5 | Commander Two Player Duel | Commander
+2/2 | DUELING | Game DUEL COMM | Commander Two Player Duel | Duel Commander
+2/2 | DUELING | Game | Two Player Duel | Constructed - Modern
+4/4 | DUELING | B3 no inf no mld no cunt | Commander Free For All | Commander
+2/2 | DUELING | Tournament | Booster Draft Elimination (Rich Man) | Limited 1xWHO 1xMB2 1xM21 1xDMU 1xSOS 1xKLR 1xELD 1xBBD 1x2XM 1xTPR 1xCMM 1xROE 1xLCI 1xRVR 1xRAV 1xECL 1xPIO 1xMOM 1xMH2 1xFRA 1xMM2 1xDST 1xM20 1xRNA 1xACR 1xPLC 1xGRN 1xCLB 1xMM3 1xSOM 1xMSH 1x2X2 1xFDN 1xWWK 1xNPH 1x5DN 
+2/2 | DUELING | KAYLE | Commander Two Player Duel | Commander
+4/4 | DUELING | B3 | Commander Free For All | Commander
+4/4 | DUELING | Bracket 3 | Commander Free For All | Commander
+
+Game modes (17)
+- Two Player Duel (2 seats)
+- Free For All (3–10 seats)
+- Commander Two Player Duel (2 seats)
+- Commander Free For All (3–10 seats)
+- Tiny Leaders Two Player Duel (2 seats)
+- Canadian Highlander Two Player Duel (2 seats)
+- Penny Dreadful Commander Free For All (3–10 seats)
+- Freeform Commander Two Player Duel (2 seats)
+- Freeform Commander Free For All (3–10 seats)
+- Freeform Unlimited Commander (2–10 seats)
+- Oathbreaker Two Player Duel (2 seats)
+- Oathbreaker Free For All (3–10 seats)
+- Brawl Two Player Duel (2 seats)
+- Brawl Free For All (3–10 seats)
+- Momir Basic Two Player Duel (2 seats)
+- Momir Basic Free For All (3–10 seats)
+- Custom Pillar of the Paruns Two Player Duel (2 seats)
+
+Tournament modes (21)
+- Constructed Elimination | seats 4–16
+- Constructed Swiss | seats 4–16
+- Booster Draft Elimination | seats 4–16
+- Booster Draft Elimination (Cube) | seats 4–16
+- Booster Draft Elimination (Random) | seats 4–16
+- Booster Draft Elimination (Reshuffled) | seats 4–16
+- Booster Draft Elimination (Rich Man) | seats 2–16
+- Booster Draft Elimination (Rich Man Cube) | seats 2–16
+- Booster Draft Swiss | seats 4–16
+- Booster Draft Swiss (Cube) | seats 4–16
+- Booster Draft Swiss (Random) | seats 4–16
+- Booster Draft Swiss (Reshuffled) | seats 4–16
+- Booster Draft Swiss (Rich Man) | seats 2–16
+- Booster Draft Swiss (Rich Man Cube) | seats 2–16
+- Sealed Elimination | seats 2–16
+- Sealed Elimination (Cube) | seats 2–16
+- Sealed Swiss | seats 2–16
+- Sealed Swiss (Cube) | seats 2–16
+- Jumpstart Elimination | seats 2–16
+- Jumpstart Swiss | seats 2–16
+- Jumpstart Elimination (Custom) | seats 2–16
+
+Deck formats (52)
+- Constructed - Standard
+- Constructed - Extended
+- Constructed - Frontier
+- Constructed - Pioneer
+- Constructed - Modern
+- Constructed - Modern - No Banned List
+- Constructed - Eternal
+- Constructed - Legacy
+- Constructed - Vintage
+- Constructed - Pauper
+- Constructed - Historic
+- Constructed - Historical Type 2
+- Constructed - Super Type 2
+- Constructed - Australian Highlander
+- Constructed - Canadian Highlander
+- Constructed - European Highlander
+- Constructed - Old School 93/94
+- Constructed - Old School 93/94 - Italian Rules
+- Constructed - Old School 93/94 - Channel Fireball Rules
+- Constructed - Old School 93/94 - EudoGames Rules
+- Constructed - Old School 93/94 - EC Rules
+- Constructed - Premodern
+- Constructed - Freeform
+- Constructed - Freeform Unlimited
+- Variant Magic - Commander
+- Variant Magic - Duel Commander
+- Variant Magic - MTGO 1v1 Commander
+- Variant Magic - Centurion Commander
+- Variant Magic - Tiny Leaders
+- Variant Magic - Momir Basic
+- Variant Magic - Penny Dreadful Commander
+- Variant Magic - Freeform Commander
+- Variant Magic - Freeform Unlimited Commander
+- Variant Magic - Brawl
+- Variant Magic - Oathbreaker
+- Block Constructed - Amonkhet
+- Block Constructed - Battle for Zendikar
+- Block Constructed - Innistrad
+- Block Constructed - Ixalan
+- Block Constructed - Kaladesh
+- Block Constructed - Kamigawa
+- Block Constructed - Khans of Tarkir
+- Block Constructed - Lorwyn
+- Block Constructed - Return to Ravnica
+- Block Constructed - Scars of Mirrodin
+- Block Constructed - Shadowmoor
+- Block Constructed - Shadows over Innistrad
+- Block Constructed - Shards of Alara
+- Block Constructed - Theros
+- Block Constructed - Zendikar
+- Block Constructed Custom - Star Wars
+- Limited

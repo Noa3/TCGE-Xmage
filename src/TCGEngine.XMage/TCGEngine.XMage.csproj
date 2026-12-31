@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The XMage protocol, and nothing else.
+
+    WHY THIS PROJECT EXISTS. XMage's server speaks JBoss Remoting over plain TCP with Java
+    serialization (verified against a live session, see tests/fixtures/xmage/README.md). There is
+    no JSON, no HTTP and no library for this in .NET, so the subset has to be written by hand -
+    and a hand-written deserializer is exactly the kind of code that must be testable on its own,
+    against captured bytes, without a web host and without a game in the room.
+
+    WHAT BELONGS HERE. The Java-serialization reader and writer, the Bisocket connection
+    (version handshake, control socket, callback sockets), the remoting call framing, and the
+    reading of the objects XMage sends back. No ASP.NET, no Godot, no TCGEngine view types: the
+    bridge project on top of this one is what turns an XMage table into a PlayerView, and keeping
+    that out of here is what lets these tests run on captured bytes alone.
+
+    WHY IT IS SEPARATE FROM TCGEngine.Protocol. The protocol project is what the client and this
+    repository's own server agree on; this project is what a foreign server speaks. They meet in
+    the bridge and nowhere else, so a change to one cannot quietly become a change to the other.
+
+    Reference implementation: https://github.com/eddinn/xmage-rust (MIT) - src/java.rs,
+    src/jwrite.rs and src/wire.rs. The class and serialization-UID contract this writer matches is
+    recorded in tests/fixtures/xmage/xmage-java-classes.txt.
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>TCGEngine.XMage</RootNamespace>
+    <AssemblyName>TCGEngine.XMage</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+</Project>

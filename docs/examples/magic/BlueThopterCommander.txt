@@ -1,0 +1,81 @@
+NAME: Sai Thopter Swarm
+FORMAT: commander
+COMMANDER: Sai, Master Thopterist
+
+# Every artifact spell makes a flying Thopter; cheap artifacts, card draw and a few counterspells.
+# 100 cards including the commander: 36 lands, 35 creatures. Every card is played by its printed rules.
+28 Island
+1 Seat of the Synod
+1 Darksteel Citadel
+1 Reliquary Tower
+1 Lonely Sandbar
+1 Remote Isle
+1 Academy Ruins
+1 Myriad Landscape
+1 Zoetic Cavern
+
+1 Sai, Master Thopterist
+1 Etherium Sculptor
+1 Foundry Inspector
+1 Master of Etherium
+1 Whirler Rogue
+1 Vedalken Archmage
+1 Trinket Mage
+1 Riddlesmith
+1 Chief of the Foundry
+1 Steel Overseer
+1 Ornithopter
+1 Memnite
+1 Ornithopter of Paradise
+1 Myr Retriever
+1 Silver Myr
+1 Myr Enforcer
+1 Frogmite
+1 Broodstar
+1 Hangarback Walker
+1 Burnished Hart
+1 Traxos, Scourge of Kroog
+1 Triskelion
+1 Walking Ballista
+1 Platinum Angel
+1 Steel Hellkite
+1 Sharding Sphinx
+1 Thopter Squadron
+1 Shimmer Myr
+1 Filigree Familiar
+1 Phyrexian Metamorph
+1 Meteor Golem
+1 Cloudreader Sphinx
+1 Solemn Simulacrum
+1 Treasure Mage
+1 Pilgrim's Eye
+
+1 Thopter Spy Network
+1 Thoughtcast
+1 Thirst for Knowledge
+1 Chromatic Star
+1 Ichor Wellspring
+1 Prophetic Prism
+1 Everflowing Chalice
+1 Sky Diamond
+1 Sapphire Medallion
+1 Mind Stone
+1 Thran Dynamo
+1 Gilded Lotus
+1 Hedron Archive
+1 Aether Spellbomb
+1 Counterspell
+1 Metallic Rebuke
+1 Stoic Rebuttal
+1 Rapid Hybridization
+1 Cyclonic Rift
+1 Reality Shift
+1 Icy Manipulator
+1 Bident of Thassa
+1 Coastal Piracy
+1 Sol Ring
+1 Arcane Signet
+1 Thought Vessel
+1 Swiftfoot Boots
+1 Negate
+1 Commander's Sphere

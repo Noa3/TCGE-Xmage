@@ -1,0 +1,6426 @@
+[
+  {
+    "name": "Aardvark Sloth",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Abbey Griffin",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Accorder's Shield",
+    "manaCost": "{0}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Adult Gold Dragon",
+    "manaCost": "{3}{R}{W}",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Aerial Responder",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Affa Protector",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ageless Guardian",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Air Elemental",
+    "manaCost": "{3}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ajani's Sunstriker",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alabaster Host Sanctifier",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alabaster Kirin",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alaborn Grenadier",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alaborn Trooper",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alert Shu Infantry",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alpha Myr",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alpha Tyrranax",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alpine Grizzly",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Alpine Watchdog",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Amphin Cutthroat",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ancient Brontodon",
+    "manaCost": "{6}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ancient Carp",
+    "manaCost": "{4}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ancient Crab",
+    "manaCost": "{1}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Angelic Wall",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ankle Biter",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Arcane Signet",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Archangel",
+    "manaCost": "{5}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Archweaver",
+    "manaCost": "{5}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ardent Militia",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Argothian Swine",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Armillary Sphere",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Armored Cancrix",
+    "manaCost": "{4}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Armored Griffin",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Armored Warhorse",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Armored Wolf-Rider",
+    "manaCost": "{3}{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Arrogant Vampire",
+    "manaCost": "{3}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Assault Griffin",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Assault Zeppelid",
+    "manaCost": "{2}{G}{U}",
+    "colors": [
+      "G",
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Aven Sentry",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Aven Skirmisher",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Axebane Beast",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Axebane Stag",
+    "manaCost": "{6}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Axegrinder Giant",
+    "manaCost": "{4}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Azure Drake",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Balduvian Barbarians",
+    "manaCost": "{1}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Balduvian Bears",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bane Alley Blackguard",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Barbarian Horde",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Barbary Apes",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Barbtooth Wurm",
+    "manaCost": "{5}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Barktooth Warbeard",
+    "manaCost": "{4}{B}{R}{R}",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Barony Vampire",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bartizan Bats",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bastion Enforcer",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bay Falcon",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bear Cub",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bishop's Soldier",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bitterbow Sharpshooters",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Black Market",
+    "manaCost": "{3}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Black Widow, Natasha Romanoff",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Blade of the Sixth Pride",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Blanchwood Treefolk",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Blessed Wine",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Blind Phantasm",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Blistering Barrier",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Blood Glutton",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bog Imp",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bogstomper",
+    "manaCost": "{4}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bonebreaker Giant",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bonesplitter",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Border Guard",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Border Patrol",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Borderland Minotaur",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Brambleweft Behemoth",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Brazen Scourge",
+    "manaCost": "{1}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Breakneck Berserker",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bronze Sable",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Broodhunter Wurm",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Brushstrider",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Bull Cerodon",
+    "manaCost": "{4}{R}{W}",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Burnished Hart",
+    "manaCost": "{3}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cabal Evangel",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Caelorna, Coral Tyrant",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Canal Monitor",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Canopy Gorger",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Canopy Spider",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Canyon Minotaur",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Capital Guard",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Caravan Hurda",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Carrion Screecher",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Catacomb Crocodile",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Catacomb Slug",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Centaur Courser",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cerodon Yearling",
+    "manaCost": "{R}{W}",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Chapel Geist",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Charging Monstrosaur",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Charity Extractor",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Child of Night",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Circuitous Route",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Civic Wayfinder",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cliffhaven Sell-Sword",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cloud Manta",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cloudcrown Oak",
+    "manaCost": "{2}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cobblebrute",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cobbled Wings",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Colorful Feiyi Sparrow",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Colossadactyl",
+    "manaCost": "{2}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Colossal Dreadmaw",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Colossapede",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Colossodon Yearling",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Command Tower",
+    "manaCost": "",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Concordia Pegasus",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Coral Commando",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Coral Eel",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Coral Merfolk",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Courier Hawk",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cowl Prowler",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Crash of Rhinos",
+    "manaCost": "{6}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Craw Wurm",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cultivate",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Curio Vendor",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Cylian Elf",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Daggerback Basilisk",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Daggerdrome Imp",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dakmor Bat",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dakmor Scorpion",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dawn Gryff",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dawnstrike Paladin",
+    "manaCost": "{3}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dawntreader Elk",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Daybreak Chaplain",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Deadly Recluse",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Deathgaze Cockatrice",
+    "manaCost": "{2}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Defiant Elf",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Defiant Khenra",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Demonic Tutor",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Desert Drake",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Devilthorn Fox",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Devoted Hero",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Diabolic Tutor",
+    "manaCost": "{2}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Disenchant",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Diving Griffin",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Djinn of the Lamp",
+    "manaCost": "{5}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Douser of Lights",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dragon Moose",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dragon Sniper",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Drakewing Krasis",
+    "manaCost": "{1}{G}{U}",
+    "colors": [
+      "G",
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dreg Reaver",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dromoka Warrior",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dross Crocodile",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dross Prowler",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dune Beetle",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Durkwood Boars",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dusk Imp",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Duskdale Wurm",
+    "manaCost": "{5}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dutiful Servants",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Dwarven Trader",
+    "manaCost": "{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Eager Cadet",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Eagle of the Watch",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Earth Elemental",
+    "manaCost": "{3}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Earthshaking Si",
+    "manaCost": "{5}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Eladamri's Call",
+    "manaCost": "{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Eldrazi Devastator",
+    "manaCost": "{8}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Elfhame Wurm",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Elite Vanguard",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Elvish Ranger",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Elvish Warrior",
+    "manaCost": "{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Enervate",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Enforcer Griffin",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Enlightened Tutor",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Enormous Baloth",
+    "manaCost": "{6}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Environmental Scientist",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Evolving Wilds",
+    "manaCost": "",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Expedition Envoy",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Expedition Map",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Explosive Vegetation",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Exultant Skymarcher",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fabricate",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Faithbearer Paladin",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Falkenrath Reaver",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fangren Hunter",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Farhaven Elf",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Farseek",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fearless Halberdier",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Feiyi Snake",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Felhide Minotaur",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Femeref Scouts",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Feral Abomination",
+    "manaCost": "{5}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Feral Instinct",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Feral Krushok",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Feral Maaka",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Feral Shadow",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ferocious Zheng",
+    "manaCost": "{2}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fevered Strength",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Field Creeper",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fierce Empath",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fire Elemental",
+    "manaCost": "{3}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fire Nation Soldier",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Flameborn Viron",
+    "manaCost": "{4}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fleetfeather Sandals",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fleetfoot Dancer",
+    "manaCost": "{1}{R}{G}{W}",
+    "colors": [
+      "G",
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Flying Dolphin-Fish",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Flying Men",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fomori Nomad",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Foot Soldiers",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Forest",
+    "manaCost": "",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [
+      "Forest"
+    ],
+    "commanderLegal": true
+  },
+  {
+    "name": "Forest Bear",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fortified Rampart",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fortress Crab",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Frenzied Raptor",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fresh Volunteers",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Frog-Squirrels",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Frost Ogre",
+    "manaCost": "{3}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fugitive Wizard",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Fusion Elemental",
+    "manaCost": "{W}{U}{B}{R}{G}",
+    "colors": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gaea's Skyfolk",
+    "manaCost": "{G}{U}",
+    "colors": [
+      "G",
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Garruk's Companion",
+    "manaCost": "{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Garruk's Gorehorn",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Geist of the Moors",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gerrard's Irregulars",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ghirapur Osprey",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ghostly Sentinel",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Giant Cockroach",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Giant Mantis",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Giant Octopus",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Giant Scorpion",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Giant Spider",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Giant Warthog",
+    "manaCost": "{5}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gifted Aetherborn",
+    "manaCost": "{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gigantosaurus",
+    "manaCost": "{G}{G}{G}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gilacorn",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Glacial Wall",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Glass Golem",
+    "manaCost": "{5}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gloom Pangolin",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gloomhunter",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Glory Seeker",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gluttonous Zombie",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gnarled Mass",
+    "manaCost": "{1}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gnottvold Recluse",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Assailant",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Bully",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Cavaliers",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Chariot",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Deathraiders",
+    "manaCost": "{B}{R}",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Hero",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Piker",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Roughrider",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goblin Sky Raider",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Golden Bear",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goliath Beetle",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goliath Sphinx",
+    "manaCost": "{5}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Goliath Spider",
+    "manaCost": "{6}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gore Swine",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gorilla Warrior",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gorn Captain",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": false
+  },
+  {
+    "name": "Grappler Spider",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gray Ogre",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Great Hart",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Great-Horn Krushok",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Greater Basilisk",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Greenwood Sentinel",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Griffin Sentinel",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Grizzled Leotau",
+    "manaCost": "{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Grizzled Outrider",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Grizzly Bears",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Guardian Lions",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Gutter Skulk",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hand of Silumgar",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Happy Hogan, Dauntless Driver",
+    "manaCost": "{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Harrier Naga",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Havoc Devils",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Headless Horseman",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Headwater Sentries",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Healer's Flock",
+    "manaCost": "{W}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Healer's Hawk",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Heliod's Pilgrim",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hexplate Golem",
+    "manaCost": "{7}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Highborn Vampire",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Highland Giant",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Highspire Mantis",
+    "manaCost": "{2}{R}{W}",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hill Giant",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hippo-Cows",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hired Poisoner",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hitchclaw Recluse",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hollowhenge Beast",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Holy Strength",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Horned Turtle",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hostile Minotaur",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hover Barrier",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Huatli's Snubhorn",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hulking Bugbear",
+    "manaCost": "{1}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hulking Devil",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hurloon Minotaur",
+    "manaCost": "{1}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Hyena Pack",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Idyllic Tutor",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Imperial Outrider",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Imperial Recruiter",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Incurable Ogre",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Independent Troops",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Indomitable Ancients",
+    "manaCost": "{2}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Infuse",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Insatiable Harpy",
+    "manaCost": "{2}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Iron Tusk Elephant",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ironclad Krovod",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ironroot Treefolk",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Isamaru, Hound of Konda",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Island",
+    "manaCost": "",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [
+      "Island"
+    ],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jagwasp Swarm",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jasmine Boreal",
+    "manaCost": "{3}{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jedit Ojanen",
+    "manaCost": "{4}{W}{W}{U}",
+    "colors": [
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jerrard of the Closed Fist",
+    "manaCost": "{3}{R}{G}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jhessian Lookout",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jhovall Queen",
+    "manaCost": "{4}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jhovall Rider",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jibbirik Omnivore",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Journeyer's Kite",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Jwari Scuttler",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kalakscion, Hunger Tyrant",
+    "manaCost": "{1}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kalonian Tusker",
+    "manaCost": "{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kami of Old Stone",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kasimir the Lone Wolf",
+    "manaCost": "{4}{W}{U}",
+    "colors": [
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Keen-Eyed Archers",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Keepers of the Faith",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kelinore Bat",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kessig Recluse",
+    "manaCost": "{2}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kindercatch",
+    "manaCost": "{3}{G}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kitesail",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kitesail Scout",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Knight Errant",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Knight of New Benalia",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Knight of the Keep",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Knight of the Tusk",
+    "manaCost": "{4}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kodama's Reach",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Komodo Rhino",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kor Cartographer",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kraul Stinger",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Krovikan Scoundrel",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Kyoshi Warrior Guard",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lady Orca",
+    "manaCost": "{5}{B}{R}",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lagac Lizard",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lantern Kami",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lathnu Sailback",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lay of the Land",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lazotep Behemoth",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Leatherback Baloth",
+    "manaCost": "{G}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Leonin Scimitar",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Leonin Skyhunter",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Leopard-Spotted Jiao",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lightning Blow",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lightning Elemental",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lightning Stormkin",
+    "manaCost": "{U}{R}",
+    "colors": [
+      "R",
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lizard Warrior",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Llanowar Elves",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Looming Altisaur",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lowland Giant",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Loxodon Convert",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Loxodon Line Breaker",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Loxodon Wayfarer",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Lumengrid Warden",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Magnigoth Sentry",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mahamoti Djinn",
+    "manaCost": "{4}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Makindi Aeronaut",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Makindi Griffin",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mammoth Spider",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Maned Serval",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mantis Rider",
+    "manaCost": "{U}{R}{W}",
+    "colors": [
+      "R",
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Marble Diamond",
+    "manaCost": "{2}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Maritime Guard",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Markov Patrician",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mass of Ghouls",
+    "manaCost": "{3}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Memnite",
+    "manaCost": "{0}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Meng Huo's Horde",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Merfolk of the Pearl Trident",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mesa Unicorn",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Metallic Sliver",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Midnight Assassin",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Minotaur Abomination",
+    "manaCost": "{4}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Minotaur Warrior",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Misshapen Fiend",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mistral Charger",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moaning Spirit",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moat Piranhas",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moldering Karok",
+    "manaCost": "{2}{B}{G}",
+    "colors": [
+      "B",
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mons's Goblin Raiders",
+    "manaCost": "{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moon Heron",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moon Sprite",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moonglove Winnower",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moorish Cavalry",
+    "manaCost": "{2}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moriok Reaver",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moss Kami",
+    "manaCost": "{5}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moss Monster",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Moss Viper",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mosscoat Goriak",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mountain",
+    "manaCost": "",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [
+      "Mountain"
+    ],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mountain Bandit",
+    "manaCost": "{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Muck Rats",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mugato",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": false
+  },
+  {
+    "name": "Murasa Brute",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Murmuring Phantasm",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Myr Kinsmith",
+    "manaCost": "{4}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Mystical Tutor",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Naga Eternal",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Naturalize",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nature's Lore",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Needlepeak Spider",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Needleshot Gourna",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Needlethorn Drake",
+    "manaCost": "{G}{U}",
+    "colors": [
+      "G",
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nema Siltlurker",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nessian Courser",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nest Robber",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nether Horror",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nettle Swine",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nimble Birdsticker",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Nimbus of the Isles",
+    "manaCost": "{4}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Norwood Archers",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Norwood Ranger",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Noxious Groodion",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Oakgnarl Warrior",
+    "manaCost": "{5}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Obsianus Golem",
+    "manaCost": "{6}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Obsidian Giant",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ogre Berserker",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ogre Resister",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ogre Sentry",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ogre Warrior",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Oko's Accomplices",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Omega Myr",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Onakke Ogre",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ondu Giant",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Open the Gates",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Orazca Frillback",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Orazca Raptor",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Order of the Sacred Bell",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ordinary Bear",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Oreskos Swiftclaw",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pacifism",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Panther Warriors",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Path to Exile",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pearled Unicorn",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pensive Minotaur",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Personal Tutor",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Phantom Monster",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pharika's Chosen",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pheres-Band Centaurs",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Phyrexian Walker",
+    "manaCost": "{0}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pilgrim's Eye",
+    "manaCost": "{3}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pillarfield Ox",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Plains",
+    "manaCost": "",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [
+      "Plains"
+    ],
+    "commanderLegal": true
+  },
+  {
+    "name": "Plated Seastrider",
+    "manaCost": "{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Plated Spider",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Plated Wurm",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Prakhata Club Security",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Prickly Boggart",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Primordial Wurm",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Prized Griffin",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Prizefighter Construct",
+    "manaCost": "{5}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Prowling Caracal",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pygmy Razorback",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Pyromantic Pilgrim",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Python",
+    "manaCost": "{1}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Quakestrider Ceratops",
+    "manaCost": "{3}{G}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Quaketusk Boar",
+    "manaCost": "{3}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Queen's Bay Soldier",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Quilled Slagwurm",
+    "manaCost": "{4}{G}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Quirion Trailblazer",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Raging Bull",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Raging Cougar",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Raging Poltergeist",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rampant Growth",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ranger's Path",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Raptor Companion",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Razorfield Thresher",
+    "manaCost": "{7}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Razortooth Rats",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rearing Embermare",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Redwood Treefolk",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Regal Unicorn",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Regathan Firecat",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Reliquary Tower",
+    "manaCost": "",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Renegade Demon",
+    "manaCost": "{3}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Renegade Troops",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Revitalize",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Reviving Dose",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rhox Brute",
+    "manaCost": "{2}{R}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rhox War Monk",
+    "manaCost": "{G}{W}{U}",
+    "colors": [
+      "G",
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rib Cage Spider",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Riot Devils",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rip-Clan Crasher",
+    "manaCost": "{R}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Risen Sanctuary",
+    "manaCost": "{5}{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "River Kaijin",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Roc Hunter",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rotted Hulk",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rotted Hystrix",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rotting Fensnake",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rotting Mastodon",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rowan Treefolk",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Royal Falcon",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ruination Wurm",
+    "manaCost": "{4}{R}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rumbling Baloth",
+    "manaCost": "{2}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Runeclaw Bear",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Russet Wolves",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Rustwing Falcon",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sakura-Tribe Elder",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sanctuary Cat",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Satyr Rambler",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Savai Sabertooth",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Savannah Lions",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Scaled Wurm",
+    "manaCost": "{7}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Scarwood Goblins",
+    "manaCost": "{R}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Scathe Zombies",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Scion of Ugin",
+    "manaCost": "{6}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Scoria Elemental",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Scrounger of Souls",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sea Eagle",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Seacoast Drake",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Seagraf Skaab",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sedge Scorpion",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Segovian Angel",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sentinel Spider",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Seraph of Dawn",
+    "manaCost": "{2}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Serra Angel",
+    "manaCost": "{3}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Serra Sphinx",
+    "manaCost": "{3}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Severed Legion",
+    "manaCost": "{1}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Shadow Glider",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Shatter",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Shatterskull Giant",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Shining Aerosaur",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Shu Elite Infantry",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Shu Foot Soldiers",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sickbay Orderly",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": false
+  },
+  {
+    "name": "Siege Mastodon",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Silent Artisan",
+    "manaCost": "{3}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Silent Observer",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Silver Erne",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Silverback Ape",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Silverbeak Griffin",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Silvercoat Lion",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sir Shandlar of Eberyn",
+    "manaCost": "{4}{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sivitri Scarzam",
+    "manaCost": "{5}{U}{B}",
+    "colors": [
+      "B",
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skeletal Crocodile",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skeletal Snake",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sky Ruin Drake",
+    "manaCost": "{4}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyblade of the Legion",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyhunter Prowler",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyknight Legionnaire",
+    "manaCost": "{1}{R}{W}",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyraker Giant",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyshroud Claim",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyshroud Falcon",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skysnare Spider",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Skyswirl Harrier",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Smelt",
+    "manaCost": "{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Snapping Drake",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Soaring Drake",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sol Ring",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Soulbound Guardians",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Southern Elephant",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Spellbook",
+    "manaCost": "{0}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Spidersilk Net",
+    "manaCost": "{0}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Spike Jester",
+    "manaCost": "{B}{R}",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Spiked Baloth",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Spined Karok",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Spined Wurm",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sporecap Spider",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Squire",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Squirming Mass",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Squirrelanoids",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Stampeding Rhino",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Standing Troops",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Starlit Angel",
+    "manaCost": "{3}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Staunch Shieldmate",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Steadfast Guard",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Steadfast Paladin",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Stomper Cub",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Stone Golem",
+    "manaCost": "{5}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Stonework Puma",
+    "manaCost": "{3}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Storm Crow",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Stormcloud Spirit",
+    "manaCost": "{3}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Stormfront Pegasus",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Story Seeker",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Straw Soldiers",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Streetbreaker Wurm",
+    "manaCost": "{3}{R}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Strider Harness",
+    "manaCost": "{3}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Summit Prowler",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sun Sentinel",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sundial, Dawn Tyrant",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sungrace Pegasus",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sunspire Griffin",
+    "manaCost": "{1}{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Suntail Hawk",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Swab Goblin",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Swamp",
+    "manaCost": "",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [
+      "Swamp"
+    ],
+    "commanderLegal": true
+  },
+  {
+    "name": "Swift Response",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Swords to Plowshares",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sworn Guardian",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sylvan Scrying",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Sylvan Tutor",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tajuru Blightblade",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tajuru Pathwarden",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tajuru Snarecaster",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Talarian Hook Spider",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": false
+  },
+  {
+    "name": "Talas Air Ship",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Talas Merchant",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Talas Scout",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Talon Trooper",
+    "manaCost": "{1}{W}{U}",
+    "colors": [
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Talruum Minotaur",
+    "manaCost": "{2}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tangle Mantis",
+    "manaCost": "{2}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tempest Drake",
+    "manaCost": "{1}{W}{U}",
+    "colors": [
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tenement Crasher",
+    "manaCost": "{5}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Terrain Elemental",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Terramorphic Expanse",
+    "manaCost": "",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Terrian, World Tyrant",
+    "manaCost": "{2}{G}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Territorial Roc",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Terror of the Fairgrounds",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "The Lady of the Mountain",
+    "manaCost": "{4}{R}{G}",
+    "colors": [
+      "G",
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Thornhide Wolves",
+    "manaCost": "{4}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Thornweald Archer",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Those Who Serve",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Thraben Purebloods",
+    "manaCost": "{4}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Thraben Valiant",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Three Visits",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Thundering Giant",
+    "manaCost": "{3}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tobias Andrion",
+    "manaCost": "{3}{W}{U}",
+    "colors": [
+      "U",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tolarian Scholar",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tor Giant",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tormented Angel",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Torsten Von Ursus",
+    "manaCost": "{3}{G}{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Towering Indrik",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trained Armodon",
+    "manaCost": "{1}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trained Caracal",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trained Jackal",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trained Orgg",
+    "manaCost": "{6}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Transit Mage",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Traveler's Amulet",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Traveling Philosopher",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Treasure Mage",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tribute Mage",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trinket Mage",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Triton Shorethief",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trokin High Guard",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Trophy Mage",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tundra Wall",
+    "manaCost": "{1}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Turtle-Seals",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tusked Colossodon",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Typhoid Rats",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Tyrox, Saurid Tyrant",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Ukud Cobra",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Undead Minotaur",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Underdark Basilisk",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Updraft",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Updraft Elemental",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vampire Champion",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vampire Nighthawk",
+    "manaCost": "{1}{B}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vampire Noble",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vampire Revenant",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vampire of the Dire Moon",
+    "manaCost": "{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vastwood Gorger",
+    "manaCost": "{5}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Venerable Lammasu",
+    "manaCost": "{6}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Venser's Sliver",
+    "manaCost": "{5}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Veteran Cavalier",
+    "manaCost": "{W}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Viashino Warrior",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vigilant Baloth",
+    "manaCost": "{3}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vizzerdrix",
+    "manaCost": "{6}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vodalian Soldiers",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Volcanic Dragon",
+    "manaCost": "{4}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Volunteer Militia",
+    "manaCost": "{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vorstclaw",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vulpine Goliath",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vulshok Berserker",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Vulshok Morningstar",
+    "manaCost": "{2}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Walking Corpse",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Air",
+    "manaCost": "{1}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Earth",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Granite",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Heat",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Ice",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Mist",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Stone",
+    "manaCost": "{1}{R}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Swords",
+    "manaCost": "{3}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Torches",
+    "manaCost": "{1}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Vines",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wall of Wood",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wanderer's Twig",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wandering Ones",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wandering Tombshell",
+    "manaCost": "{3}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Warpath Ghoul",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Warriors of Wakanda",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Warship Scout",
+    "manaCost": "{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wary Okapi",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wastes",
+    "manaCost": "",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Watchwolf",
+    "manaCost": "{G}{W}",
+    "colors": [
+      "G",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Water Elemental",
+    "manaCost": "{3}{U}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wayfarer's Bauble",
+    "manaCost": "{1}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wei Infantry",
+    "manaCost": "{1}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wetland Sambar",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Whiptail Wurm",
+    "manaCost": "{6}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wicker Witch",
+    "manaCost": "{3}",
+    "colors": [],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wild Ceratok",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wild Colos",
+    "manaCost": "{2}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wild Elephant",
+    "manaCost": "{3}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wild Griffin",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wild Jhovall",
+    "manaCost": "{3}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wildwood Patrol",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Willow Elf",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Willow Faerie",
+    "manaCost": "{1}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wind Drake",
+    "manaCost": "{2}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wishcoin Crab",
+    "manaCost": "{3}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Witch's Familiar",
+    "manaCost": "{2}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wood Elves",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Woodland Druid",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Woodland Patrol",
+    "manaCost": "{2}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Woolly Thoctar",
+    "manaCost": "{R}{G}{W}",
+    "colors": [
+      "G",
+      "R",
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Worldly Tutor",
+    "manaCost": "{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wrecking Crew",
+    "manaCost": "{4}{R}",
+    "colors": [
+      "R"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Wu Infantry",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Yargle and Multani",
+    "manaCost": "{3}{B}{B}{G}",
+    "colors": [
+      "B",
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Yargle, Glutton of Urborg",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Yargle, Goliath of Otaria",
+    "manaCost": "{4}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Yavimaya Wurm",
+    "manaCost": "{4}{G}{G}",
+    "colors": [
+      "G"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Yotian Medic",
+    "manaCost": "{2}{W}",
+    "colors": [
+      "W"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Zephyr Falcon",
+    "manaCost": "{1}{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Zephyr Sprite",
+    "manaCost": "{U}",
+    "colors": [
+      "U"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  },
+  {
+    "name": "Zombie Goliath",
+    "manaCost": "{4}{B}",
+    "colors": [
+      "B"
+    ],
+    "basicLandTypes": [],
+    "commanderLegal": true
+  }
+]

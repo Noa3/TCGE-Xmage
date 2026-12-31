@@ -1,0 +1,13 @@
+# Casual Constructed: cast noncreature spells with prowess creatures in play.
+NAME: Prowess Preview
+FORMAT: constructed
+4 Bloodfire Expert
+4 Sanguinary Mage
+4 Nimble-Blade Khenra
+4 Lightning Visionary
+4 Monastery Swiftspear
+4 Shock
+4 Lightning Bolt
+4 Blazing Volley
+4 Trumpet Blast
+24 Mountain

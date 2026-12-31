@@ -1,0 +1,626 @@
+[
+  {
+    "id": "ajani-adversary-of-tyrants",
+    "name": "Ajani, Adversary of Tyrants Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tm19/15/ajani-adversary-of-tyrants-emblem"
+  },
+  {
+    "id": "ajani-resolute",
+    "name": "Ajani Resolute Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tfra/16/ajani-resolute-emblem"
+  },
+  {
+    "id": "ajani-sleeper-agent",
+    "name": "Ajani, Sleeper Agent Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tdmu/25/ajani-sleeper-agent-emblem"
+  },
+  {
+    "id": "ajani-steadfast",
+    "name": "Ajani Steadfast Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tcmm/77/ajani-steadfast-emblem"
+  },
+  {
+    "id": "arlinn-embraced-by-the-moon",
+    "name": "Arlinn, Embraced by the Moon Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tinr/23/arlinn-embraced-by-the-moon-emblem"
+  },
+  {
+    "id": "baldurs-gate-wilderness",
+    "name": "Baldur's Gate Wilderness Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/tclb/0/baldurs-gate-wilderness"
+  },
+  {
+    "id": "basri-ket",
+    "name": "Basri Ket Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tm21/16/basri-ket-emblem"
+  },
+  {
+    "id": "chandra-awakened-inferno",
+    "name": "Chandra, Awakened Inferno Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tcmm/78/chandra-awakened-inferno-emblem"
+  },
+  {
+    "id": "chandra-chill-of-compliance",
+    "name": "Chandra, Chill of Compliance Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tfra/17/chandra-chill-of-compliance-emblem"
+  },
+  {
+    "id": "chandra-dressed-to-kill",
+    "name": "Chandra, Dressed to Kill Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tinr/24/chandra-dressed-to-kill-emblem"
+  },
+  {
+    "id": "chandra-pride-of-avishkar",
+    "name": "Chandra, Pride of Avishkar Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/punk/2027-04/chandra-pride-of-avishkar"
+  },
+  {
+    "id": "chandra-roaring-flame",
+    "name": "Chandra, Roaring Flame Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tori/14/chandra-roaring-flame-emblem"
+  },
+  {
+    "id": "chandra-spark-hunter",
+    "name": "Chandra, Spark Hunter Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/tdft/13/chandra-spark-hunter-emblem"
+  },
+  {
+    "id": "chandra-torch-of-defiance",
+    "name": "Chandra, Torch of Defiance Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tfra/18/chandra-torch-of-defiance-emblem"
+  },
+  {
+    "id": "dack-fayden",
+    "name": "Dack Fayden Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tmed/R2/dack-fayden-emblem"
+  },
+  {
+    "id": "daretti-scrap-savant",
+    "name": "Daretti, Scrap Savant Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/tcmm/51/daretti-scrap-savant-emblem"
+  },
+  {
+    "id": "domri-chaos-bringer",
+    "name": "Domri, Chaos Bringer Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/trna/13/domri-chaos-bringer-emblem"
+  },
+  {
+    "id": "domri-rade",
+    "name": "Domri Rade Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/trvr/20/domri-rade-emblem"
+  },
+  {
+    "id": "dovin-baan",
+    "name": "Dovin Baan Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tkld/12/dovin-baan-emblem"
+  },
+  {
+    "id": "ellywick-tumblestrum",
+    "name": "Ellywick Tumblestrum Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tafr/16/ellywick-tumblestrum-emblem"
+  },
+  {
+    "id": "elspeth-knight-errant",
+    "name": "Elspeth, Knight-Errant Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tmed/G4/elspeth-knight-errant-emblem"
+  },
+  {
+    "id": "elspeth-suns-champion",
+    "name": "Elspeth, Sun's Champion Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tcmm/80/elspeth-suns-champion-emblem"
+  },
+  {
+    "id": "ersta-friend-to-all",
+    "name": "Ersta, Friend to All Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/ph21/4/ersta-friend-to-all"
+  },
+  {
+    "id": "essence-of-ajani",
+    "name": "Essence of Ajani",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/mb2/513/essence-of-ajani"
+  },
+  {
+    "id": "garruk-apex-predator",
+    "name": "Garruk, Apex Predator Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tm3c/27/garruk-apex-predator-emblem"
+  },
+  {
+    "id": "garruk-caller-of-beasts",
+    "name": "Garruk, Caller of Beasts Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tm14/13/garruk-caller-of-beasts-emblem"
+  },
+  {
+    "id": "garruk-cursed-huntsman",
+    "name": "Garruk, Cursed Huntsman Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/teld/19/garruk-cursed-huntsman-emblem"
+  },
+  {
+    "id": "garruk-unleashed",
+    "name": "Garruk, Unleashed Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tm21/17/garruk-unleashed-emblem"
+  },
+  {
+    "id": "gideon-ally-of-zendikar",
+    "name": "Gideon, Ally of Zendikar Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tbfz/12/gideon-ally-of-zendikar-emblem"
+  },
+  {
+    "id": "gideon-of-the-trials",
+    "name": "Gideon of the Trials Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/takh/25/gideon-of-the-trials-emblem"
+  },
+  {
+    "id": "huatli-radiant-champion",
+    "name": "Huatli, Radiant Champion Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/trix/5/huatli-radiant-champion-emblem"
+  },
+  {
+    "id": "inzerva-master-of-insights",
+    "name": "Inzerva, Master of Insights Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/ph17/2/inzerva-master-of-insights"
+  },
+  {
+    "id": "jace-telepath-unbound",
+    "name": "Jace, Telepath Unbound Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tori/12/jace-telepath-unbound-emblem"
+  },
+  {
+    "id": "jace-unraveler-of-secrets",
+    "name": "Jace, Unraveler of Secrets Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tinr/25/jace-unraveler-of-secrets-emblem"
+  },
+  {
+    "id": "jaya-ballard",
+    "name": "Jaya Ballard Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tmed/R4/jaya-ballard-emblem"
+  },
+  {
+    "id": "jaya-fiery-negotiator",
+    "name": "Jaya, Fiery Negotiator Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tdmu/26/jaya-fiery-negotiator-emblem"
+  },
+  {
+    "id": "kaito-bane-of-nightmares",
+    "name": "Kaito, Bane of Nightmares Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tdsk/17/kaito-bane-of-nightmares-emblem"
+  },
+  {
+    "id": "kaito-cunning-infiltrator",
+    "name": "Kaito, Cunning Infiltrator Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tfdn/24/kaito-cunning-infiltrator-emblem"
+  },
+  {
+    "id": "kaito-shizuki",
+    "name": "Kaito Shizuki Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tneo/18/kaito-shizuki-emblem"
+  },
+  {
+    "id": "karn-living-legacy",
+    "name": "Karn, Living Legacy Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/dmu/1/karn-living-legacy"
+  },
+  {
+    "id": "kaya-ghost-haunter-haunting-control",
+    "name": "Kaya, Ghost Haunter — Haunting Control Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/cmb2/94/kaya-ghost-haunter"
+  },
+  {
+    "id": "kaya-ghost-haunter-haunting-damage",
+    "name": "Kaya, Ghost Haunter — Haunting Damage Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/cmb2/94/kaya-ghost-haunter"
+  },
+  {
+    "id": "kaya-the-inexorable",
+    "name": "Kaya the Inexorable Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tkhm/20/kaya-the-inexorable-emblem"
+  },
+  {
+    "id": "kiora-master-of-the-depths",
+    "name": "Kiora, Master of the Depths Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tbfz/14/kiora-master-of-the-depths-emblem"
+  },
+  {
+    "id": "kiora-the-crashing-wave",
+    "name": "Kiora, the Crashing Wave Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tbng/11/kiora-the-crashing-wave-emblem"
+  },
+  {
+    "id": "koth-fire-of-resistance",
+    "name": "Koth, Fire of Resistance Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tone/13/koth-fire-of-resistance-emblem"
+  },
+  {
+    "id": "koth-of-the-hammer",
+    "name": "Koth of the Hammer Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tddi/2/koth-of-the-hammer-emblem"
+  },
+  {
+    "id": "liliana-defiant-necromancer",
+    "name": "Liliana, Defiant Necromancer Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tori/13/liliana-defiant-necromancer-emblem"
+  },
+  {
+    "id": "liliana-of-the-dark-realms",
+    "name": "Liliana of the Dark Realms Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tm14/12/liliana-of-the-dark-realms-emblem"
+  },
+  {
+    "id": "liliana-the-last-hope",
+    "name": "Liliana, the Last Hope Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/t2x2/23/liliana-the-last-hope-emblem"
+  },
+  {
+    "id": "liliana-waker-of-the-dead",
+    "name": "Liliana, Waker of the Dead Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tm21/18/liliana-waker-of-the-dead-emblem"
+  },
+  {
+    "id": "lolth-spider-queen",
+    "name": "Lolth, Spider Queen Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tafr/17/lolth-spider-queen-emblem"
+  },
+  {
+    "id": "lukka-wayward-bonder",
+    "name": "Lukka, Wayward Bonder Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tstx/8/lukka-wayward-bonder-emblem"
+  },
+  {
+    "id": "mordenkainen",
+    "name": "Mordenkainen Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tafr/18/mordenkainen-emblem"
+  },
+  {
+    "id": "mu-yanling-sky-dancer",
+    "name": "Mu Yanling, Sky Dancer Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tm20/12/mu-yanling-sky-dancer-emblem"
+  },
+  {
+    "id": "narset-of-the-ancient-way",
+    "name": "Narset of the Ancient Way Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tcmm/81/narset-of-the-ancient-way-emblem"
+  },
+  {
+    "id": "narset-transcendent",
+    "name": "Narset Transcendent Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tdtk/8/narset-transcendent-emblem"
+  },
+  {
+    "id": "nissa-vital-force",
+    "name": "Nissa, Vital Force Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tkld/11/nissa-vital-force-emblem"
+  },
+  {
+    "id": "nissa-who-shakes-the-world",
+    "name": "Nissa, Who Shakes the World Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/twar/19/nissa-who-shakes-the-world-emblem"
+  },
+  {
+    "id": "ob-nixilis-of-the-black-oath",
+    "name": "Ob Nixilis of the Black Oath Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tcmm/52/ob-nixilis-of-the-black-oath-emblem"
+  },
+  {
+    "id": "ob-nixilis-reignited",
+    "name": "Ob Nixilis Reignited Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tc19/29/ob-nixilis-reignited-emblem"
+  },
+  {
+    "id": "oko-lord-of-the-fae",
+    "name": "Oko, Lord of the Fae Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/yfra/1/oko-lord-of-the-fae"
+  },
+  {
+    "id": "oko-shadowmoor-scion",
+    "name": "Oko, Shadowmoor Scion Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tecl/12/oko-shadowmoor-scion-emblem"
+  },
+  {
+    "id": "professor-dellian-fel",
+    "name": "Professor Dellian Fel Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tsos/13/professor-dellian-fel-emblem"
+  },
+  {
+    "id": "puresteel-angel",
+    "name": "Puresteel Angel Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/cmb2/109/puresteel-angel"
+  },
+  {
+    "id": "ral-crackling-wit",
+    "name": "Ral, Crackling Wit Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tblb/30/ral-crackling-wit-emblem"
+  },
+  {
+    "id": "ral-izzet-viceroy",
+    "name": "Ral, Izzet Viceroy Emblem",
+    "motif": "brazier",
+    "url": "https://scryfall.com/card/tgrn/7/ral-izzet-viceroy-emblem"
+  },
+  {
+    "id": "rowan-kenrith",
+    "name": "Rowan Kenrith Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tclb/49/rowan-kenrith-emblem"
+  },
+  {
+    "id": "rowan-scholar-of-sparks",
+    "name": "Rowan, Scholar of Sparks Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tstx/9/rowan-scholar-of-sparks-emblem"
+  },
+  {
+    "id": "saheeli-filigree-master",
+    "name": "Saheeli, Filigree Master Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/tbro/12/saheeli-filigree-master-emblem"
+  },
+  {
+    "id": "sarkhan-the-dragonspeaker",
+    "name": "Sarkhan, the Dragonspeaker Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tktk/12/sarkhan-the-dragonspeaker-emblem"
+  },
+  {
+    "id": "seek-bolass-counsel-sideboard",
+    "name": "Seek Bolas's Counsel — Sideboard Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/cmb2/98/seek-bolass-counsel"
+  },
+  {
+    "id": "seek-bolass-counsel-upkeep",
+    "name": "Seek Bolas's Counsel — Upkeep Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/cmb2/98/seek-bolass-counsel"
+  },
+  {
+    "id": "sephiroth-one-winged-angel",
+    "name": "Sephiroth, One-Winged Angel Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tfin/24/sephiroth-one-winged-angel-emblem"
+  },
+  {
+    "id": "serra-the-benevolent",
+    "name": "Serra the Benevolent Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tmh1/20/serra-the-benevolent-emblem"
+  },
+  {
+    "id": "sorin-lord-of-innistrad",
+    "name": "Sorin, Lord of Innistrad Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tdka/3/sorin-lord-of-innistrad-emblem"
+  },
+  {
+    "id": "sorin-solemn-visitor",
+    "name": "Sorin, Solemn Visitor Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tktk/13/sorin-solemn-visitor-emblem"
+  },
+  {
+    "id": "tamiyo-field-researcher",
+    "name": "Tamiyo, Field Researcher Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tinr/26/tamiyo-field-researcher-emblem"
+  },
+  {
+    "id": "tamiyo-seasoned-scholar",
+    "name": "Tamiyo, Seasoned Scholar Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tmh3/35/tamiyo-seasoned-scholar-emblem"
+  },
+  {
+    "id": "tamiyo-the-moon-sage",
+    "name": "Tamiyo, the Moon Sage Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tmed/R5/tamiyo-the-moon-sage-emblem"
+  },
+  {
+    "id": "teferi-akosa-of-zhalfir",
+    "name": "Teferi Akosa of Zhalfir Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tmom/22/teferi-akosa-of-zhalfir-emblem"
+  },
+  {
+    "id": "teferi-hero-of-dominaria",
+    "name": "Teferi, Hero of Dominaria Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tmed/G7/teferi-hero-of-dominaria-emblem"
+  },
+  {
+    "id": "teferi-temporal-archmage",
+    "name": "Teferi, Temporal Archmage Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tcmm/53/teferi-temporal-archmage-emblem"
+  },
+  {
+    "id": "teferi-who-slows-the-sunset",
+    "name": "Teferi, Who Slows the Sunset Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tmid/17/teferi-who-slows-the-sunset-emblem"
+  },
+  {
+    "id": "teferis-talent",
+    "name": "Teferi's Talent Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tmoc/44/teferis-talent-emblem"
+  },
+  {
+    "id": "teyo-aegis-adept",
+    "name": "Teyo, Aegis Adept Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/j21/6/teyo-aegis-adept"
+  },
+  {
+    "id": "tezzeret-artifice-master",
+    "name": "Tezzeret, Artifice Master Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/tm19/16/tezzeret-artifice-master-emblem"
+  },
+  {
+    "id": "tezzeret-betrayer-of-flesh",
+    "name": "Tezzeret, Betrayer of Flesh Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/tneo/19/tezzeret-betrayer-of-flesh-emblem"
+  },
+  {
+    "id": "tezzeret-cruel-captain",
+    "name": "Tezzeret, Cruel Captain Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/teoe/11/tezzeret-cruel-captain-emblem"
+  },
+  {
+    "id": "tezzeret-the-schemer",
+    "name": "Tezzeret the Schemer Emblem",
+    "motif": "forge",
+    "url": "https://scryfall.com/card/taer/4/tezzeret-the-schemer-emblem"
+  },
+  {
+    "id": "the-capitoline-triad",
+    "name": "The Capitoline Triad Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tacr/7/the-capitoline-triad-emblem"
+  },
+  {
+    "id": "the-ring",
+    "name": "The Ring",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tltr/H13/the-ring-the-ring-tempts-you"
+  },
+  {
+    "id": "tibalt-cosmic-impostor",
+    "name": "Tibalt, Cosmic Impostor Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tkhm/21/tibalt-cosmic-impostor-emblem"
+  },
+  {
+    "id": "tyvar-kell",
+    "name": "Tyvar Kell Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tkhm/22/tyvar-kell-emblem"
+  },
+  {
+    "id": "venser-the-sojourner",
+    "name": "Venser, the Sojourner Emblem",
+    "motif": "seal",
+    "url": "https://scryfall.com/card/tddi/1/venser-the-sojourner-emblem"
+  },
+  {
+    "id": "vivien-reid",
+    "name": "Vivien Reid Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/tfdn/25/vivien-reid-emblem"
+  },
+  {
+    "id": "vraska-golgari-queen",
+    "name": "Vraska, Golgari Queen Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tgrn/8/vraska-golgari-queen-emblem"
+  },
+  {
+    "id": "will-kenrith",
+    "name": "Will Kenrith Emblem",
+    "motif": "spire",
+    "url": "https://scryfall.com/card/tclb/50/will-kenrith-emblem"
+  },
+  {
+    "id": "wrenn-and-one",
+    "name": "Wrenn and One Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/mb2/588/wrenn-and-one"
+  },
+  {
+    "id": "wrenn-and-realmbreaker",
+    "name": "Wrenn and Realmbreaker Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/tmom/23/wrenn-and-realmbreaker-emblem"
+  },
+  {
+    "id": "wrenn-and-seven",
+    "name": "Wrenn and Seven Emblem",
+    "motif": "archive",
+    "url": "https://scryfall.com/card/tinr/27/wrenn-and-seven-emblem"
+  },
+  {
+    "id": "wrenn-and-six",
+    "name": "Wrenn and Six Emblem",
+    "motif": "grove",
+    "url": "https://scryfall.com/card/t2x2/24/wrenn-and-six-emblem"
+  },
+  {
+    "id": "you-compleat-me",
+    "name": "You Compleat Me Emblem",
+    "motif": "crypt",
+    "url": "https://scryfall.com/card/mb2/556/you-compleat-me"
+  },
+  {
+    "id": "zariel-archduke-of-avernus",
+    "name": "Zariel, Archduke of Avernus Emblem",
+    "motif": "bastion",
+    "url": "https://scryfall.com/card/tafr/19/zariel-archduke-of-avernus-emblem"
+  }
+]

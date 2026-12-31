@@ -1,0 +1,452 @@
+[
+  {
+    "symbol": "{X}",
+    "file": "X.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/X.svg",
+    "sha256": "ec865fdbea2f97cc962a5e98403945d95e5e1bcb1a9311807267bf8f5a489046"
+  },
+  {
+    "symbol": "{Y}",
+    "file": "Y.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/Y.svg",
+    "sha256": "8d052f857903763933ea6f4873a8a949529158bea4059a32f49ef0d1d628276e"
+  },
+  {
+    "symbol": "{Z}",
+    "file": "Z.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/Z.svg",
+    "sha256": "5fd26fd24469d1cac5e672b9bf128e945b6c2070cdb72f00cfa394f8dba10a1f"
+  },
+  {
+    "symbol": "{0}",
+    "file": "0.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/0.svg",
+    "sha256": "85ed1523e51d0925381d10f69385a0acbe394a38be8c5a69a0fdf824294de125"
+  },
+  {
+    "symbol": "{\u00bd}",
+    "file": "HALF.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/HALF.svg",
+    "sha256": "e46095bf87bf96a8ec534ee64872eb502b75c21adb8350a259758377889661e1"
+  },
+  {
+    "symbol": "{1}",
+    "file": "1.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/1.svg",
+    "sha256": "ad98e50c7c304d20c198a226a107e3b4121c36cd023c16b4791774e8564a8ad9"
+  },
+  {
+    "symbol": "{2}",
+    "file": "2.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/2.svg",
+    "sha256": "5f14c1b2a9e892968d3c3af9d7c674ff9b84b6734478450de590d253b43b59ff"
+  },
+  {
+    "symbol": "{3}",
+    "file": "3.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/3.svg",
+    "sha256": "cc90e556b8f7315269cbf9dfdf4d5e9d37bdf37514a7327ed019d200452f9d00"
+  },
+  {
+    "symbol": "{4}",
+    "file": "4.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/4.svg",
+    "sha256": "692e53350fd0bbd384e4f75fa3f6a187e5aa4726917456e6c75e268caec215c8"
+  },
+  {
+    "symbol": "{5}",
+    "file": "5.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/5.svg",
+    "sha256": "75c110d85b13b9e0dd2cf725095a94f37700af2ead9221d66f37c14da96d3b36"
+  },
+  {
+    "symbol": "{6}",
+    "file": "6.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/6.svg",
+    "sha256": "ac719978f0c5b839bad30669d04a37aaa5a9293a59f97b1ab273cc23e34591b8"
+  },
+  {
+    "symbol": "{7}",
+    "file": "7.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/7.svg",
+    "sha256": "1cd751f5bd96c0c3c6a246c287e240274cf701ca817ae50363a08ec11525ef3e"
+  },
+  {
+    "symbol": "{8}",
+    "file": "8.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/8.svg",
+    "sha256": "830191e12a58d12fe4d4dedd6eb6435c00689200046b020e2c14e63123655f16"
+  },
+  {
+    "symbol": "{9}",
+    "file": "9.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/9.svg",
+    "sha256": "51ac044b731412f533320906f0074403182fb124abf893d1fb0aecfd482db9af"
+  },
+  {
+    "symbol": "{10}",
+    "file": "10.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/10.svg",
+    "sha256": "28244054fffe876ffb429e26e762426d9a22493b4cf8cd3995f4732deb58b5a9"
+  },
+  {
+    "symbol": "{11}",
+    "file": "11.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/11.svg",
+    "sha256": "a79d2a4301547368cf530b2ec9f5da5d4e0ea8976a4f3a775a867f17e6237488"
+  },
+  {
+    "symbol": "{12}",
+    "file": "12.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/12.svg",
+    "sha256": "e22339f51cce43494aefa30e5f47c59e5f58b86db025983892351e9c6ba44cd4"
+  },
+  {
+    "symbol": "{13}",
+    "file": "13.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/13.svg",
+    "sha256": "10e1df87210aac17955ca52e18fd4387e913b1ce9d748e81b107b5a95ce05a9b"
+  },
+  {
+    "symbol": "{14}",
+    "file": "14.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/14.svg",
+    "sha256": "7dde30cdbfe093c80cec257747d3abceeac1eb73d29216619b47071dc8f8a76e"
+  },
+  {
+    "symbol": "{15}",
+    "file": "15.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/15.svg",
+    "sha256": "98f8dad5cffc56c8ca70f7e1fa04637b3273a58f3c88a0e75bd65c4cf5e528c9"
+  },
+  {
+    "symbol": "{16}",
+    "file": "16.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/16.svg",
+    "sha256": "1856cb20708e8523d14860a4bf09c082faaf7ef83123cf6c84076800e1f3071a"
+  },
+  {
+    "symbol": "{17}",
+    "file": "17.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/17.svg",
+    "sha256": "1f52eb5126469319237a8f3554064a42b2ed933c79fde0c5b5d4db30a6356ea3"
+  },
+  {
+    "symbol": "{18}",
+    "file": "18.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/18.svg",
+    "sha256": "290c6c2fdaf1786add8cca4461c08aef800ffaf492aeb8e7178bf3a57b4bba89"
+  },
+  {
+    "symbol": "{19}",
+    "file": "19.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/19.svg",
+    "sha256": "a577e9bdb738a396f5bc306151b37613af7dcc218360b84f23e7c931bc7a22cf"
+  },
+  {
+    "symbol": "{20}",
+    "file": "20.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/20.svg",
+    "sha256": "96c0001ced2061a1dce9976033becc450b174cfeb9351447cf26a8715f6a07ea"
+  },
+  {
+    "symbol": "{100}",
+    "file": "100.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/100.svg",
+    "sha256": "1669dae37d8bdc82edfccffe78f799bbc5437d8cf4fa8ad8ceb6256cb4c5f317"
+  },
+  {
+    "symbol": "{1000000}",
+    "file": "1000000.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/1000000.svg",
+    "sha256": "a2c6aa5713c3e35440a12c8e38ba5833e618994d98c1225549cb32bee006a84f"
+  },
+  {
+    "symbol": "{\u221e}",
+    "file": "INFINITY.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/INFINITY.svg",
+    "sha256": "663623bb4af483363ff5d68f5ad8178c751a37fdc85faec60caeda8f8b9fee88"
+  },
+  {
+    "symbol": "{W/U}",
+    "file": "WU.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/WU.svg",
+    "sha256": "34ad9acf9f943379579decbc9ca9432dd3e5523f487b73b198c4ba1262adc678"
+  },
+  {
+    "symbol": "{W/B}",
+    "file": "WB.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/WB.svg",
+    "sha256": "14231f0b8f697b709862bf892418ac2dce6bc54976d09028564520203bca2eb1"
+  },
+  {
+    "symbol": "{B/R}",
+    "file": "BR.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/BR.svg",
+    "sha256": "641c5e9e3add0c0eca6a69015a8ebbe3ad3e38d80dcfc4d2a87979889136f659"
+  },
+  {
+    "symbol": "{B/G}",
+    "file": "BG.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/BG.svg",
+    "sha256": "8b5a08a0847128f23a9d38f18a67387b090502ead800fb596778c88874200e40"
+  },
+  {
+    "symbol": "{U/B}",
+    "file": "UB.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/UB.svg",
+    "sha256": "9c89d4e54aeb12cf9537f519f652f4dfd0f044d4c967b14cd72dd1f2a2e6c6e6"
+  },
+  {
+    "symbol": "{U/R}",
+    "file": "UR.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/UR.svg",
+    "sha256": "a9b8fb5c9c0315fe21e7e8fa19a7b347b86c820021b2521f37fc981e0441b31f"
+  },
+  {
+    "symbol": "{R/G}",
+    "file": "RG.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/RG.svg",
+    "sha256": "54ad220fc8c5742ea631b974d8cc0b7e11dc20f61c247599155636f280c44502"
+  },
+  {
+    "symbol": "{R/W}",
+    "file": "RW.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/RW.svg",
+    "sha256": "524003dee0132d8cc4c3bea21c8494920eb929a76ffc5426fa705efaec888585"
+  },
+  {
+    "symbol": "{G/W}",
+    "file": "GW.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/GW.svg",
+    "sha256": "42042e68fdd2b436a20b32b2e3baede44e3ff9047ad7f0c0bf3773672c795f9e"
+  },
+  {
+    "symbol": "{G/U}",
+    "file": "GU.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/GU.svg",
+    "sha256": "d0b7e4722f8c951c95dd730286cce20eb6d0f38635e12e40eb442889eb3f27fe"
+  },
+  {
+    "symbol": "{B/G/P}",
+    "file": "BGP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/BGP.svg",
+    "sha256": "df6b972ee2259f8f95a7d1f3011b05b30976a4ec6e41cbae64eb9a249502d89f"
+  },
+  {
+    "symbol": "{B/R/P}",
+    "file": "BRP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/BRP.svg",
+    "sha256": "fcba00061ee8d89ccb8201e6fc7bab929fbe727e5eeb0b70f0c69b71c25d2299"
+  },
+  {
+    "symbol": "{G/U/P}",
+    "file": "GUP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/GUP.svg",
+    "sha256": "caf7905c3173f8a0b3bdb468dff2f2a8bd68d7a526b5d71c69c77fd6a0360366"
+  },
+  {
+    "symbol": "{G/W/P}",
+    "file": "GWP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/GWP.svg",
+    "sha256": "1fed1285e625b0a69f57a9f0e3606bb748a32b7dd4b1dcbaeea7d180f408d906"
+  },
+  {
+    "symbol": "{R/G/P}",
+    "file": "RGP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/RGP.svg",
+    "sha256": "77a39d4eb129af261041d5fe2a16b8e95c4577a06c0b59638304704e1ed72518"
+  },
+  {
+    "symbol": "{R/W/P}",
+    "file": "RWP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/RWP.svg",
+    "sha256": "ef1f6c80144faa84b828503df47ef50efef5feaecfc2399fe6d49012f3b62df4"
+  },
+  {
+    "symbol": "{U/B/P}",
+    "file": "UBP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/UBP.svg",
+    "sha256": "ca8b5536caf480e19e2351cb19cd6c50b9a9157a8d19aad8474d3cd168e59e0b"
+  },
+  {
+    "symbol": "{U/R/P}",
+    "file": "URP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/URP.svg",
+    "sha256": "ee1254774318d92b77c13282a5e2cebb6097621505915c633ada72bea7456f6c"
+  },
+  {
+    "symbol": "{W/B/P}",
+    "file": "WBP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/WBP.svg",
+    "sha256": "1bab00ff3b15f9d1c387b5781c424eeb4c758802743b867f0781df7ded37132d"
+  },
+  {
+    "symbol": "{W/U/P}",
+    "file": "WUP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/WUP.svg",
+    "sha256": "6209c0f774f75c4c458d0d912280d6208ad88329270823f39070c40fb3c16e16"
+  },
+  {
+    "symbol": "{C/W}",
+    "file": "CW.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/CW.svg",
+    "sha256": "04920be1e544c81554bac962d6ff7c4d88f64a07613bf1bf5528c1cf784adce8"
+  },
+  {
+    "symbol": "{C/U}",
+    "file": "CU.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/CU.svg",
+    "sha256": "e672f499ea99f3ed51e15443b63f5f54658221c1bb55905e79046b26cd8aef85"
+  },
+  {
+    "symbol": "{C/B}",
+    "file": "CB.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/CB.svg",
+    "sha256": "e9e9205e3778d6e3f0c667bdb028e8a762e7714329731101f2bf21d7e0516dd3"
+  },
+  {
+    "symbol": "{C/R}",
+    "file": "CR.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/CR.svg",
+    "sha256": "5163339a31e3b00ad5a58d41b16897ed83593ce51cf118b5fa3e2f293e9ee2e2"
+  },
+  {
+    "symbol": "{C/G}",
+    "file": "CG.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/CG.svg",
+    "sha256": "d15977191a803127cdae46867d20b64e48a4cc27458b128d2cbf88726a38766a"
+  },
+  {
+    "symbol": "{2/W}",
+    "file": "2W.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/2W.svg",
+    "sha256": "ba8832e4bd4f3938b92e178f5e886a4769d75ca1675152d7f756b84a215a9bb3"
+  },
+  {
+    "symbol": "{2/U}",
+    "file": "2U.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/2U.svg",
+    "sha256": "fea6707c66625b340c25c61cce6bc62f580a9633eb077d6c614f3048d133f175"
+  },
+  {
+    "symbol": "{2/B}",
+    "file": "2B.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/2B.svg",
+    "sha256": "e5ec7a31316911425d139b6ba634bf6c7c541cd74314b496a471dd1a269094f9"
+  },
+  {
+    "symbol": "{2/R}",
+    "file": "2R.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/2R.svg",
+    "sha256": "96948de07e08ca8b2cdba0cff87c76a6e353f861f549cf395981debd34cf3136"
+  },
+  {
+    "symbol": "{2/G}",
+    "file": "2G.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/2G.svg",
+    "sha256": "0caa066b893c128db959d997d66156ba12ce9616999382bbe8e96d0eab3de7df"
+  },
+  {
+    "symbol": "{H}",
+    "file": "H.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/H.svg",
+    "sha256": "e05e9821d62cca9730ab71cdf1854d8600802ed3ca019c1d066052c274545005"
+  },
+  {
+    "symbol": "{W/P}",
+    "file": "WP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/WP.svg",
+    "sha256": "c3146530bc6bdaca250cbe81f4d8031c27f97b5406345df8d1ebb2e020eaf3b4"
+  },
+  {
+    "symbol": "{U/P}",
+    "file": "UP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/UP.svg",
+    "sha256": "873b2b873bed36eca2ef861bd4dbeff85ad49b820ab7517e159f01248b4afc36"
+  },
+  {
+    "symbol": "{B/P}",
+    "file": "BP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/BP.svg",
+    "sha256": "74e90006e560ff1342ee7f9de6a61de36a9ce5d300128b6edd43e38550c96eb5"
+  },
+  {
+    "symbol": "{R/P}",
+    "file": "RP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/RP.svg",
+    "sha256": "ef3accc5adfba5ba5437ae61bc0e5a3bbd1e2eaf973897a2bc95e09721a580ab"
+  },
+  {
+    "symbol": "{G/P}",
+    "file": "GP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/GP.svg",
+    "sha256": "95a796bdec0680c964d9a6d0e02ec10bfbeae3db1a9e1e7e5d7894238cbd36ab"
+  },
+  {
+    "symbol": "{C/P}",
+    "file": "CP.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/CP.svg",
+    "sha256": "dbb3379322af23e52a2488c83112f8e95bb5c144c113a70f6e48128aa633d2ec"
+  },
+  {
+    "symbol": "{HW}",
+    "file": "HW.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/HW.svg",
+    "sha256": "baef7474498593f1b6554a5c63fbe0a21d61e723864cb4ba75a5e794e5d92362"
+  },
+  {
+    "symbol": "{HR}",
+    "file": "HR.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/HR.svg",
+    "sha256": "b05c05b1f1ccb6ed2800ede739961f7100c33828065faa38cc97ed7d36a37480"
+  },
+  {
+    "symbol": "{W}",
+    "file": "W.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/W.svg",
+    "sha256": "b4cc36093b2df3e8a10379bbc47c43283ea7ba62b568bafef026e2e426b1f933"
+  },
+  {
+    "symbol": "{U}",
+    "file": "U.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/U.svg",
+    "sha256": "ed6ec190796f9dba26149e690d9761d84dcf672e557a07f460557e65f072a552"
+  },
+  {
+    "symbol": "{B}",
+    "file": "B.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/B.svg",
+    "sha256": "5dcca7a7b7ed92cec0f322f3d6329dc077084c9f7509a7b4b69de3702f81d13f"
+  },
+  {
+    "symbol": "{R}",
+    "file": "R.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/R.svg",
+    "sha256": "c3c60f00e8f402d2047a9de1c8d0de9d86e544829e7ee9a95777ad3afad3026d"
+  },
+  {
+    "symbol": "{G}",
+    "file": "G.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/G.svg",
+    "sha256": "5a741e9f498fd99ba57cc408887024c7cb3ad2de021e74dd97bce5b8732af936"
+  },
+  {
+    "symbol": "{C}",
+    "file": "C.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/C.svg",
+    "sha256": "4f7c0344ee491357a61d1aeb24abf5ab5120f81d3cccf9b54077a67491434209"
+  },
+  {
+    "symbol": "{S}",
+    "file": "S.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/S.svg",
+    "sha256": "ecb60034f26bee94b1b7d81d608c57dd279d8dc42f818fbd7735665f6e75480b"
+  },
+  {
+    "symbol": "{L}",
+    "file": "L.svg",
+    "url": "https://svgs.scryfall.io/card-symbols/L.svg",
+    "sha256": "59341e3313112989e9b5b355aa12301374e9a079f510b37bac29b793adc1522c"
+  }
+]

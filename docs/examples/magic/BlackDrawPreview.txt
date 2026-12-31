@@ -1,0 +1,20 @@
+NAME: Black Draw
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual two-player preview, not a Standard or Commander tournament deck.
+# Import locally in the Magic deck editor; upload only when selecting it for a room.
+# Drawing spells lose life: casting them at low life can cause you to lose the game.
+# Read the Bones lets you arrange the top two cards first, then draws two and loses 2 life.
+# Reave Soul and Vanquish the Weak only destroy creatures with power 3 or less.
+24 Swamp
+4 Walking Corpse
+4 Cabal Evangel
+4 Barony Vampire
+4 Dross Crocodile
+4 Scathe Zombies
+4 Night's Whisper
+4 Succumb to Temptation
+2 Read the Bones
+4 Reave Soul
+2 Vanquish the Weak

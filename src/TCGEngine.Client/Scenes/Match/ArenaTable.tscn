@@ -1,0 +1,57 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Presentation/ArenaTable.cs" id="1"]
+[ext_resource type="PackedScene" path="res://Scenes/Match/OpponentHands3D.tscn" id="6"]
+[ext_resource type="Sky" path="res://Assets/Environment/Stone/duel-skylight.tres" id="27_sky"]
+
+[sub_resource type="Environment" id="environment"]
+sky = ExtResource("27_sky")
+background_mode = 1
+background_color = Color(0.028, 0.045, 0.065, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.65, 0.77, 0.86, 1)
+ambient_light_energy = 0.65
+tonemap_mode = 3
+glow_enabled = true
+glow_intensity = 0.24
+glow_bloom = 0.0
+glow_hdr_threshold = 1.3
+ssao_intensity = 1.35
+ssao_radius = 0.45
+ssao_light_affect = 0.3
+
+[node name="ArenaTable" type="Node3D"]
+script = ExtResource("1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("environment")
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(0, 17.5, 10.5)
+rotation_degrees = Vector3(-59.04, 0, 0)
+current = true
+fov = 58.0
+near = 0.1
+far = 70.0
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-65, -25, 0)
+light_color = Color(1, 0.94, 0.81, 1)
+light_energy = 1.3
+light_specular = 1.2
+shadow_enabled = true
+shadow_contact_shadows_allow = true
+shadow_contact_shadows_blur = 1.0
+directional_shadow_mode = 0
+directional_shadow_max_distance = 40.0
+
+[node name="RimLight" type="OmniLight3D" parent="."]
+position = Vector3(-9, 4, -3)
+light_color = Color(0.25, 0.73, 0.81, 1)
+light_energy = 2.0
+light_specular = 1.0
+omni_range = 13.0
+
+[node name="Cards" type="Node3D" parent="."]
+
+[node name="OpponentHands" parent="." instance=ExtResource("6")]

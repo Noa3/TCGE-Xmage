@@ -1,0 +1,46 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/version="1.0.0"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="TCGE Xmage"
+config/icon="res://Assets/XmageEdition/icon-512.png"
+boot_splash/image="res://Assets/XmageEdition/boot-splash.png"
+boot_splash/bg_color=Color(0.0274510, 0.0235294, 0.0392157, 1)
+boot_splash/stretch_mode=4
+boot_splash/use_filter=true
+
+config/name="TCGE Xmage"
+config/description="TCGE Xmage: play Magic on an XMage server."
+run/main_scene="res://Scenes/Main.tscn"
+config/features=PackedStringArray("4.9", "C#", "Forward Plus")
+
+[dotnet]
+
+project/assembly_name="TCGEngine.Client"
+
+[display]
+
+display_server/driver.linuxbsd="wayland"
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[gui]
+
+theme/custom="res://Assets/UI/client-theme.tres"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+textures/vram_compression/import_etc2_astc=true
+textures/streaming/enabled=true
+textures/streaming/memory_budget_enabled=true
+textures/streaming/memory_budget_mb=256
+rendering_device/pipeline_cache/save_chunk_size_mb.mobile=0.25
+lights_and_shadows/contact_shadow/enabled=true
+lights_and_shadows/contact_shadow/shadow_length=1.0
+lights_and_shadows/multi_bounce_occlusion/enabled=true

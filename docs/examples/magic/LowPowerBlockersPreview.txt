@@ -1,0 +1,14 @@
+NAME: Low-Power Blockers Preview
+FORMAT: constructed
+
+4 Outland Boar
+4 Giltgrove Stalker
+4 Steel Leaf Champion
+4 Enraged Ceratok
+4 Arlinn's Wolf
+4 Grizzly Bears
+4 Centaur Courser
+4 Giant Growth
+4 Llanowar Elves
+19 Forest
+5 Mountain

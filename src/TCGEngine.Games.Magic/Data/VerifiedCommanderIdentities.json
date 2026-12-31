@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Barktooth Warbeard",
+    "manaCost": "{4}{B}{R}{R}",
+    "oracleText": "",
+    "colors": [
+      "B",
+      "R"
+    ]
+  },
+  {
+    "name": "Black Widow, Natasha Romanoff",
+    "manaCost": "{1}{R}",
+    "oracleText": "",
+    "colors": [
+      "R"
+    ]
+  },
+  {
+    "name": "Caelorna, Coral Tyrant",
+    "manaCost": "{1}{U}",
+    "oracleText": "",
+    "colors": [
+      "U"
+    ]
+  },
+  {
+    "name": "Happy Hogan, Dauntless Driver",
+    "manaCost": "{R}",
+    "oracleText": "",
+    "colors": [
+      "R"
+    ]
+  },
+  {
+    "name": "Isamaru, Hound of Konda",
+    "manaCost": "{W}",
+    "oracleText": "",
+    "colors": [
+      "W"
+    ]
+  },
+  {
+    "name": "Jasmine Boreal",
+    "manaCost": "{3}{G}{W}",
+    "oracleText": "",
+    "colors": [
+      "G",
+      "W"
+    ]
+  },
+  {
+    "name": "Jedit Ojanen",
+    "manaCost": "{4}{W}{W}{U}",
+    "oracleText": "",
+    "colors": [
+      "U",
+      "W"
+    ]
+  },
+  {
+    "name": "Jerrard of the Closed Fist",
+    "manaCost": "{3}{R}{G}{G}",
+    "oracleText": "",
+    "colors": [
+      "G",
+      "R"
+    ]
+  },
+  {
+    "name": "Kalakscion, Hunger Tyrant",
+    "manaCost": "{1}{B}{B}",
+    "oracleText": "",
+    "colors": [
+      "B"
+    ]
+  },
+  {
+    "name": "Kasimir the Lone Wolf",
+    "manaCost": "{4}{W}{U}",
+    "oracleText": "",
+    "colors": [
+      "U",
+      "W"
+    ]
+  },
+  {
+    "name": "Lady Orca",
+    "manaCost": "{5}{B}{R}",
+    "oracleText": "",
+    "colors": [
+      "B",
+      "R"
+    ]
+  },
+  {
+    "name": "Sir Shandlar of Eberyn",
+    "manaCost": "{4}{G}{W}",
+    "oracleText": "",
+    "colors": [
+      "G",
+      "W"
+    ]
+  },
+  {
+    "name": "Sivitri Scarzam",
+    "manaCost": "{5}{U}{B}",
+    "oracleText": "",
+    "colors": [
+      "B",
+      "U"
+    ]
+  },
+  {
+    "name": "Sundial, Dawn Tyrant",
+    "manaCost": "{1}{W}",
+    "oracleText": "",
+    "colors": [
+      "W"
+    ]
+  },
+  {
+    "name": "Terrian, World Tyrant",
+    "manaCost": "{2}{G}{G}{G}",
+    "oracleText": "",
+    "colors": [
+      "G"
+    ]
+  },
+  {
+    "name": "The Lady of the Mountain",
+    "manaCost": "{4}{R}{G}",
+    "oracleText": "",
+    "colors": [
+      "G",
+      "R"
+    ]
+  },
+  {
+    "name": "Tobias Andrion",
+    "manaCost": "{3}{W}{U}",
+    "oracleText": "",
+    "colors": [
+      "U",
+      "W"
+    ]
+  },
+  {
+    "name": "Torsten Von Ursus",
+    "manaCost": "{3}{G}{G}{W}",
+    "oracleText": "",
+    "colors": [
+      "G",
+      "W"
+    ]
+  },
+  {
+    "name": "Tyrox, Saurid Tyrant",
+    "manaCost": "{1}{R}",
+    "oracleText": "",
+    "colors": [
+      "R"
+    ]
+  },
+  {
+    "name": "Yargle and Multani",
+    "manaCost": "{3}{B}{B}{G}",
+    "oracleText": "",
+    "colors": [
+      "B",
+      "G"
+    ]
+  },
+  {
+    "name": "Yargle, Glutton of Urborg",
+    "manaCost": "{4}{B}",
+    "oracleText": "",
+    "colors": [
+      "B"
+    ]
+  },
+  {
+    "name": "Yargle, Goliath of Otaria",
+    "manaCost": "{4}{U}",
+    "oracleText": "",
+    "colors": [
+      "U"
+    ]
+  }
+]

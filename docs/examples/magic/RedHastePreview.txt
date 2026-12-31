@@ -1,0 +1,16 @@
+NAME: Red Haste
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual Haste creature preview, not a tournament or Commander deck.
+# Import and save locally; upload only when explicitly choosing a room deck.
+24 Mountain
+4 Mountain Bandit
+4 Nest Robber
+4 Goblin Chariot
+4 Brazen Scourge
+4 Hulking Bugbear
+4 Vulshok Berserker
+4 Lightning Elemental
+4 Hostile Minotaur
+4 Dragon Moose

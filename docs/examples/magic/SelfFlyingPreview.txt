@@ -1,0 +1,13 @@
+Name: Self-Flying Preview
+
+Deck
+26 Island
+4 Manta Riders
+4 Whiptongue Frog
+4 Gust-Skimmer
+4 Killer Whale
+4 Dukhara Peafowl
+4 Horned Turtle
+4 Giant Octopus
+4 Cancel
+2 Unsummon

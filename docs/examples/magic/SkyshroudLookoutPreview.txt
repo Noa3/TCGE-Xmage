@@ -1,0 +1,13 @@
+NAME: Skyshroud Lookout Preview
+FORMAT: constructed
+
+4 Skyshroud Lookout
+4 Llanowar Elves
+4 Elvish Mystic
+4 Fyndhorn Elves
+4 Elvish Visionary
+4 Elvish Warrior
+4 Llanowar Tribe
+4 Giant Growth
+4 Titanic Growth
+24 Forest

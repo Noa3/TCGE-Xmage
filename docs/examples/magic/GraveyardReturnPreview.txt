@@ -1,0 +1,17 @@
+NAME: TCGEngine Graveyard Return Preview
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual Constructed preview, not a Standard tournament deck.
+# Trade creatures in combat, then cast the return spells with up to two targets.
+24 Swamp
+4 Walking Corpse
+4 Cabal Evangel
+4 Barony Vampire
+4 Dross Crocodile
+4 Scathe Zombies
+4 Soul Salvage
+3 Dutiful Return
+3 Fight On!
+3 March of the Returned
+3 Morbid Plunder

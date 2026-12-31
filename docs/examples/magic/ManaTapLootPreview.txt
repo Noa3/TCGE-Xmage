@@ -1,0 +1,15 @@
+NAME: Mana and Tap Loot Preview
+FORMAT: constructed
+
+# Casual Constructed demo, not a tournament list.
+# Cast a featured creature, then wait until it can use tap abilities.
+# Pay one mana and tap it, draw a card, then choose one card to discard.
+28 Island
+4 Facet Reader
+4 Dragonborn Looter
+4 Captain of Umbar
+4 Merfolk of the Pearl Trident
+4 Fugitive Wizard
+4 Coral Merfolk
+4 Opt
+4 Serum Visions

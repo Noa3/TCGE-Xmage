@@ -1,0 +1,13 @@
+# Casual Constructed: cast noncreature spells with flying prowess creatures in play.
+NAME: Flying Prowess Preview
+FORMAT: constructed
+4 Lotus Path Djinn
+4 Jeskai Windscout
+4 Niblis of Dusk
+4 Mistral Singer
+4 Wing Commando
+4 Opt
+4 Serum Visions
+4 Consider
+4 Repulse
+24 Island

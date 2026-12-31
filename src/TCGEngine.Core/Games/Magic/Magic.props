@@ -1,0 +1,8 @@
+<Project>
+
+  <!-- Magic's card picture providers. TCGEngine.*.csproj imports this file when TcgeGames lists the game. -->
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)**/*.cs" Exclude="$(MSBuildThisFileDirectory)**/bin/**;$(MSBuildThisFileDirectory)**/obj/**" />
+  </ItemGroup>
+
+</Project>

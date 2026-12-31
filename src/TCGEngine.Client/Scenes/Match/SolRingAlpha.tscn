@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Artifacts/SolRingAlpha/sol-ring-lea-269.glb" id="1_model"]
+
+[sub_resource type="Shader" id="CoronaShader"]
+code = "shader_type spatial;
+render_mode unshaded, blend_add, cull_disabled, shadows_disabled, depth_draw_never;
+void fragment() {
+    vec2 p = (UV - vec2(0.5)) * 2.6;
+    float a = atan(p.y, p.x);
+    float r = length(p) - (0.852 + 0.014 * sin(3.0 * a) + 0.009 * cos(7.0 * a));
+    float rim = exp(-50.0 * r * r);
+    float fade = smoothstep(0.48, 0.65, length(p)) * (1.0 - smoothstep(1.13, 1.29, length(p)));
+    ALBEDO = vec3(1.0, 0.43, 0.065);
+    ALPHA = 0.86 * rim * fade;
+}"
+
+[sub_resource type="ShaderMaterial" id="CoronaMaterial"]
+shader = SubResource("CoronaShader")
+
+[sub_resource type="PlaneMesh" id="CoronaPlane"]
+material = SubResource("CoronaMaterial")
+size = Vector2(2.6, 2.6)
+
+[node name="SolRingAlpha" type="Node3D"]
+
+[node name="Emitter" type="Node3D" parent="."]
+position = Vector3(0, 0.26, 0)
+rotation = Vector3(0.105, 0, 0)
+
+[node name="Model" parent="Emitter" instance=ExtResource("1_model")]
+position = Vector3(0, -0.454, 0.202)
+rotation = Vector3(-0.418879, 0, 0)
+
+[node name="Corona" type="MeshInstance3D" parent="Emitter"]
+cast_shadow = 0
+mesh = SubResource("CoronaPlane")

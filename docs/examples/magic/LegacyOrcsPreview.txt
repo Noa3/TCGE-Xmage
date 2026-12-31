@@ -1,0 +1,8 @@
+NAME: Legacy Orcs Preview
+FORMAT: constructed
+
+4 brassclaw-orcs|fallen-empires
+2 ironclaw-orcs|fourth-edition
+1 ironclaw-orcs|limited-edition-alpha
+1 ironclaw-orcs|limited-edition-beta
+52 Mountain

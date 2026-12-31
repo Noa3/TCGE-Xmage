@@ -1,0 +1,13 @@
+# Casual Constructed preview for the two Oriflamme enchantments.
+NAME: Oriflamme Preview
+FORMAT: constructed
+4 Goblin Oriflamme
+4 Orcish Oriflamme
+4 Raging Goblin
+4 Goblin Piker
+4 Gray Ogre
+4 Hill Giant
+4 Lightning Elemental
+4 Lightning Bolt
+4 Shock
+24 Mountain

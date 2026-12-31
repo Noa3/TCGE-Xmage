@@ -1,0 +1,42 @@
+<Project>
+
+  <!-- The Xmage tests: the Xmage lane, compiled by an edition whose TcgeGames lists the game. -->
+  <ItemGroup>
+    <TcgeTestFile Include="XmageBisocketReplayTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeAnswerTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveAnswerTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeBotSeatTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeFakeServer.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeFakeServer.Return.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeGameTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeHostBotTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveAiTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveHostBotTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveLimitedTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveMatchTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeNextTableTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeProjectionTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeFakeServer.Limited.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLimitedTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageDeckPrintingTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeSideboardTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeReturnTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeLiveReturnTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageBridgeTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageCallChoiceTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageCallReplayTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageClassContractTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageGameFixture.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageGameRoomTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageHostBotPolicyTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageJavaCollectionTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageJavaGameDecodeTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageJavaSourceContractTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageJavaStreamGuardTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageJavaStreamRoundTripTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageJavaStreamTests.cs" TcgeGame="xmage" />
+    <TcgeTestFile Include="XmageLiveTests.cs" TcgeGame="xmage" />
+  </ItemGroup>
+
+</Project>

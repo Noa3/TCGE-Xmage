@@ -1,0 +1,12 @@
+NAME: Blue Tap Loot Preview
+FORMAT: constructed
+
+# A casual deck for trying the four creatures with the {1}{U}, {T} draw/discard ability.
+32 Island
+4 Erratic Visionary
+4 Soothsayer Adept
+4 Teferi's Protege
+4 Strix Lookout
+4 Merfolk of the Pearl Trident
+4 Opt
+4 Serum Visions

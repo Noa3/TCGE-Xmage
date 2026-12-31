@@ -1,0 +1,13 @@
+NAME: Can't Block Preview
+FORMAT: constructed
+
+16 Mountain
+12 Swamp
+4 Iron-Barb Hellion
+4 Nezumi Cutthroat
+4 Yellow Scarves Cavalry
+4 Yellow Scarves General
+4 Goblin Raider
+4 Scathe Zombies
+4 Shock
+4 Lightning Bolt

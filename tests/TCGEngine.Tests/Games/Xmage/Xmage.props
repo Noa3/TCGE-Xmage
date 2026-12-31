@@ -1,0 +1,21 @@
+<Project>
+
+  <!-- The XMage protocol layer and bridge, and the wire captures of a live XMage server their tests read (tests/fixtures/xmage/README.md); captures are read-only input. -->
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../../../src/TCGEngine.XMage/TCGEngine.XMage.csproj" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../../../src/TCGEngine.XMage.Bridge/TCGEngine.XMage.Bridge.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/wire_server_005718_1_p17171.bin" Link="Fixtures/Xmage/wire_server_005718_1_p17171.bin" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/wire_client_005718_1_p17171.bin" Link="Fixtures/Xmage/wire_client_005718_1_p17171.bin" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/lobby-snapshot.txt" Link="Fixtures/Xmage/lobby-snapshot.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/wire_server_005718_3_p17179.bin" Link="Fixtures/Xmage/wire_server_005718_3_p17179.bin" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/wire_client_005718_2_p17179.bin" Link="Fixtures/Xmage/wire_client_005718_2_p17179.bin" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/wire_server_005718_2_p17179.bin" Link="Fixtures/Xmage/wire_server_005718_2_p17179.bin" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/2026-12-11-beta/wire_client_005718_3_p17179.bin" Link="Fixtures/Xmage/wire_client_005718_3_p17179.bin" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/xmage-java-classes.txt" Link="Fixtures/Xmage/xmage-java-classes.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/uids-*.txt" LinkBase="Fixtures/Xmage" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../../fixtures/xmage/java-collections.txt" Link="Fixtures/Xmage/java-collections.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

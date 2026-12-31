@@ -1,0 +1,311 @@
+# Printings whose rules text the imported catalogue mistyped or words in a way no reader takes: name|set|number|set|number.
+# The first printing is read with the text the second printing of the same card has. A card has one rules text whatever
+# is printed on it (CR 108.1), so only the words come from the other printing; cost, types and numbers stay its own.
+# Every line was compared by hand. Left out on purpose: cards whose readable printing carries the outdated wording.
+Abrade|Hour of Devastation|83|The Lost Caverns of Ixalan|131
+Accomplished Automaton|Kaladesh|191|Double Masters|230
+Aethertide Whale|Aetherdrift Commander|69|Aether Revolt|27
+Aim High|Shadows over Innistrad|193|Battlebond|189
+Ajani's Pridemate|Magic 2015|2|Commander 2013|3
+Akroan Hoplite|Conspiracy: Take the Crown|197|Theros|185
+Angel of Invention|Kaladesh|4|Modern Horizons 3 Commander|166
+Arcbound Ravager|Masterpiece Series|31|Darksteel|100
+Architect of the Untamed|Kaladesh|143|Aetherdrift Commander|108
+Atsushi, the Blazing Sky|Secrets of Strixhaven Commander|236|Kamigawa: Neon Dynasty|134
+Atsushi, the Blazing Sky|Tarkir: Dragonstorm Commander|204|Kamigawa: Neon Dynasty|134
+Awakening Zone|Planechase Anthology|56|Double Masters|153
+Awakening Zone|Secrets of Strixhaven Commander|262|Double Masters|153
+Beastmaster Ascension|Avatar: The Last Airbender Eternal|39|Commander 2014|186
+Belligerent Sliver|Magic 2015|129|Jumpstart: Historic Horizons|415
+Berserk|Conspiracy: Take the Crown|175|Limited Edition Alpha|94
+Blade Splicer|Modern Masters 2017|3|Double Masters|9
+Blight Herder|Battle for Zendikar|2|Launch Party|33
+Blight Herder|Prerelease Events|245|Launch Party|33
+Blood Moon|Masterpiece Series Amonkhet|46|Chronicles|46
+Blood Moon|Modern Masters 2017|90|Chronicles|46
+Bloodsoaked Champion|Commander Legends: Battle for Baldur's Gate|740|Khans of Tarkir|66
+Bloodsoaked Champion|New Capenna Commander|243|Khans of Tarkir|66
+Bloom Tender|Lorwyn Eclipsed|166|Eventide|66
+Bloom Tender|Lorwyn Eclipsed|324|Eventide|66
+Bloom Tender|Lorwyn Eclipsed|390|Eventide|66
+Bloom Tender|Lorwyn Eclipsed|400|Eventide|66
+Bribery|Avatar: The Last Airbender Eternal|10|Eighth Edition|64
+Bribery|Commander Masters|77|Eighth Edition|64
+Brutalizer Exarch|Planechase Anthology|61|New Phyrexia|105
+Bushmeat Poacher|Ikoria: Lair of Behemoths|77|Game Night: Free-for-All|44
+Cabal Initiate|Modern Horizons 2|78|Jumpstart: Historic Horizons|300
+Captain Lannery Storm|Ixalan|136|Dominaria United Commander|120
+Captivating Vampire|Commander 2017|104|Magic 2011|87
+Carrier Thrall|Battle for Zendikar|106|Jumpstart: Historic Horizons|302
+Carrier Thrall|Duel Decks: Nissa vs. Ob Nixilis|42|Jumpstart: Historic Horizons|302
+Chains of Custody|Secrets of Strixhaven Commander|139|Foundations Jumpstart|180
+Champion of Lambholt|Commander 2016|144|Avacyn Restored|171
+Chasm Skulker|Commander 2016|85|Commander Legends: Battle for Baldur's Gate|714
+Comet Storm|Commander 2020|148|Commander 2011|117
+Comet Storm|Commander Legends|411|Commander 2011|117
+Cone of Flame|Jumpstart 2022|517|Duel Decks Anthology: Jace vs. Chandra|54
+Consuming Aberration|Commander 2016|189|Gatecrash|152
+Copperhorn Scout|Conspiracy: Take the Crown|179|Conspiracy|160
+Cordial Vampire|Modern Horizons|83|Jumpstart: Historic Horizons|306
+Crackling Doom|Commander 2020|205|Khans of Tarkir|171
+Crackling Doom|Final Fantasy Commander|322|Khans of Tarkir|171
+Crosis's Charm|Commander 2017|169|Commander 2013|181
+Cruel Witness|Innistrad: Crimson Vow|55|Foundations Jumpstart|302
+Crushing Vines|Commander 2017|146|Double Masters|162
+Curate|Strixhaven: School of Mages|40|The Brothers' War|44
+Dance of the Dead|Ice Age|6|Masters Edition II|83
+Darksteel Juggernaut|Scars of Mirrodin|150|Commander 2018|202
+Dauntless Escort|Alara Reborn|67|Commander 2016|192
+Dawn's Reflection|Commander 2018|139|Fifth Dawn|85
+Deathless Angel|Rise of the Eldrazi|17|WPN Gateway|49
+Devoted Paladin|Adventures in the Forgotten Realms|11|Alchemy Horizons: Baldur's Gate|88
+Devouring Light|Magic 2015|9|Jumpstart: Historic Horizons|67
+Dire Fleet Daredevil|The Lost Caverns of Ixalan Commander|223|Forgotten Realms Commander|121
+Disintegrate|The Zeta Set|177|Fifth Edition|219
+Disintegrate|The Zeta Set|298|Fifth Edition|219
+Disintegrate|The Zeta Set|56|Fifth Edition|219
+Dismantling Blow|Invasion|14|Commander 2018|66
+Dragon Egg|Core Set 2019|138|Commander Legends|173
+Dragon Egg|Eternal Masters|126|Commander Legends|173
+Dragon Egg|Magic 2014|137|Commander Legends|173
+Dragonlord Dromoka|Dragons of Tarkir|217|Tarkir: Dragonstorm Commander|286
+Dragonlord Dromoka|Prerelease Events|171|Tarkir: Dragonstorm Commander|286
+Dueling Grounds|Invasion|245|The Zeta Set|89
+Duplicant|Aetherdrift Commander|54|Archenemy|106
+Duplicant|Commander 2018|205|Archenemy|106
+Duplicant|Commander 2021|242|Archenemy|106
+Duplicant|Commander Masters|946|Archenemy|106
+Duplicant|Double Masters|249|Archenemy|106
+Duplicant|March of the Machine Commander|355|Archenemy|106
+Duplicant|Masterpiece Series|35|Archenemy|106
+Dutiful Attendant|Dragons of Tarkir|99|Jumpstart|226
+Elvish Rejuvenator|Core Set 2019|180|Zendikar Rising Commander|63
+Embodiment of Insight|Oath of the Gatewatch|131|Zendikar Rising Commander|64
+Enduring Scalelord|Dragons of Tarkir|222|Battlebond|221
+Error|Commander 2016|239b|Dissension|158b
+Falkenrath Noble|Modern Masters 2017|70|Innistrad|100
+Far Wanderings|Commander 2016|148|Torment|125
+Feast on the Fallen|Magic 2015|96|Jumpstart 2022|68
+Fertilid|Battlebond|199|Archenemy|54
+Foul Watcher|Modern Horizons 2|43|Jumpstart: Historic Horizons|194
+Frontline Medic|Gatecrash|12|Tales of Middle-earth Commander|169
+Gavony Unhallowed|Eldritch Moon|89|Jumpstart 2022|417
+Gearseeker Serpent|Kaladesh|48|Jumpstart 2022|302
+Ghor-Clan Rampager|Friday Night Magic|161|Gatecrash|167
+Ghor-Clan Rampager|Modern Masters 2017|165|Gatecrash|167
+Glimmer of Genius|Kaladesh|49|Fallout|176
+Gnarlwood Dryad|Eldritch Moon|159|Duskmourn: House of Horror Commander|180
+Goblin Glory Chaser|Magic Origins|150|Duel Decks: Merfolk vs. Goblins|43
+Grim Flayer|Eldritch Moon|184|Duskmourn: House of Horror Commander|218
+Gruul War Chant|Dragon's Maze|75|Conspiracy: Take the Crown|203
+Guul Draz Specter|Conspiracy: Take the Crown|137|Zendikar|92
+Hamlet Captain|Eldritch Moon|161|Innistrad|187
+Harbinger of the Tides|Duel Decks: Merfolk vs. Goblins|7|Magic Origins|58
+Heliod, God of the Sun|Theros|17|Commander Masters|826
+Hellkite Tyrant|Commander 2016|128|Gatecrash|94
+Hero of Bladehold|March of the Machine Commander|188|Mirrodin Besieged|8
+Hero of Bladehold|Tarkir: Dragonstorm Commander|119|Mirrodin Besieged|8
+Hostage Taker|Tales of Middle-earth Commander|268|Forgotten Realms Commander|186
+Hostage Taker|The Lost Caverns of Ixalan Commander|271|Forgotten Realms Commander|186
+Humble Defector|Avatar: The Last Airbender Eternal|30|Commander 2021|174
+Hunted Lammasu|Ravnica: City of Guilds|22|Commander 2021|94
+Indestructibility|Magic 2010|17|Magic 2014|23
+Iroas, God of Victory|Journey into Nyx|150|Commander 2016|205
+Iron League Steed|Kaladesh|219|Double Masters|263
+Ishai, Ojutai Dragonspeaker|Commander 2016|33|Commander Legends|520
+Ishkanah, Grafwidow|Eldritch Moon|162|Tales of Middle-earth Commander|516
+Island|Battle for Zendikar|258|Magic 2015|254
+Ixalli's Diviner|Ixalan|192|Foundations Jumpstart|675
+Jace's Scrutiny|Shadows over Innistrad|70|Jumpstart 2022|311
+Jor Kadeen, the Prevailer|Commander 2016|206|New Phyrexia|128
+Juniper Order Ranger|Commander 2016|207|Coldsnap|130
+Juri, Master of the Revue|Commander Legends|282|Edge of Eternities Commander|119
+Juri, Master of the Revue|Commander Legends|602|Edge of Eternities Commander|119
+Kirtar's Wrath|Commander Masters|35|Commander 2013|15
+Kirtar's Wrath|Crimson Vow Commander|91|Commander 2013|15
+Kolaghan, the Storm's Fury|Commander 2017|176|Fate Reforged|155
+Liliana's Mastery|Amonkhet|98|Midnight Hunt Commander|123
+Lord Skitter, Sewer King|The Zeta Set|167|Wilds of Eldraine|97
+Lord Skitter, Sewer King|The Zeta Set|288|Wilds of Eldraine|97
+Lord Skitter, Sewer King|The Zeta Set|46|Wilds of Eldraine|97
+Lord of Extinction|Masterpiece Series Amonkhet|52|Alara Reborn|91
+Lovisa Coldeyes|Coldsnap|90|Duel Decks: Mind vs. Might|34
+Manic Scribe|Shadows over Innistrad|73|Jumpstart: Historic Horizons|211
+Merfolk Branchwalker|Ixalan|197|Foundations Jumpstart|688
+Mogg Salvage|Nemesis|94|Modern Horizons 2|282
+Mountain|Duel Decks: Zendikar vs. Eldrazi|73|Arabian Nights|91
+Mountain|Duel Decks: Zendikar vs. Eldrazi|74|Arabian Nights|91
+Mountain|Duel Decks: Zendikar vs. Eldrazi|75|Arabian Nights|91
+Mouth of Ronom|Tales of Middle-earth Commander|370|Coldsnap|148
+Muldrotha, the Gravetide|Dominaria|199|Commander Legends|528
+Murasa Ranger|Battle for Zendikar|178|Foundations Jumpstart|691
+Murderous Compulsion|Shadows over Innistrad|126|Commander 2019|122
+Mycosynth Wellspring|Commander 2016|262|Commander 2014|253
+Myr Battlesphere|Tarkir: Dragonstorm Commander|322|Commander 2018|212
+Nath of the Gilt-Leaf|Commander 2016|213|Lorwyn|250
+Necrogenesis|Commander 2016|215|Commander 2011|212
+Necromantic Selection|Commander 2017|117|Commander 2014|26
+Nessian Asp|Conspiracy: Take the Crown|187|Duel Decks: Elspeth vs. Kiora|48
+Nessian Wanderer|Theros Beyond Death|183|Commander Masters|905
+New Horizons|Ixalan|198|War of the Spark|168
+Oblation|Commander 2016|71|Commander 2014|83
+Oketra's Monument|Amonkhet|233|Dominaria United Commander|188
+Opal Palace|Lorwyn Eclipsed Commander|156|Commander 2016|312
+Opal Palace|Secrets of Strixhaven Commander|390|Commander 2016|312
+Oran-Rief, the Vastwood|Secrets of Strixhaven Commander|391|Commander 2014|305
+Otherworldly Gaze|Innistrad: Midnight Hunt|67|Duskmourn: House of Horror Commander|122
+Past in Flames|Modern Masters 2017|105|Warhammer 40,000 Commander|206
+Pawn of Ulamog|Commander 2017|120|Rise of the Eldrazi|122
+Pawn of Ulamog|Secrets of Strixhaven Commander|223|Rise of the Eldrazi|122
+Phyrexian Ironfoot|Jumpstart 2022|789|Coldsnap|139
+Phyrexian Metamorph|Edge of Eternities Commander|75|Launch Party|14
+Pillar of Origins|Ixalan|241|Commander Masters|970
+Power Sink|The Zeta Set|149|Beatdown Box Set|14
+Power Sink|The Zeta Set|270|Beatdown Box Set|14
+Power Sink|The Zeta Set|28|Beatdown Box Set|14
+Psychosis Crawler|Commander 2016|267|Conspiracy: Take the Crown|215
+Rain of Thorns|Commander 2017|156|Avacyn Restored|190
+Rakdos Charm|Commander 2017|190|Commander 2016|218
+Rakish Heir|Commander 2017|140|Innistrad|158
+Rattlechains|Shadows over Innistrad|81|Jumpstart|166
+Reckless Fireweaver|Kaladesh|126|Jumpstart 2022|587
+Relic Crush|Commander 2017|157|Commander 2011|168
+Renegade Rallier|Aether Revolt|133|Friday Night Magic|208
+Restless Anchorage|Reality Fracture Commander|81|The Lost Caverns of Ixalan|280
+Rise from the Tides|Shadows over Innistrad|83|Friday Night Magic|197
+Rubblebelt Maaka|Modern Masters 2017|109|Dragon's Maze|38
+Rubblehulk|Commander 2016|219|Gatecrash|191
+Salivating Gremlins|Kaladesh|129|Double Masters|143
+Scourge Devil|Modern Masters 2017|111|Duel Decks: Sorin vs. Tibalt|55
+Scythe Leopard|Media Inserts|141|Duel Decks: Nissa vs. Ob Nixilis|19
+Seafloor Oracle|Rivals of Ixalan|51|Jumpstart 2022|343
+Servant of the Conduit|Kaladesh|169|Aetherdrift Commander|114
+Shackles|Tempest Remastered|26|Exodus|18
+Silumgar's Command|Commander 2017|195|Zendikar Rising Commander|99
+Sin Collector|Modern Masters 2017|183|Dragon's Maze|103
+Skarrg Goliath|Launch Party|21|Gatecrash|133
+Skymarch Bloodletter|Ixalan|124|Core Set 2019|119
+Slaughterhorn|Modern Masters 2017|136|Gatecrash|134
+Slobad, Goblin Tinkerer|Darksteel|69|Commander 2016|133
+Smothering Tithe|Ravnica Allegiance|22|Commander Masters|57
+Snuff Out|Doctor Who|222|Duel Decks Anthology: Garruk vs. Liliana|53
+Snuff Out|Final Fantasy Commander|285|Duel Decks Anthology: Garruk vs. Liliana|53
+Spawning Bed|Battle for Zendikar|248|Modern Horizons 3 Commander|380
+Sterling Grove|Invasion|278|Jumpstart: Historic Horizons|720
+Sterling Grove|Modern Horizons 2|293|Jumpstart: Historic Horizons|720
+Strength in Numbers|Conspiracy: Take the Crown|193|Time Spiral|224
+Sunhome Guildmage|Modern Masters 2017|191|Gatecrash|200
+Survival of the Fittest|Tempest Remastered|199|Exodus|129
+Sword of Body and Mind|Masterpiece Series|50|From the Vault: Relics|14
+Sword of Fire and Ice|Marvel Universe|100|Darksteel|148
+Syphon Mind|Commander 2017|127|Commander 2014|165
+Tarmogoyf|Modern Masters 2017|141|Modern Masters 2015|165
+Tatyova, Benthic Druid|Dominaria|206|Commander Masters|358
+Tear|Commander Legends|456|Dragon's Maze|135a
+Temple Garden|Zendikar Expeditions|10|Guilds of Ravnica|258
+Tezzeret's Gambit|Commander 2019|98|Modern Masters 2015|63
+Tezzeret's Gambit|Edge of Eternities Commander|47|Modern Masters 2015|63
+Tezzeret's Gambit|Modern Horizons 3 Commander|194|Modern Masters 2015|63
+Tezzeret's Gambit|New Capenna Commander|235|Modern Masters 2015|63
+Thalia's Lieutenant|Shadows over Innistrad|43|Commander 2020|103
+Thassa, God of the Sea|Theros|66|The Lost Caverns of Ixalan Commander|176
+Thopter Spy Network|Magic Origins|79|Commander 2018|107
+Thopter Spy Network|Prerelease Events|234|Commander 2018|107
+Thopter Squadron|Tempest Remastered|233|Exodus|140
+Tireless Provisioner|Modern Horizons 2|180|Jumpstart: Historic Horizons|655
+Tome of Legends|Final Fantasy Commander|369|Throne of Eldraine|332
+Traxos, Scourge of Kroog|Dominaria|234|Dominaria United Commander|195
+Treacherous Terrain|Commander 2016|47|Zendikar Rising Commander|105
+Treetop Village|Avatar: The Last Airbender Eternal|60|Duel Decks Anthology: Garruk vs. Liliana|27
+Trollhide|Magic 2012|199|Magic 2014|197
+Two-Headed Sliver|Time Spiral|183|Commander Masters|883
+Ulamog, the Infinite Gyre|From the Vault: Legends|14|Modern Masters 2015|6
+Uncaged Fury|Shadows over Innistrad|188|Core Set 2020|163
+Undercellar Myconid|Commander Legends: Battle for Baldur's Gate|259|Alchemy Horizons: Baldur's Gate|226
+Untamed Hunger|Oath of the Gatewatch|91|Foundations|529
+Untamed Hunger|Welcome Deck 2017|20|Foundations|529
+Valakut, the Molten Pinnacle|Avatar: The Last Airbender Eternal|61|Launch Party|8
+Veinwitch Coven|Commander 2021|46|Secrets of Strixhaven Commander|228
+Verdant Haven|Magic 2015|206|Gatecrash|138
+Verdant Sun's Avatar|Ixalan|213|Commander Legends|439
+Vow of Malice|Commander 2015|140|Commander 2011|107
+Vow of Malice|Commander Anthology|73|Commander 2011|107
+Wakening Sun's Avatar|Ixalan|44|Commander Masters|68
+Waterknot|Rivals of Ixalan|61|Core Set 2019|311
+Wear|Commander Legends|456|Dragon's Maze|135b
+Worship|Masterpiece Series Amonkhet|6|Eighth Edition|57
+Yarok, the Desecrated|Lorwyn Eclipsed Commander|136|Core Set 2020|220
+Zendikar Incarnate|Magic Origins|219|Commander 2018|195
+Zendikar Resurgent|Oath of the Gatewatch|147|Commander 2017|160
+# Compared with the official card texts on 27 December 2026: printings whose text lost a sentence, carried a typo or another card's wording, set to the text a sibling printing has.
+Ajani's Pridemate|Core Set 2019|5|Foundations Jumpstart|158
+Ajani's Pridemate|Duel Decks: Ajani vs. Nicol Bolas|9|Foundations Jumpstart|158
+Ajani's Pridemate|Magic 2011|3|Foundations Jumpstart|158
+Altar's Reap|Conspiracy: Take the Crown|127|Battle for Zendikar|103
+Armillary Sphere|Planechase Anthology|108|Commander Legends|298
+Atzocan Seer|Rivals of Ixalan|153|The Lost Caverns of Ixalan Commander|265
+Azorius Chancery|Commander 2016|282|Commander 2011|265
+Azorius Chancery|Commander Anthology|239|Commander 2011|265
+Beast Within|Commander 2016|141|Battlebond|190
+Bile Blight|Born of the Gods|61|Friday Night Magic|171
+Blasphemous Act|Commander 2016|120|Aetherdrift Commander|101
+Blazing Volley|Amonkhet|119|Ikoria: Lair of Behemoths|107
+Blossoming Sands|Commander 2017|237|Aetherdrift|252
+Brute Strength|Amonkhet|122|Duel Decks: Merfolk vs. Goblins|35
+Brute Strength|Archenemy: Nicol Bolas|111|Duel Decks: Merfolk vs. Goblins|35
+Brute Strength|Oath of the Gatewatch|103|Duel Decks: Merfolk vs. Goblins|35
+Buried Ruin|Commander 2016|284|Commander 2014|286
+Burst Lightning|Magic Player Rewards|47|Foundations|192
+Burst Lightning|Modern Masters 2015|109|Foundations|192
+Burst Lightning|Zendikar|119|Foundations|192
+Captain of the Mists|Duel Decks: Blessed vs. Cursed|24|Avacyn Restored|45
+Carrion Feeder|Friday Night Magic|49|Duel Decks: Phyrexia vs. the Coalition|2
+Chart a Course|Ixalan|48|Bloomburrow Commander|110
+Commander's Sphere|Commander 2017|206|Aetherdrift Commander|125
+Commune with Dinosaurs|Ixalan|181|Foundations Jumpstart|647
+Compulsive Research|Archenemy: Nicol Bolas|23|Commander 2014|102
+Compulsive Research|Modern Masters 2017|33|Commander 2014|102
+Den Protector|Dragons of Tarkir|181|Commander 2016|147
+Den Protector|Prerelease Events|169|Commander 2016|147
+Dive Down|Ixalan|53|Foundations|588
+Doomfall|Hour of Devastation|62|Marvel Super Heroes Commander|795
+Everflowing Chalice|Commander 2016|253|Archenemy|107
+Faith's Fetters|Commander 2015|69|Commander Legends|20
+Faith's Fetters|Duel Decks Anthology: Divine vs. Demonic|20|Commander Legends|20
+Faith's Fetters|Duel Decks: Divine vs. Demonic|20|Commander Legends|20
+Faith's Fetters|Eternal Masters|10|Commander Legends|20
+Faith's Fetters|Ravnica: City of Guilds|16|Commander Legends|20
+Hangarback Walker|Masterpiece Series|13|Commander Masters|951
+Kazuul, Tyrant of the Cliffs|Commander 2016|130|Commander Legends: Battle for Baldur's Gate|800
+Kindled Fury|Hour of Devastation|101|Dragons of Tarkir|142
+Kindred Summons|Commander 2017|32|Forgotten Realms Commander|163
+Kor Hookmaster|Modern Masters 2017|10|Duel Decks: Elspeth vs. Tezzeret|12
+Lab Rats|Tempest Remastered|108|Stronghold|11
+Lorescale Coatl|Alara Reborn|101|Core Set 2021|221
+Lorescale Coatl|Commander 2015|225|Core Set 2021|221
+Lorescale Coatl|Modern Masters 2015|179|Core Set 2021|221
+Loxodon Warhammer|Commander 2016|261|Commander 2014|247
+Mage-Ring Network|Magic Origins|249|Commander 2021|300
+Malakir Familiar|Battle for Zendikar|116|Jumpstart|253
+Mighty Leap|Oath of the Gatewatch|28|Amonkhet|20
+Militant Inquisitor|Shadows over Innistrad|26|Foundations Jumpstart|226
+Mirari's Wake|Commander 2017|181|Commander Masters|928
+Ninja of the Deep Hours|Planechase Anthology|21|Betrayers of Kamigawa|44
+Opulent Palace|Commander 2017|267|Commander 2016|313
+Poison-Tip Archer|Core Set 2019|220|Bloomburrow Commander|256
+Read the Bones|Commander 2017|122|Commander 2014|158
+Reckless Scholar|Archenemy: Nicol Bolas|27|Battlebond|130
+Reckless Scholar|Shadows over Innistrad|82|Battlebond|130
+Rift Bolt|Friday Night Magic|125|Duel Decks: Mind vs. Might|17
+Sentinel of the Pearl Trident|Dominaria|65|Double Masters|67
+Shore Keeper|Ixalan|77|Foundations Jumpstart|355
+Spark Spray|Scourge|105|Vintage Masters|188
+Stalking Drone|Oath of the Gatewatch|126|Jumpstart 2022|733
+Stratus Dancer|Dragons of Tarkir|80|Commander 2019|96
+Stratus Dancer|Prerelease Events|192|Commander 2019|96
+Sylvan Bounty|Conspiracy: Take the Crown|194|Archenemy: Nicol Bolas|74
+Terramorphic Expanse|Planechase Anthology|129|Aetherdrift Commander|179
+Transguild Promenade|Commander 2016|334|Commander 2013|330
+Transguild Promenade|Commander Anthology|280|Commander 2013|330
+Vengeful Ancestor|Forgotten Realms Commander|35|Commander Legends: Battle for Baldur's Gate|812
+Wall of Vines|Core Set 2019|210|Jumpstart|443

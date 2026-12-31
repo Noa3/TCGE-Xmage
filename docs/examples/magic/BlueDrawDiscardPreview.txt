@@ -1,0 +1,22 @@
+NAME: TCGEngine Blue Draw Discard Preview
+FORMAT: constructed
+COMMANDER: NONE
+
+# Casual two-player selection preview, not a balanced tournament or Commander deck.
+# Import/save locally. Upload/select for a room only when you explicitly want to play it.
+# Draw/discard spells draw first, then choose from your own hand, including new draws.
+# Careful Study and Prying Eyes discard two; the other draw/discard spells discard one.
+# Sleight of Hand looks at two: choose one for your hand and put the other on bottom. It does not draw.
+# Prying Eyes draws four first and costs six mana. Confirm the full selection.
+# Requires current corrected peers/server; downloading this text does not update old exports.
+24 Island
+4 Merfolk of the Pearl Trident
+4 Fugitive Wizard
+4 Coral Merfolk
+2 Catalog
+2 Sleight of Hand
+4 Careful Study
+4 Enhanced Awareness
+4 Prying Eyes
+4 Rain of Revelation
+4 Sift

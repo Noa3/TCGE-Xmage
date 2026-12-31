@@ -1,0 +1,14 @@
+# Green-white Constructed preview: controller-only creature anthems.
+NAME: Green-White Anthems
+FORMAT: constructed
+4 Glorious Anthem
+4 Gaea's Anthem
+4 Anthem of Champions
+4 Llanowar Elves
+4 Grizzly Bears
+4 Savannah Lions
+4 Raise the Alarm
+4 Serra Angel
+4 Disenchant
+12 Forest
+12 Plains

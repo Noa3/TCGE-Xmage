@@ -1,0 +1,16 @@
+{
+  "name": "Rhox Meditant",
+  "forPrintings": ["rhox-meditant|conflux"],
+  "source": { "producer": "manual", "certified": "telemetry" },
+  "abilities": [
+    {
+      "kind": "triggered",
+      "covers": "When Rhox Meditant enters the battlefield, if you control a green permanent, draw a card.",
+      "trigger": {
+        "event": "OnEnterBattlefield",
+        "interveningIfControllerControlsPermanent": { "is-color": ["green"] }
+      },
+      "effects": [{ "kind": "draw" }]
+    }
+  ]
+}

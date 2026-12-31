@@ -1,0 +1,12 @@
+NAME: Mana Constructs
+FORMAT: constructed
+24 Forest
+4 Gold Myr
+4 Silver Myr
+4 Leaden Myr
+4 Iron Myr
+4 Copper Myr
+4 Palladium Myr
+4 Hedron Crawler
+4 Manakin
+4 Phyrexian Hulk
